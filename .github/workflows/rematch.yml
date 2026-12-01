@@ -1,0 +1,28 @@
+name: sample-rematch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/sample_rematch.py
+      - .github/workflows/rematch.yml
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install polars huggingface_hub
+      - run: python scripts/sample_rematch.py
+      - name: commit
+        run: |
+          git config user.name "adminmrobo"
+          git config user.email "sangsun.ahn@gmail.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: 그림에 맞춘 리뷰어 재추출"
+          git pull -q --rebase origin main && git push
