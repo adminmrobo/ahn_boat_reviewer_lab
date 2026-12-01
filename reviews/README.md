@@ -12,9 +12,18 @@
   "liked": "좋았던 점 1~2문장",
   "hard": "어려웠던 곳 1~2문장(위치를 구체적으로)",
   "suggest": "고쳐 주면 좋을 점 1문장",
-  "badge": "AI 리뷰어 · 합성 페르소나 기반"
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy | thinking | neutral",
+  "visit_no": 3,
+  "level_at_visit": 2,
+  "builds_on": ["과적합"],
+  "revisit": false,
+  "followup": {"issue": "지난 지적", "result": "고쳐짐 | 그대로 | 일부 고쳐짐"},
+  "level_up": false
 }
 ```
+
+뒤쪽 항목(`expression`부터)은 성장 기록과 함께 쓰는 항목입니다. 자세한 규칙은 `docs/VISIT_ROUTINE.md`.
 
 - 리뷰는 리뷰어 설정표(`reviewers/reviewers.json`)의 말투와 "리뷰에서 보는 것"을 따릅니다.
 - 콘텐츠를 실제로 읽고 쓴 내용만 남깁니다. 읽지 않은 부분을 지어내지 않습니다.

@@ -1,0 +1,32 @@
+{
+  "key": "rv10",
+  "name": "박상현",
+  "level": 1,
+  "title": "첫 방문객",
+  "visits": 1,
+  "last_visit": "2026-12-01",
+  "read": [
+    {
+      "date": "2026-12-01",
+      "repo": "Dropout-neural-network-tutorial",
+      "title": "하루의 실험실 : 뉴런의 드롭아웃 (EP.01)"
+    }
+  ],
+  "learned": [
+    "드롭아웃: 학습 중 뉴런을 확률 p로 끄기",
+    "과적합: 잡음까지 외워 새 데이터 오차가 커짐"
+  ],
+  "open_questions": [
+    "lr(학습률)이 정확히 무엇인가",
+    "p가 0.5가 아닐 때 몇을 곱하는가(1/(1−p)?)"
+  ],
+  "followups": [
+    {
+      "date": "2026-12-01",
+      "repo": "Dropout-neural-network-tutorial",
+      "issue": "상단 카드의 lr·p 풀이와 ×2의 일반식(1/(1−p)) 추가 제안",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "드롭아웃과 과적합을 처음 익혔다. 다음엔 학습률이 무엇인지 알고 싶다."
+}

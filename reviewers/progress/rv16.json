@@ -1,0 +1,29 @@
+{
+  "key": "rv16",
+  "name": "탕",
+  "level": 1,
+  "title": "첫 방문객",
+  "visits": 1,
+  "last_visit": "2026-12-01",
+  "read": [
+    {
+      "date": "2026-12-01",
+      "repo": "Dropout-neural-network-tutorial",
+      "title": "Dropout trong neuron (EP.01, vi)"
+    }
+  ],
+  "learned": [
+    "역 드롭아웃(×2)",
+    "같은 시드로 실험을 다시 돌려 숫자를 검증하는 방식"
+  ],
+  "open_questions": [],
+  "followups": [
+    {
+      "date": "2026-12-01",
+      "repo": "Dropout-neural-network-tutorial",
+      "issue": "베트남어판 숫자 표기 통일(60,000 → 60.000, 0.135 → 0,135)",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "베트남어판 번역 품질을 처음 점검했다. 숫자 표기 규칙을 계속 지켜볼 생각이다."
+}
