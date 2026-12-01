@@ -13,15 +13,21 @@ R = json.loads((ROOT / "reviewers" / "reviewers.json").read_text())
 
 STYLE = ("16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, "
          "clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall)")
-NEG = ("text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, "
+NEG = ("school uniform, sailor collar, child, teenager, gender different from the description, "
+       "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, "
        "photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, "
        "pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, "
        "fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes")
 
 
+def who(r):
+    sex = "woman" if r["sex"] == "여" else "man"
+    return f"an adult {sex}, age {r['age']}"
+
+
 def sheet_prompt(r):
     return (f"Character reference sheet for a visitor character named {r['name_en']} who reviews an AI education website. "
-            f"{STYLE}. Character: {r['visual_en']}. Color palette: {r['palette']}. "
+            f"{STYLE}. Character ({who(r)}): {r['visual_en']}. Color palette: {r['palette']}. "
             "Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; "
             "on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). "
             "Keep the outfit, hair and props identical in every view. No text anywhere.")
