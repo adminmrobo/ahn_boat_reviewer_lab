@@ -18,11 +18,15 @@ api = HfApi()
 DROP = {"housing_type", "military_status"}
 
 KO_SLOTS = [
-    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 24), "rx": r"대학교?에 재학|재학 중인 대학생|대학생", "field": r"인문|사회|예술|경영|교육"},
-    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 26), "rx": r"대학교?에 재학|재학 중인 대학생|대학생", "field": r"공학|자연|정보|컴퓨터"},
-    {"slot": "rv11", "target": "취준생", "sex": "남자", "age": (24, 31), "rx": r"취업 준비|취업준비|구직 중|구직중|취준", "edu": r"4년제|대학원"},
-    {"slot": "rv12", "target": "연구자", "sex": "여자", "age": (26, 40), "rx": r"대학원|연구실|박사 과정|석사 과정|논문", "occ": r"연구|교수|강사|학생|무직"},
-    {"slot": "rv13", "target": "직장인", "sex": "남자", "age": (28, 42), "rx": r"개발|데이터|소프트웨어|프로그램|시스템", "occ": r"개발|프로그래머|데이터|정보|소프트웨어|시스템|웹"},
+    # 대학생: 직업 '무직' + 자유서술에 '재학'
+    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 24), "rx": r"재학", "occ": r"^무직$", "field": r"인문|사회|예술|경영|교육|언론"},
+    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 26), "rx": r"재학", "occ": r"^무직$", "field": r"공학|자연|정보|컴퓨터|수학|통계"},
+    # 취준생: 대졸 + '취업 준비'
+    {"slot": "rv11", "target": "취준생", "sex": "남자", "age": (24, 31), "rx": r"취업 준비|취업준비생|구직 중", "edu": r"4년제|대학원", "occ": r"^무직$"},
+    # 연구자(대학원생): 대학원 재학
+    {"slot": "rv12", "target": "연구자(대학원생)", "sex": "여자", "age": (24, 34), "rx": r"대학원에 재학|대학원생|석사 과정|박사 과정", "occ": r"^무직$"},
+    # 직장인(개발자)
+    {"slot": "rv13", "target": "직장인(개발자)", "sex": "남자", "age": (28, 42), "rx": r".", "occ": r"프로그래머|개발자|데이터|소프트웨어|시스템|웹"},
 ]
 
 
@@ -49,42 +53,42 @@ def korea():
     return out
 
 
+FOREIGN = [
+    # slot, target, dataset, 직업·학력 칸 정규식, 나이
+    ("rv14", "외국인(일본·대학원생)", "nvidia/Nemotron-Personas-Japan", r"学生|大学院|研究", (21, 30)),
+    ("rv15", "외국인(미국·연구자)", "nvidia/Nemotron-Personas-USA", r"scientist|research|graduate|student", (23, 35)),
+    ("rv16", "외국인(베트남·IT 직장인)", "nvidia/Nemotron-Personas-Vietnam", r"phần mềm|công nghệ thông tin|lập trình|kỹ sư|sinh viên|software|IT", (22, 32)),
+    ("rv17", "외국인(싱가포르·데이터 직장인)", "nvidia/Nemotron-Personas-Singapore", r"software|data|analyst|engineer|ICT|information", (24, 36)),
+]
+
+
 def foreign():
-    found = sorted(d.id for d in api.list_datasets(author="nvidia", search="Nemotron-Personas"))
-    print("datasets:", found)
     schema, out = {}, []
     rng = random.Random(SEED)
-    want = [("rv14", "외국인(일본)", r"Japan"), ("rv15", "외국인(미국)", r"^nvidia/Nemotron-Personas(-USA)?$"),
-            ("rv16", "외국인(인도)", r"India"), ("rv17", "외국인(기타)", r"Vietnam|China|Uzbek|Russia|Brazil|France|Singapore")]
-    used = set()
-    for slot, target, rx in want:
-        ds = next((d for d in found if re.search(rx, d) and d not in used and "Korea" not in d), None)
-        if not ds:
-            print("no dataset for", target); continue
-        used.add(ds)
-        files = sorted(f for f in api.list_repo_files(ds, repo_type="dataset") if f.endswith(".parquet"))
-        if not files:
-            continue
+    for slot, target, ds, rx, (a0, a1) in FOREIGN:
+        try:
+            files = sorted(f for f in api.list_repo_files(ds, repo_type="dataset") if f.endswith(".parquet"))
+        except Exception as e:
+            print("skip", ds, e); continue
         df = pl.read_parquet(hf_hub_download(ds, files[0], repo_type="dataset"))
         try:
             lic = (api.dataset_info(ds).card_data or {}).get("license")
         except Exception:
             lic = None
-        schema[ds] = {"license": lic, "rows": df.height, "columns": {c: str(t) for c, t in zip(df.columns, df.dtypes)},
-                      "first_row": {c: str(df[c][0])[:200] for c in df.columns}}
-        agecol = next((c for c in df.columns if c.lower() == "age"), None)
-        if agecol is not None and df[agecol].dtype.is_numeric():
-            df = df.filter((pl.col(agecol) >= 20) & (pl.col(agecol) <= 35))
-        strcols = [c for c, t in zip(df.columns, df.dtypes) if t == pl.String]
-        rows = []
-        for r in df.head(60000).iter_rows(named=True):
-            t = " ".join(str(r[c] or "") for c in strcols)
-            if re.search(r"student|graduate|university|research|engineer|data|software|学生|大学|研究|エンジニア|データ", t, re.I):
-                rows.append(r)
-        print(ds, "candidates", len(rows))
-        if rows:
+        info = {"license": lic, "rows": df.height, "columns": {c: str(t) for c, t in zip(df.columns, df.dtypes)}}
+        for c in ("occupation", "education_level"):
+            if c in df.columns:
+                info[c + "_top"] = df[c].value_counts(sort=True).head(40).to_dicts()
+        schema[ds] = info
+        if "age" in df.columns and df["age"].dtype.is_numeric():
+            df = df.filter((pl.col("age") >= a0) & (pl.col("age") <= a1))
+        cols = [c for c in ("occupation", "education_level") if c in df.columns]
+        m = df.filter(pl.any_horizontal([pl.col(c).cast(pl.String).str.contains("(?i)" + rx) for c in cols]))
+        print(ds, "candidates", m.height, m["occupation"].value_counts(sort=True).head(8).to_dicts() if "occupation" in m.columns else "")
+        if m.height:
+            r = m.row(rng.randrange(m.height), named=True)
             out.append({"slot": slot, "target": target, "source": ds, "license": lic,
-                        "persona": {k: v for k, v in rng.choice(rows).items() if k not in DROP}})
+                        "persona": {k: v for k, v in r.items() if k not in DROP}})
     return out, schema
 
 
