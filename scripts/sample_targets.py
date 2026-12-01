@@ -19,8 +19,8 @@ DROP = {"housing_type", "military_status"}
 
 KO_SLOTS = [
     # 대학생: 직업 '무직' + 4년제 + 학교생활 표현(감사: '무직'에 학생이 섞여 있음)
-    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 23), "rx": r"\d학년|재학|휴학|졸업을 앞둔|졸업반|학기", "neg": r"취업 준비|취준|구직|시험을 준비|수험", "occ": r"^무직$", "edu": r"4년제", "field": r"인문|사회|예술|경영|교육|언론"},
-    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 25), "rx": r"\d학년|재학|휴학|복학|졸업을 앞둔|졸업반|학기", "neg": r"취업 준비|취준|구직|시험을 준비|수험", "occ": r"^무직$", "edu": r"4년제", "field": r"공학|자연|정보|컴퓨터|수학|통계"},
+    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 23), "rx": r"\d학년|재학|휴학|복학|졸업을 앞둔|졸업반|대학생|학부생", "neg": r"취업 준비|취준|구직|시험을 준비|수험", "edu": r"4년제|전문대", "field": r"인문|사회|예술|경영|교육|언론"},
+    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 25), "rx": r"\d학년|재학|휴학|복학|졸업을 앞둔|졸업반|대학생|학부생", "neg": r"취업 준비|취준|구직|시험을 준비|수험", "edu": r"4년제|전문대", "field": r"공학|자연|정보|컴퓨터|수학|통계"},
     # 취준생: 대졸 + '취업 준비'
     {"slot": "rv11", "target": "취준생", "sex": "남자", "age": (24, 31), "rx": r"취업 준비|취업준비생|구직 중", "edu": r"4년제|대학원", "occ": r"^무직$"},
     # 연구자(대학원생): 대학원 재학
@@ -38,6 +38,10 @@ def korea():
     files = sorted(f for f in api.list_repo_files("nvidia/Nemotron-Personas-Korea", repo_type="dataset") if f.endswith(".parquet"))
     df = pl.concat([pl.read_parquet(hf_hub_download("nvidia/Nemotron-Personas-Korea", f, repo_type="dataset")) for f in files[:2]])
     print("korea rows", df.height)
+    y = df.filter(pl.col("age") <= 22)
+    print("age<=22 occupations", y["occupation"].value_counts(sort=True).head(12).to_dicts())
+    print("age<=22 edu", y["education_level"].value_counts(sort=True).to_dicts())
+    print("age<=22 text 재학", sum(1 for r in y.iter_rows(named=True) if re.search(r"재학|\d학년|휴학", text_of(r))))
     rng = random.Random(SEED); out = []
     for s in KO_SLOTS:
         c = df.filter((pl.col("age") >= s["age"][0]) & (pl.col("age") <= s["age"][1]) & (pl.col("sex") == s["sex"]))
