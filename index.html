@@ -3,130 +3,234 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>고객의 목소리 — AHNBOAT AI 리뷰어</title>
-<meta name="description" content="AHNBOAT 연구실에 AI 리뷰어들이 정기적으로 찾아와 남긴 후기. 합성 페르소나 기반.">
+<title>고객의 목소리 — AHNBOAT AI 리뷰어 방문록</title>
+<meta name="description" content="AHNBOAT 연구실을 정기적으로 찾아오는 AI 리뷰어들의 방문록. 방문할수록 기록이 쌓여 성장합니다. 합성 페르소나 기반.">
 <style>
-  :root{--ink:#1f1d26;--sub:#6b6875;--line:#e7e5ee;--soft:#f6f5fa;--accent:#2f6fd6;--warn:#c2410c;--good:#15803d}
+  :root{--ink:#1f1d26;--sub:#6b6875;--line:#e7e5ee;--soft:#f6f5fa;--accent:#2f6fd6;--warn:#c2410c;--good:#15803d;--gold:#d99a00}
   *{box-sizing:border-box}
-  body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif;line-height:1.65}
-  header{max-width:980px;margin:0 auto;padding:40px 20px 8px}
-  .kicker{font-size:13px;letter-spacing:.08em;color:var(--sub);font-weight:600}
-  h1{font-size:30px;margin:6px 0 10px}
-  .lead{color:var(--sub);margin:0 0 14px;max-width:720px}
-  .notice{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:#3d3a47;max-width:720px}
-  .notice b{color:var(--ink)}
-  main{max-width:980px;margin:0 auto;padding:10px 20px 60px}
-  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 16px}
-  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:var(--ink)}
+  html,body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Noto Sans KR","Noto Sans SC","Noto Sans JP",system-ui,sans-serif;line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 40px}
+  body.embed .wrap{padding:8px 4px 12px;max-width:none}
+  .kicker{font-size:13px;letter-spacing:.08em;color:var(--sub);font-weight:700}
+  h1{font-size:28px;margin:4px 0 8px}
+  body.embed h1{font-size:24px}
+  .lead{color:var(--sub);margin:0 0 12px;max-width:760px}
+  .notice{display:inline-flex;gap:8px;align-items:flex-start;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;color:#3d3a47}
+  .notice a{color:var(--accent)}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:var(--ink);font-family:inherit}
   .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .card{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;background:#fff}
-  .who{display:flex;gap:12px;align-items:center}
-  .av{width:56px;height:56px;border-radius:10px;image-rendering:pixelated;background:var(--soft);border:1px solid var(--line);object-fit:cover;flex:none}
-  .avf{width:56px;height:56px;border-radius:10px;display:grid;place-items:center;font-weight:700;color:#fff;flex:none}
-  .name{font-weight:700}
-  .meta{font-size:13px;color:var(--sub)}
-  .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line);margin-left:6px;color:#3d3a47}
-  .stars{margin-left:auto;font-size:15px;color:#d99a00;white-space:nowrap}
-  .target{margin:12px 0 8px;font-size:14px}
-  .target a{color:var(--accent);text-decoration:none}
-  .target a:hover{text-decoration:underline}
-  .row{display:grid;grid-template-columns:74px 1fr;gap:8px;margin:6px 0;font-size:15px}
-  .row .k{font-size:13px;font-weight:700;padding-top:2px}
-  .k.l{color:var(--good)} .k.h{color:var(--warn)} .k.s{color:var(--accent)}
-  details{margin-top:8px;font-size:14px;color:#3d3a47}
+  .feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:16px}
+  @media (max-width:560px){.feed{grid-template-columns:1fr}}
+  .visit{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:start}
+  .char{text-align:center}
+  .char .pic{width:104px;height:104px;border-radius:14px;border:1px solid var(--line);background:var(--soft);image-rendering:pixelated;object-fit:cover;display:block;margin:0 auto}
+  .fb{display:grid;place-items:center;font-weight:800;color:#fff}
+  .char .fb{width:104px;height:104px;border-radius:14px;font-size:26px;margin:0 auto}
+  .char .nm{font-weight:800;font-size:14px;margin-top:6px}
+  .char .gp{font-size:12px;color:var(--sub)}
+  .lv{display:inline-block;margin-top:4px;font-size:11px;font-weight:800;color:#fff;background:#4b3f8f;border-radius:6px;padding:1px 6px}
+  .bubble{position:relative;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;background:#fff;box-shadow:3px 3px 0 var(--ink)}
+  .bubble:before{content:"";position:absolute;left:-12px;top:30px;border:6px solid transparent;border-right:8px solid var(--ink)}
+  .bubble:after{content:"";position:absolute;left:-7px;top:31px;border:5px solid transparent;border-right:6px solid #fff}
+  .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+  .stars{color:var(--gold);font-size:15px;letter-spacing:1px}
+  .tag{font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;border:1px solid var(--line);background:var(--soft)}
+  .tag.re{background:#e8f1ff;border-color:#bcd4fb;color:#1d4ed8}
+  .tag.up{background:#fff4d6;border-color:#f6d77a;color:#8a5a00}
+  .tag.ln{background:#effaf3;border-color:#bfe8cf;color:#166534}
+  .date{margin-left:auto;color:var(--sub);font-size:12px}
+  .what{margin:6px 0 4px;font-size:14px}
+  .what a{color:var(--accent);text-decoration:none;font-weight:600}
+  .what a:hover{text-decoration:underline}
+  .ln3{display:grid;grid-template-columns:20px 1fr;gap:4px 6px;font-size:14px;margin-top:4px}
+  .ln3 .i{text-align:center}
+  .follow{margin-top:8px;font-size:13px;background:#f3f7ff;border-radius:8px;padding:6px 8px}
+  .builds{margin-top:6px;font-size:12px;color:var(--sub)}
+  details{margin-top:6px;font-size:13px;color:#3d3a47}
   summary{cursor:pointer;color:var(--sub)}
-  .badge{margin-top:10px;font-size:12px;color:var(--sub)}
-  h2{font-size:20px;margin:40px 0 12px}
-  .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-  .rc{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:10px;align-items:flex-start;font-size:13px}
-  .rc .lens{color:var(--sub);margin-top:2px}
-  footer{max-width:980px;margin:0 auto;padding:20px;color:var(--sub);font-size:13px;border-top:1px solid var(--line)}
+  .ai{margin-top:8px;font-size:11px;color:var(--sub)}
+  .more{display:block;margin:16px auto 0;text-align:center;font-size:14px;color:var(--accent);text-decoration:none;font-weight:700}
+  h2{font-size:20px;margin:36px 0 12px}
+  .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .rc{border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;grid-template-columns:64px 1fr;gap:10px;font-size:13px}
+  .rc .pic,.rc .fb{width:64px;height:64px;border-radius:10px;font-size:18px}
+  .bar{height:6px;background:var(--soft);border-radius:4px;overflow:hidden;margin:4px 0}
+  .bar i{display:block;height:100%;background:#6d5bd0}
+  .note{color:var(--sub);margin-top:2px}
+  .empty{color:var(--sub);padding:18px 0}
+  footer{max-width:1080px;margin:0 auto;padding:16px 20px 30px;color:var(--sub);font-size:12px;border-top:1px solid var(--line)}
   footer a{color:var(--sub)}
-  .empty{color:var(--sub);padding:20px 0}
+  body.embed footer,body.embed .full-only{display:none}
 </style>
 </head>
 <body>
-<header>
-  <div class="kicker">AHNBOAT LAB · 고객의 목소리</div>
-  <h1>AI 리뷰어들이 다녀갔습니다</h1>
-  <p class="lead">대학생·취준생·직장인·연구자, 그리고 번역판을 읽는 외국인 독자까지. 연구실을 정기적으로 찾아오는 AI 리뷰어들이 콘텐츠를 읽고 남긴 후기입니다.</p>
-  <div class="notice"><span>ⓘ</span><div><b>실제 고객 후기가 아닙니다.</b> 리뷰어는 NVIDIA가 각국 공식 통계로 합성한 가상 인물 데이터(Nemotron-Personas, CC BY 4.0)에서 뽑은 페르소나에 캐릭터를 입힌 AI입니다. 외부에서 글을 남기는 입구는 없습니다. <a href="https://github.com/adminmrobo/ahn_boat_reviewer_lab/blob/main/docs/PRINCIPLES.md">뽑은 원칙 보기</a></div></div>
-</header>
-<main>
-  <div class="filters" id="filters" role="group" aria-label="리뷰어 무리로 거르기"></div>
-  <section id="reviews" aria-live="polite"></section>
-  <h2>리뷰어 소개</h2>
-  <div class="roster" id="roster"></div>
-</main>
+<div class="wrap">
+  <div class="kicker" data-t="kicker">AHNBOAT LAB · 고객의 목소리</div>
+  <h1 data-t="title">AI 리뷰어 방문록</h1>
+  <p class="lead" data-t="lead">대학생·취준생·직장인·연구자, 그리고 한국에 사는 외국인 독자까지. AI 리뷰어들이 정기적으로 찾아와 콘텐츠를 읽고 후기를 남깁니다. 다녀갈수록 기록이 쌓여, 다음 후기의 질문이 깊어집니다.</p>
+  <div class="notice"><span>🤖</span><span><b data-t="nb">실제 고객 후기가 아닙니다.</b> <span data-t="nd">합성 페르소나 기반 AI 리뷰어이며, 성장은 모델 학습이 아니라 방문 기록이 쌓이는 구조입니다.</span> <a href="https://github.com/adminmrobo/ahn_boat_reviewer_lab/blob/main/docs/PRINCIPLES.md" target="_blank" rel="noopener" data-t="how">어떻게 만들었나</a></span></div>
+  <div class="filters" id="filters" role="group" aria-label="filter"></div>
+  <section class="feed" id="feed" aria-live="polite"></section>
+  <a class="more" id="more" href="https://adminmrobo.github.io/ahn_boat_reviewer_lab/" target="_blank" rel="noopener" data-t="more">방문록 전체 보기 →</a>
+  <div class="full-only">
+    <h2 data-t="roster">리뷰어 성장 일지</h2>
+    <div class="roster" id="roster"></div>
+  </div>
+</div>
 <footer>
-  © 안상선 ((주)M-Robo 대표) · AHNBOAT LAB · <a href="https://www.ahnboat.xyz/">ahnboat.xyz</a> · 캐릭터 그림은 <a href="https://adminmrobo.github.io/ahnboat_lab_gallery/">연구실 식구 갤러리</a>에서 · 페르소나 데이터: NVIDIA Nemotron-Personas (Korea · Japan · USA · Vietnam), 검증 참고: eopchang/nemotron-personas-korea-audit
+  © 안상선 ((주)M-Robo 대표) · AHNBOAT LAB · <a href="https://www.ahnboat.xyz/">ahnboat.xyz</a> · 캐릭터: <a href="https://adminmrobo.github.io/ahnboat_lab_gallery/">연구실 식구 갤러리</a> · 페르소나: NVIDIA Nemotron-Personas (Korea · Japan · USA · Vietnam, CC BY 4.0), 법무부·교육부 통계(2025) 근거 자체 설정
 </footer>
 <script>
-const LANG = {ko:"한국어", en:"English", ja:"日本語", vi:"Tiếng Việt", zh:"中文", ru:"Русский", uz:"Oʻzbekcha"};
-const BASIC = g => g.replace(/\(.*\)/, "");
-let R = {}, ORDER = [], REV = [], filter = "전체";
+const Q = new URLSearchParams(location.search);
+const EMBED = Q.get("embed") === "1";
+if (EMBED) document.body.classList.add("embed");
+const LIMIT = EMBED ? (parseInt(Q.get("n")) || 4) : 999;
+const LANGS = ["ko","en","zh","ja","uz","ru","vi"];
+let lang = (()=>{let l = Q.get("lang"); try{ l = l || localStorage.getItem("ahnboat-lang"); }catch(e){} return LANGS.includes(l) ? l : "ko";})();
 
+// 화면 문구(원어민 검수 전)
+const T = {
+ kicker:{en:"AHNBOAT LAB · Voice of Visitors",zh:"AHNBOAT LAB · 访客之声",ja:"AHNBOAT LAB · 来訪者の声",uz:"AHNBOAT LAB · Mehmonlar ovozi",ru:"AHNBOAT LAB · Голос посетителей",vi:"AHNBOAT LAB · Tiếng nói khách thăm"},
+ title:{en:"AI Reviewer Guestbook",zh:"AI 评审员访问记录",ja:"AIレビュアー来訪記録",uz:"AI sharhlovchilar tashrif daftari",ru:"Гостевая книга ИИ-рецензентов",vi:"Sổ lưu bút của người đánh giá AI"},
+ lead:{en:"Students, job seekers, workers, researchers and foreign readers living in Korea. AI reviewers visit regularly, read our content and leave reviews. With every visit their records grow, and their questions get deeper.",zh:"大学生、求职者、上班族、研究者，以及在韩国生活的外国读者。AI 评审员定期来访、阅读内容并留下评论。每次来访都会积累记录，下一次的提问也会更深入。",ja:"大学生・就活生・会社員・研究者、そして韓国で暮らす外国人読者まで。AIレビュアーが定期的に訪れ、コンテンツを読んでレビューを残します。訪れるたびに記録が積み重なり、次の質問が深まります。",uz:"Talabalar, ish izlovchilar, xodimlar, tadqiqotchilar va Koreyada yashovchi xorijiy oʻquvchilar. AI sharhlovchilar muntazam kelib, kontentni oʻqiydi va fikr qoldiradi. Har tashrifda yozuvlar koʻpayib, savollar chuqurlashadi.",ru:"Студенты, соискатели, работающие, исследователи и иностранные читатели, живущие в Корее. ИИ-рецензенты регулярно приходят, читают материалы и оставляют отзывы. С каждым визитом их записи растут, а вопросы становятся глубже.",vi:"Sinh viên, người tìm việc, nhân viên, nhà nghiên cứu và độc giả nước ngoài sống tại Hàn Quốc. Người đánh giá AI ghé thăm định kỳ, đọc nội dung và để lại nhận xét. Mỗi lần ghé thăm, hồ sơ dày thêm và câu hỏi sâu hơn."},
+ nb:{en:"These are not real customer reviews.",zh:"这不是真实顾客的评价。",ja:"実在の顧客レビューではありません。",uz:"Bu haqiqiy mijozlar fikri emas.",ru:"Это не отзывы реальных клиентов.",vi:"Đây không phải nhận xét của khách hàng thật."},
+ nd:{en:"They are AI reviewers based on synthetic personas; their growth comes from accumulated visit records, not from model training.",zh:"他们是基于合成人物画像的 AI 评审员，成长来自访问记录的积累，而非模型训练。",ja:"合成ペルソナに基づくAIレビュアーで、成長はモデル学習ではなく来訪記録の蓄積によるものです。",uz:"Ular sintetik personaga asoslangan AI sharhlovchilar; oʻsish model oʻqitishdan emas, tashrif yozuvlarining toʻplanishidan.",ru:"Это ИИ-рецензенты на основе синтетических персон; их рост — накопление записей о визитах, а не обучение модели.",vi:"Họ là người đánh giá AI dựa trên chân dung tổng hợp; sự trưởng thành đến từ hồ sơ ghé thăm tích lũy, không phải từ việc huấn luyện mô hình."},
+ how:{en:"How we made them",zh:"制作原则",ja:"作り方",uz:"Qanday yaratilgan",ru:"Как они созданы",vi:"Cách tạo ra"},
+ more:{en:"See the full guestbook →",zh:"查看全部记录 →",ja:"来訪記録をすべて見る →",uz:"Butun daftarni koʻrish →",ru:"Вся гостевая книга →",vi:"Xem toàn bộ sổ lưu bút →"},
+ roster:{en:"Reviewer growth log",zh:"评审员成长日志",ja:"レビュアー成長日誌",uz:"Sharhlovchilar oʻsish kundaligi",ru:"Дневник роста рецензентов",vi:"Nhật ký trưởng thành"},
+ all:{en:"All",zh:"全部",ja:"すべて",uz:"Hammasi",ru:"Все",vi:"Tất cả"},
+ stu:{en:"Students",zh:"大学生",ja:"大学生",uz:"Talabalar",ru:"Студенты",vi:"Sinh viên"},
+ job:{en:"Job seekers",zh:"求职者",ja:"就活生",uz:"Ish izlovchilar",ru:"Соискатели",vi:"Người tìm việc"},
+ wrk:{en:"Workers",zh:"上班族",ja:"会社員",uz:"Xodimlar",ru:"Работающие",vi:"Người đi làm"},
+ res:{en:"Researchers",zh:"研究者",ja:"研究者",uz:"Tadqiqotchilar",ru:"Исследователи",vi:"Nhà nghiên cứu"},
+ frn:{en:"Foreign residents",zh:"在韩外国人",ja:"在韓外国人",uz:"Koreyadagi xorijiylar",ru:"Иностранцы в Корее",vi:"Người nước ngoài tại Hàn"},
+ liked:{en:"Liked",zh:"喜欢",ja:"良かった点",uz:"Yoqdi",ru:"Понравилось",vi:"Điểm hay"},
+ hard:{en:"Hard part",zh:"难点",ja:"難しかった所",uz:"Qiyin joy",ru:"Сложно",vi:"Chỗ khó"},
+ sugg:{en:"Suggestion",zh:"建议",ja:"提案",uz:"Taklif",ru:"Предложение",vi:"Đề xuất"},
+ revisit:{en:"Revisit",zh:"回访",ja:"再訪",uz:"Qayta tashrif",ru:"Повторный визит",vi:"Ghé lại"},
+ lvup:{en:"Level up!",zh:"升级！",ja:"レベルアップ！",uz:"Daraja oshdi!",ru:"Новый уровень!",vi:"Lên cấp!"},
+ orig:{en:"Original",zh:"原文",ja:"原文",uz:"Asl matn",ru:"Оригинал",vi:"Bản gốc"},
+ ko:{en:"Korean translation",zh:"韩文翻译",ja:"韓国語訳",uz:"Koreyscha tarjima",ru:"Перевод на корейский",vi:"Bản dịch tiếng Hàn"},
+ visits:{en:"visits",zh:"次来访",ja:"回来訪",uz:"tashrif",ru:"визитов",vi:"lần ghé"},
+ learned:{en:"concepts learned",zh:"个已学概念",ja:"個の概念を習得",uz:"oʻrganilgan tushuncha",ru:"освоено понятий",vi:"khái niệm đã học"},
+ open:{en:"open notes",zh:"条待回访",ja:"件の再訪待ち",uz:"ochiq eslatma",ru:"открытых замечаний",vi:"góp ý đang mở"},
+ none:{en:"No reviews in this group yet.",zh:"这一组还没有评论。",ja:"このグループのレビューはまだありません。",uz:"Bu guruhda hali sharh yoʻq.",ru:"В этой группе пока нет отзывов.",vi:"Nhóm này chưa có nhận xét."},
+ builds:{en:"Builds on",zh:"延续自",ja:"前回から",uz:"Avvalgisiga tayanadi",ru:"Опирается на",vi:"Nối tiếp"},
+ ai:{en:"AI reviewer · synthetic persona",zh:"AI 评审员 · 合成人物画像",ja:"AIレビュアー · 合成ペルソナ",uz:"AI sharhlovchi · sintetik persona",ru:"ИИ-рецензент · синтетическая персона",vi:"Người đánh giá AI · chân dung tổng hợp"}
+};
+const KO = {all:"전체",stu:"대학생",job:"취준생",wrk:"직장인",res:"연구자",frn:"한국 사는 외국인",liked:"좋았던 점",hard:"어려웠던 곳",sugg:"제안",revisit:"재방문",lvup:"레벨 업!",orig:"원문",ko:"한국어 번역",visits:"번 방문",learned:"개 개념 익힘",open:"건 재방문 대기",none:"아직 이 무리의 후기가 없습니다.",builds:"이어서",ai:"AI 리뷰어 · 합성 페르소나 기반"};
+const t = k => lang === "ko" ? (KO[k] || null) : ((T[k] && T[k][lang]) || KO[k] || null);
+function applyStatic(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(el => {
+    if (!el.dataset.ko) el.dataset.ko = el.textContent;
+    const k = el.dataset.t; el.textContent = lang === "ko" ? el.dataset.ko : ((T[k] && T[k][lang]) || el.dataset.ko);
+  });
+}
+
+const GROUPS = [["all",null],["stu","대학생"],["job","취준생"],["wrk","직장인"],["res","연구자"],["frn","외국인"]];
+const COLORS = {"대학생":"#8b5cf6","취준생":"#0ea5e9","직장인":"#14b8a6","연구자":"#f59e0b","시민":"#94a3b8"};
+const EXPR = {happy:"E01_happy", thinking:"E09_thinking", neutral:"E13_neutral"};
+let R = {}, P = {}, REV = [], LV = [], DATA = null, filter = "all";
+const base = g => String(g || "").replace(/\(.*\)/, "");
 function esc(s){return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function colorOf(r){const m = {"대학생":"#8b5cf6","취준생":"#0ea5e9","직장인":"#14b8a6","연구자":"#f59e0b","시민":"#94a3b8"}; return m[BASIC(r.group).replace("(예비)","")] || "#64748b";}
-function avatar(r){
-  const src = `characters/${r.key}/${r.key}_E13_neutral.png`;
-  const fb = `<div class="avf" style="background:${colorOf(r)}">${esc(r.name.slice(-2))}</div>`;
-  return `<img class="av" src="${src}" alt="${esc(r.name)}" onerror="this.outerHTML=this.dataset.fb" data-fb='${fb.replace(/'/g,"&#39;")}'>`;
-}
-function stars(n){n = Math.max(0, Math.min(5, n|0)); return "★".repeat(n) + "☆".repeat(5-n);}
 
-function renderFilters(){
-  const groups = ["전체", "대학생", "취준생", "직장인", "연구자", "외국인"];
-  document.getElementById("filters").innerHTML = groups.map(g =>
-    `<button class="chip" aria-pressed="${g===filter}" data-g="${g}">${g}</button>`).join("");
-  document.querySelectorAll(".chip").forEach(b => b.onclick = () => {filter = b.dataset.g; renderFilters(); renderReviews();});
+function pic(r, expr, cls){
+  const files = [];
+  if (expr && EXPR[expr]) files.push(`characters/${r.key}/${r.key}_${EXPR[expr]}.png`);
+  files.push(`characters/${r.key}/${r.key}_E13_neutral.png`);
+  const col = COLORS[base(r.group).replace("(예비)","")] || "#64748b";
+  const ini = r.lang === "ko" ? r.name.replace(/\s/g,"").slice(-2) : r.name_en.split(/\s+/).map(w => w[0]).join("").slice(0,2).toUpperCase();
+  const fb = `<div class="fb ${cls||""}" style="background:${col}">${esc(ini)}</div>`;
+  return `<img class="pic ${cls||""}" alt="${esc(r.name)}" src="${files[0]}" data-alt="${files.slice(1).join("|")}" data-fb="${esc(fb)}" onerror="nextPic(this)">`;
 }
+window.nextPic = img => {
+  const rest = (img.dataset.alt || "").split("|").filter(Boolean);
+  if (rest.length){ img.dataset.alt = rest.slice(1).join("|"); img.src = rest[0]; }
+  else { const d = document.createElement("div"); d.innerHTML = img.dataset.fb; img.replaceWith(d.firstChild); }
+};
+const stars = n => {n = Math.max(0, Math.min(5, n|0)); return "★".repeat(n) + "☆".repeat(5-n);};
+function lvTitle(p){ return p ? `Lv.${p.level} ${p.title}` : "Lv.1"; }
+
 function match(r){
-  if (filter === "전체") return true;
-  if (filter === "외국인") return r.lang !== "ko";
-  return BASIC(r.group) === filter;
+  if (filter === "all") return true;
+  if (filter === "frn") return r.lang !== "ko";
+  return base(r.group) === GROUPS.find(g => g[0] === filter)[1];
 }
-function renderReviews(){
-  const box = document.getElementById("reviews");
-  const list = REV.filter(v => R[v.reviewer] && match(R[v.reviewer]));
-  if (!list.length){box.innerHTML = `<p class="empty">아직 이 무리의 후기가 없습니다.</p>`; return;}
+function renderFilters(){
+  document.getElementById("filters").innerHTML = GROUPS.map(([k]) =>
+    `<button class="chip" aria-pressed="${k===filter}" data-g="${k}">${esc(t(k))}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(b => b.onclick = () => {filter = b.dataset.g; renderFilters(); renderFeed();});
+}
+function lines(o){
+  return `<div class="ln3"><span class="i">👍</span><span><b>${esc(t("liked"))}</b> · ${esc(o.liked)}</span>
+    <span class="i">🤔</span><span><b>${esc(t("hard"))}</b> · ${esc(o.hard)}</span>
+    <span class="i">💡</span><span><b>${esc(t("sugg"))}</b> · ${esc(o.suggest)}</span></div>`;
+}
+function renderFeed(){
+  const box = document.getElementById("feed");
+  const list = REV.filter(v => R[v.reviewer] && match(R[v.reviewer])).slice(0, LIMIT);
+  if (!list.length){ box.innerHTML = `<p class="empty">${esc(t("none"))}</p>`; report(); return; }
   box.innerHTML = list.map(v => {
-    const r = R[v.reviewer];
-    const orig = v.original ? `<details><summary>${esc(LANG[v.lang] || v.lang)} 원문 보기</summary>
-      <div class="row"><span class="k l">좋았던 점</span><span>${esc(v.original.liked)}</span></div>
-      <div class="row"><span class="k h">어려웠던 곳</span><span>${esc(v.original.hard)}</span></div>
-      <div class="row"><span class="k s">제안</span><span>${esc(v.original.suggest)}</span></div></details>` : "";
-    return `<article class="card">
-      <div class="who">${avatar(r)}<div><div class="name">${esc(r.name)}<span class="tag">${esc(r.group)}</span>${r.lang!=="ko"?`<span class="tag">${esc(LANG[r.lang]||r.lang)}판 리뷰</span>`:""}</div>
-      <div class="meta">${esc(r.age)}세 · ${esc(r.region)} · ${esc(r.job)}</div></div>
-      <div class="stars" aria-label="별점 ${v.stars}점">${stars(v.stars)}</div></div>
-      <div class="target">📖 <a href="${esc(v.content.url)}" target="_blank" rel="noopener">${esc(v.content.title)}</a> · <span class="meta">${esc(v.date)} 방문</span></div>
-      <div class="row"><span class="k l">좋았던 점</span><span>${esc(v.liked)}</span></div>
-      <div class="row"><span class="k h">어려웠던 곳</span><span>${esc(v.hard)}</span></div>
-      <div class="row"><span class="k s">제안</span><span>${esc(v.suggest)}</span></div>
-      ${orig}
-      <div class="badge">🤖 ${esc(v.badge || "AI 리뷰어 · 합성 페르소나 기반")}</div>
-    </article>`;
+    const r = R[v.reviewer], p = P[v.reviewer];
+    const own = v.original && v.lang === lang;               // 리뷰어 언어로 보는 중이면 원문을 본문으로
+    const main = own ? v.original : v;
+    const other = v.original ? (own ? {label:t("ko"), o:v} : {label:`${t("orig")} (${v.lang})`, o:v.original}) : null;
+    const lvl = v.level_at_visit ? `Lv.${v.level_at_visit}` : lvTitle(p);
+    return `<article class="visit">
+      <div class="char">${pic(r, v.expression)}<div class="nm">${esc(r.name)}</div><div class="gp">${esc(r.group)}</div><span class="lv">${esc(lvl)}</span></div>
+      <div class="bubble">
+        <div class="top"><span class="stars" aria-label="${v.stars}/5">${stars(v.stars)}</span>
+          ${v.revisit ? `<span class="tag re">↻ ${esc(t("revisit"))}</span>` : ""}
+          ${v.level_up ? `<span class="tag up">⬆ ${esc(t("lvup"))}</span>` : ""}
+          ${r.lang !== "ko" ? `<span class="tag ln">${esc(r.lang.toUpperCase())}</span>` : ""}
+          <span class="date">${esc(v.date)}</span></div>
+        <div class="what">📖 <a href="${esc(v.content.url)}" target="_blank" rel="noopener">${esc(v.content.title)}</a></div>
+        ${lines(main)}
+        ${v.followup ? `<div class="follow">↻ ${esc(v.followup.issue)} → <b>${esc(v.followup.result)}</b></div>` : ""}
+        ${v.builds_on && v.builds_on.length ? `<div class="builds">🔗 ${esc(t("builds"))}: ${esc(v.builds_on.join(", "))}</div>` : ""}
+        ${other ? `<details><summary>${esc(other.label)}</summary>${lines(other.o)}</details>` : ""}
+        <div class="ai">🤖 ${esc(t("ai"))}</div>
+      </div></article>`;
+  }).join("");
+  report();
+}
+function renderRoster(){
+  if (EMBED) return;
+  const max = Math.max(...LV.map(l => l.visits), 1);
+  document.getElementById("roster").innerHTML = DATA.groups["상시"].map(k => {
+    const r = R[k], p = P[k] || {visits:0, learned:[], followups:[], level:1, title:""};
+    const nxt = LV.find(l => l.visits > p.visits); const prev = [...LV].reverse().find(l => l.visits <= p.visits) || LV[0];
+    const pct = nxt ? Math.round(100 * (p.visits - prev.visits) / (nxt.visits - prev.visits)) : 100;
+    const openN = (p.followups || []).filter(f => f.status === "열림").length;
+    return `<div class="rc">${pic(r, null)}<div><b>${esc(r.name)}</b> <span class="lv">${esc(lvTitle(p))}</span>
+      <div class="note">${esc(r.group)} · ${esc(r.region)}</div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="note">${num(p.visits,"visits")} · ${num((p.learned||[]).length,"learned")} · ${num(openN,"open")}</div>
+      <div class="note">“${esc(p.growth_note || "")}”</div></div></div>`;
   }).join("");
 }
-function renderRoster(data){
-  document.getElementById("roster").innerHTML = data.groups["상시"].map(k => {
-    const r = R[k];
-    return `<div class="rc">${avatar(r)}<div><b>${esc(r.name)}</b> <span class="meta">${esc(r.group)}</span>
-      <div class="meta">${esc(r.age)}세 · ${esc(r.region)}</div><div class="lens">보는 것: ${esc(r.review_lens)}</div></div></div>`;
-  }).join("");
-}
+function num(n, k){ return lang === "ko" ? `${n}${t(k)}` : `${n} ${t(k)}`; }
+function report(){ try{ parent.postMessage({type:"ahnboat-catalog-height", source:"reviewers", height:document.documentElement.scrollHeight}, "*"); }catch(e){} }
+window.addEventListener("message", e => {
+  const d = e.data || {};
+  if ((d.type === "ahnboat-lang-set" || d.type === "ahnboat-lang") && LANGS.includes(d.lang)){ lang = d.lang; applyStatic(); renderFilters(); renderFeed(); renderRoster(); }
+});
+window.addEventListener("storage", e => { if (e.key === "ahnboat-lang" && LANGS.includes(e.newValue)){ lang = e.newValue; applyStatic(); renderFilters(); renderFeed(); renderRoster(); } });
+window.addEventListener("resize", report);
+
 (async () => {
   try{
-    const data = await (await fetch("reviewers/reviewers.json", {cache:"no-cache"})).json();
-    data.reviewers.forEach(r => R[r.key] = r);
-    const idx = await (await fetch("reviews/index.json", {cache:"no-cache"})).json();
-    REV = (await Promise.all(idx.files.map(f => fetch("reviews/" + f).then(x => x.json()).catch(() => null)))).filter(Boolean);
-    REV.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    renderFilters(); renderReviews(); renderRoster(data);
-  }catch(e){
-    document.getElementById("reviews").innerHTML = `<p class="empty">후기를 불러오지 못했습니다.</p>`;
-  }
+    const j = u => fetch(u, {cache:"no-cache"}).then(x => x.json());
+    DATA = await j("reviewers/reviewers.json"); DATA.reviewers.forEach(r => R[r.key] = r);
+    LV = (await j("reviewers/levels.json")).levels;
+    await Promise.all(DATA.reviewers.map(r => j(`reviewers/progress/${r.key}.json`).then(p => P[r.key] = p).catch(() => {})));
+    const idx = await j("reviews/index.json");
+    REV = (await Promise.all(idx.files.map(f => j("reviews/" + f).catch(() => null)))).filter(Boolean);
+    REV.sort((a, b) => (b.date || "").localeCompare(a.date || "") || (b.visit_no||0) - (a.visit_no||0));
+    applyStatic(); renderFilters(); renderFeed(); renderRoster(); setTimeout(report, 400);
+  }catch(e){ document.getElementById("feed").innerHTML = `<p class="empty">후기를 불러오지 못했습니다.</p>`; report(); }
 })();
 </script>
 </body>

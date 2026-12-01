@@ -33,6 +33,14 @@ def face_prompt(r):
             "Match the attached character sheet exactly. Centered, plenty of margin, no text.")
 
 
+def expr_prompt(r, kind):
+    face = {"happy": "a bright happy smile with eyes curved, one hand giving a small thumbs up near the chin",
+            "thinking": "a thoughtful puzzled look, eyebrows slightly raised, one finger touching the chin, looking slightly up"}[kind]
+    return (f"Square 1:1 pixel art avatar of {r['name_en']}, head and shoulders, {face}. "
+            f"{STYLE}. Character: {r['visual_en']}. Color palette: {r['palette']}. "
+            "Same framing, size and outfit as the neutral face avatar; match the attached character sheet and neutral face exactly. No text.")
+
+
 def main():
     out = []
     for r in R["reviewers"]:
@@ -42,6 +50,10 @@ def main():
                     "image": f"{base}_sheet.png", "prompt_en": sheet_prompt(r), "negative_en": NEG})
         out.append({"id": f"{k}_face", "title": f"{r['name']} 얼굴(기본)", "characters": [k],
                     "image": f"{base}_E13_neutral.png", "prompt_en": face_prompt(r), "negative_en": NEG})
+        out.append({"id": f"{k}_happy", "title": f"{r['name']} 얼굴(기쁨)", "characters": [k],
+                    "image": f"{base}_E01_happy.png", "prompt_en": expr_prompt(r, "happy"), "negative_en": NEG})
+        out.append({"id": f"{k}_thinking", "title": f"{r['name']} 얼굴(생각)", "characters": [k],
+                    "image": f"{base}_E09_thinking.png", "prompt_en": expr_prompt(r, "thinking"), "negative_en": NEG})
         (ROOT / "characters" / k).mkdir(parents=True, exist_ok=True)
     (ROOT / "characters" / "prompts.json").write_text(json.dumps({"note": "AHNBOAT AI 리뷰어 그림 프롬프트(갤러리 수집용)", "items": out},
                                                                  ensure_ascii=False, indent=2) + "\n")
@@ -64,7 +76,7 @@ def main():
                f"- 무리: {r['group']} · 리뷰 언어: {r['lang']} · 출처: {r['source']}" + (f" · 출신: {r['origin']} · 체류: {r['stay']}" if r.get('origin') else ""), f"- 나이·성별: {r['age']}세 · {r['sex']}", f"- 지역: {r['region']}", f"- 하는 일: {r['job']}",
                f"- 학력: {r['education']}", f"- 성격·관심: {r['traits']}", f"- 리뷰에서 보는 것: {r['review_lens']}",
                f"- 말투: {r['voice']}", f"- 그림 색: {r['palette']}", "",
-               f"그림 파일: `characters/{k}/{k}_sheet.png`(설정 시트), `characters/{k}/{k}_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json)."]
+               f"그림 파일: `characters/{k}/{k}_sheet.png`(설정 시트), `{k}_E13_neutral.png`(얼굴 기본), `{k}_E01_happy.png`(기쁨), `{k}_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json)."]
     (ROOT / "reviewers" / "README.md").write_text("\n".join(md) + "\n")
     print("ok", len(out))
 

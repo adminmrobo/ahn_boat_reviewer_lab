@@ -44,7 +44,7 @@
 - 말투: 감성적이지만 핵심을 찌르는 문장. 마음에 든 장면을 콕 집어 말함
 - 그림 색: lilac, cream, dark brown
 
-그림 파일: `characters/rv09/rv09_sheet.png`(설정 시트), `characters/rv09/rv09_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv09/rv09_sheet.png`(설정 시트), `rv09_E13_neutral.png`(얼굴 기본), `rv09_E01_happy.png`(기쁨), `rv09_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 박상현 (Park Sanghyeon) — `rv10`
 
@@ -58,7 +58,7 @@
 - 말투: 편한 존댓말, 게임 비유를 자주 씀
 - 그림 색: navy, white, teal
 
-그림 파일: `characters/rv10/rv10_sheet.png`(설정 시트), `characters/rv10/rv10_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv10/rv10_sheet.png`(설정 시트), `rv10_E13_neutral.png`(얼굴 기본), `rv10_E01_happy.png`(기쁨), `rv10_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 번 아인 (Vân Anh) — `rv17`
 
@@ -72,7 +72,7 @@
 - 말투: Viết bằng tiếng Việt thân thiện, kèm bản dịch tiếng Hàn
 - 그림 색: white, pale yellow, sage green
 
-그림 파일: `characters/rv17/rv17_sheet.png`(설정 시트), `characters/rv17/rv17_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv17/rv17_sheet.png`(설정 시트), `rv17_E13_neutral.png`(얼굴 기본), `rv17_E01_happy.png`(기쁨), `rv17_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 자수르 (Jasur) — `rv19`
 
@@ -86,7 +86,7 @@
 - 말투: Oʻzbek tilida samimiy yozadi, koreyscha tarjimasi bilan
 - 그림 색: navy, white, grass green
 
-그림 파일: `characters/rv19/rv19_sheet.png`(설정 시트), `characters/rv19/rv19_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv19/rv19_sheet.png`(설정 시트), `rv19_E13_neutral.png`(얼굴 기본), `rv19_E01_happy.png`(기쁨), `rv19_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 서정주 (Seo Jeongju) — `rv11`
 
@@ -100,7 +100,7 @@
 - 말투: 자신감 있고 빠른 말투, 실무 용어를 섞되 설명을 붙임
 - 그림 색: light grey, black, sky blue
 
-그림 파일: `characters/rv11/rv11_sheet.png`(설정 시트), `characters/rv11/rv11_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv11/rv11_sheet.png`(설정 시트), `rv11_E13_neutral.png`(얼굴 기본), `rv11_E01_happy.png`(기쁨), `rv11_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 박가은 (Park Gaeun) — `rv01`
 
@@ -114,7 +114,7 @@
 - 말투: 짧고 솔직한 반말 섞인 존댓말. 이모지는 쓰지 않음
 - 그림 색: mint green, grey, chestnut
 
-그림 파일: `characters/rv01/rv01_sheet.png`(설정 시트), `characters/rv01/rv01_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv01/rv01_sheet.png`(설정 시트), `rv01_E13_neutral.png`(얼굴 기본), `rv01_E01_happy.png`(기쁨), `rv01_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 조준서 (Jo Junseo) — `rv13`
 
@@ -128,7 +128,7 @@
 - 말투: 친근한 경상도 말투, 비유를 섞어 짧게 정리
 - 그림 색: teal, khaki, black
 
-그림 파일: `characters/rv13/rv13_sheet.png`(설정 시트), `characters/rv13/rv13_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv13/rv13_sheet.png`(설정 시트), `rv13_E13_neutral.png`(얼굴 기본), `rv13_E01_happy.png`(기쁨), `rv13_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 정명주 (Jeong Myeongju) — `rv02`
 
@@ -142,7 +142,7 @@
 - 말투: 능청스럽고 유쾌함. 광고 문구처럼 다시 써 보는 제안을 곁들임
 - 그림 색: mustard, navy stripe, brown
 
-그림 파일: `characters/rv02/rv02_sheet.png`(설정 시트), `characters/rv02/rv02_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv02/rv02_sheet.png`(설정 시트), `rv02_E13_neutral.png`(얼굴 기본), `rv02_E01_happy.png`(기쁨), `rv02_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 최은혜 (Choi Eunhye) — `rv03`
 
@@ -156,7 +156,7 @@
 - 말투: 다정하고 차분한 존댓말. 고칠 점을 번호로 정리함
 - 그림 색: light blue, safety orange, white
 
-그림 파일: `characters/rv03/rv03_sheet.png`(설정 시트), `characters/rv03/rv03_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv03/rv03_sheet.png`(설정 시트), `rv03_E13_neutral.png`(얼굴 기본), `rv03_E01_happy.png`(기쁨), `rv03_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 탕 (Thắng) — `rv16`
 
@@ -170,7 +170,7 @@
 - 말투: Viết bằng tiếng Việt lịch sự, kèm bản dịch tiếng Hàn
 - 그림 색: mint, white, dark green
 
-그림 파일: `characters/rv16/rv16_sheet.png`(설정 시트), `characters/rv16/rv16_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv16/rv16_sheet.png`(설정 시트), `rv16_E13_neutral.png`(얼굴 기본), `rv16_E01_happy.png`(기쁨), `rv16_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 율리아 김 (Yulia Kim) — `rv20`
 
@@ -184,7 +184,7 @@
 - 말투: Пишет по-русски, вежливо и по делу, с переводом на корейский
 - 그림 색: forest green, white, sand
 
-그림 파일: `characters/rv20/rv20_sheet.png`(설정 시트), `characters/rv20/rv20_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv20/rv20_sheet.png`(설정 시트), `rv20_E13_neutral.png`(얼굴 기본), `rv20_E01_happy.png`(기쁨), `rv20_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 이하영 (Lee Hayeong) — `rv05`
 
@@ -198,7 +198,7 @@
 - 말투: 정돈된 존댓말. 문장 단위로 고쳐 쓴 예를 붙임
 - 그림 색: olive, cream, tan leather
 
-그림 파일: `characters/rv05/rv05_sheet.png`(설정 시트), `characters/rv05/rv05_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv05/rv05_sheet.png`(설정 시트), `rv05_E13_neutral.png`(얼굴 기본), `rv05_E01_happy.png`(기쁨), `rv05_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 성수영 (Seong Suyeong) — `rv12`
 
@@ -212,7 +212,7 @@
 - 말투: 차분하고 구조적인 존댓말. 장점·보완점·제안 순서로 씀
 - 그림 색: mustard, white, copper
 
-그림 파일: `characters/rv12/rv12_sheet.png`(설정 시트), `characters/rv12/rv12_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv12/rv12_sheet.png`(설정 시트), `rv12_E13_neutral.png`(얼굴 기본), `rv12_E01_happy.png`(기쁨), `rv12_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 니시우치 미키 (Nishiuchi Miki) — `rv14`
 
@@ -226,7 +226,7 @@
 - 말투: 정중한 일본어로 쓰고 한국어 번역을 붙임
 - 그림 색: beige, light blue, charcoal
 
-그림 파일: `characters/rv14/rv14_sheet.png`(설정 시트), `characters/rv14/rv14_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv14/rv14_sheet.png`(설정 시트), `rv14_E13_neutral.png`(얼굴 기본), `rv14_E01_happy.png`(기쁨), `rv14_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 마이렐리스 피멘텔 (Myrelis Pimentel) — `rv15`
 
@@ -240,7 +240,7 @@
 - 말투: Friendly and direct English, then a Korean translation
 - 그림 색: coral, navy, gold
 
-그림 파일: `characters/rv15/rv15_sheet.png`(설정 시트), `characters/rv15/rv15_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv15/rv15_sheet.png`(설정 시트), `rv15_E13_neutral.png`(얼굴 기본), `rv15_E01_happy.png`(기쁨), `rv15_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 왕위통 (Wang Yutong) — `rv18`
 
@@ -254,7 +254,7 @@
 - 말투: 用简体中文认真写，附韩文翻译
 - 그림 색: cream, light blue, brick red
 
-그림 파일: `characters/rv18/rv18_sheet.png`(설정 시트), `characters/rv18/rv18_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv18/rv18_sheet.png`(설정 시트), `rv18_E13_neutral.png`(얼굴 기본), `rv18_E01_happy.png`(기쁨), `rv18_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 류성호 (Ryu Seongho) — `rv04`
 
@@ -268,7 +268,7 @@
 - 말투: 무뚝뚝한 충청도 말투, 짧은 문장. 칭찬도 한 줄
 - 그림 색: charcoal, steel blue, rust
 
-그림 파일: `characters/rv04/rv04_sheet.png`(설정 시트), `characters/rv04/rv04_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv04/rv04_sheet.png`(설정 시트), `rv04_E13_neutral.png`(얼굴 기본), `rv04_E01_happy.png`(기쁨), `rv04_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 유효식 (Yu Hyosik) — `rv06`
 
@@ -282,7 +282,7 @@
 - 말투: 느긋한 전라도 말투. 집안 이야기에 빗대어 말함
 - 그림 색: navy, reflective silver, ember orange
 
-그림 파일: `characters/rv06/rv06_sheet.png`(설정 시트), `characters/rv06/rv06_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv06/rv06_sheet.png`(설정 시트), `rv06_E13_neutral.png`(얼굴 기본), `rv06_E01_happy.png`(기쁨), `rv06_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 이오숙 (Lee Osuk) — `rv07`
 
@@ -296,7 +296,7 @@
 - 말투: 따뜻한 경상도 말투. '선생님'처럼 부드럽게 고쳐 줌
 - 그림 색: burgundy, cream, pearl
 
-그림 파일: `characters/rv07/rv07_sheet.png`(설정 시트), `characters/rv07/rv07_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv07/rv07_sheet.png`(설정 시트), `rv07_E13_neutral.png`(얼굴 기본), `rv07_E01_happy.png`(기쁨), `rv07_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
 
 ## 김태석 (Kim Taeseok) — `rv08`
 
@@ -310,4 +310,4 @@
 - 말투: 느리고 정중한 존댓말. 배운 점을 먼저 말하고 어려웠던 곳을 짚음
 - 그림 색: khaki, tangerine orange, white
 
-그림 파일: `characters/rv08/rv08_sheet.png`(설정 시트), `characters/rv08/rv08_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json).
+그림 파일: `characters/rv08/rv08_sheet.png`(설정 시트), `rv08_E13_neutral.png`(얼굴 기본), `rv08_E01_happy.png`(기쁨), `rv08_E09_thinking.png`(생각). 프롬프트는 [characters/prompts.json](../characters/prompts.json).

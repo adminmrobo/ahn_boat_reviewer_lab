@@ -1,0 +1,30 @@
+<!-- AHNBOAT LAB · 고객의 목소리(AI 리뷰어 방문록) 코너 — WordPress '사용자 정의 HTML' 블록
+     위치: Ahn's Schedule 블록 아래, '맨 아래'(배웅 배너) 블록 바로 위
+     폭 규칙: 첫 줄 div는 홈페이지 다른 블록과 같은 폭 규칙(테마의 650px 제한 풀기)
+     언어: '주인장은 누구?'·'맨 아래' 인라인 블록이 iframe.ahnboat-embed에 언어를 중계하므로 class를 그대로 둔다 -->
+<div style="width:min(1800px,100vw - 40px) !important;max-width:none !important;margin-left:calc(50% - min(900px,50vw - 20px)) !important;margin-right:0 !important;">
+  <iframe id="ahnboat-reviewers" class="ahnboat-embed"
+    src="https://adminmrobo.github.io/ahn_boat_reviewer_lab/?embed=1&n=4"
+    title="AHNBOAT LAB · 고객의 목소리 — AI 리뷰어 방문록"
+    loading="lazy"
+    style="width:100% !important;height:760px;border:0 !important;display:block !important;background:#fff;"></iframe>
+</div>
+<script>
+(function(){
+  var f = document.getElementById("ahnboat-reviewers");
+  if (!f) return;
+  // 처음 열 때 고른 언어를 넘김
+  try {
+    var l = localStorage.getItem("ahnboat-lang");
+    if (l && l !== "ko") f.src = f.src + "&lang=" + encodeURIComponent(l);
+  } catch (e) {}
+  // 높이 자동 맞춤(방문록이 보내는 높이 메시지)
+  window.addEventListener("message", function(e){
+    if (!/\.github\.io$/.test(new URL(e.origin).hostname)) return;
+    var d = e.data || {};
+    if (d.type === "ahnboat-catalog-height" && d.source === "reviewers" && d.height) {
+      f.style.height = Math.ceil(d.height + 8) + "px";
+    }
+  });
+})();
+</script>
