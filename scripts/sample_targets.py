@@ -54,11 +54,13 @@ def korea():
 
 
 FOREIGN = [
-    # slot, target, dataset, 직업·학력 칸 정규식, 나이
+    # 외국인은 ahnboat.xyz 번역 언어(영·중·일·우즈베크·러·베트남) 국가로 한정.
+    # NVIDIA 공개분에 중국·우즈베키스탄·러시아판은 없어 영어권(미국)·일본·베트남만 뽑는다.
+    # slot, target, dataset, 직업·학력 정규식, 나이
     ("rv14", "외국인(일본·대학원생)", "nvidia/Nemotron-Personas-Japan", r"学生|大学院|研究", (21, 30)),
     ("rv15", "외국인(미국·연구자)", "nvidia/Nemotron-Personas-USA", r"^postsecondary_teacher$|scientist|operations_research_analyst", (26, 40)),
     ("rv16", "외국인(베트남·IT 직장인)", "nvidia/Nemotron-Personas-Vietnam", r"^Kỹ sư phần mềm$|^Lập trình viên$", (23, 32)),
-    ("rv17", "외국인(싱가포르·직장인)", "nvidia/Nemotron-Personas-Singapore", r"Information|Communication|Infocomm|Professional, Scientific", (24, 36)),
+    ("rv17", "외국인(베트남·대학생)", "nvidia/Nemotron-Personas-Vietnam", r"^Sinh viên đại học$", (19, 24)),
 ]
 
 
@@ -83,7 +85,7 @@ def foreign():
         if "age" in df.columns and df["age"].dtype.is_numeric():
             df = df.filter((pl.col("age") >= a0) & (pl.col("age") <= a1))
         cols = [c for c in (("industry",) if "Singapore" in ds else ("occupation", "education_level")) if c in df.columns]
-        if "Singapore" in ds:
+        if False:  # (싱가포르 제외)
             df = df.filter(pl.col("occupation") == "Professional")
             print("sg industries", df["industry"].value_counts(sort=True).head(15).to_dicts())
         m = df.filter(pl.any_horizontal([pl.col(c).cast(pl.String).str.contains("(?i)" + rx) for c in cols]))
