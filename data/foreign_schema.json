@@ -1,12 +1,9 @@
 {
-  "nvidia/Nemotron-Personas-Finance-Japan": {
+  "nvidia/Nemotron-Personas-Japan": {
     "license": "cc-by-4.0",
     "rows": 125000,
     "columns": {
       "uuid": "String",
-      "finance_persona": "String",
-      "financial_behavior_persona": "String",
-      "financial_concerns_persona": "String",
       "professional_persona": "String",
       "sports_persona": "String",
       "arts_persona": "String",
@@ -15,97 +12,232 @@
       "persona": "String",
       "cultural_background": "String",
       "skills_and_expertise": "String",
-      "hobbies_and_interests": "String",
       "skills_and_expertise_list": "String",
+      "hobbies_and_interests": "String",
       "hobbies_and_interests_list": "String",
       "career_goals_and_ambitions": "String",
-      "financial_background": "String",
-      "money_attribute": "String",
-      "financial_plan": "String",
-      "household_background": "String",
-      "parent_background": "String",
       "sex": "String",
       "age": "Int64",
       "marital_status": "String",
-      "has_child": "String",
       "education_level": "String",
       "occupation": "String",
-      "employment_status": "String",
-      "work_state": "String",
-      "personal_income": "String",
-      "household_kind": "String",
-      "family_type": "String",
-      "relationship": "String",
-      "household_size": "String",
-      "household_class": "String",
-      "household_financial_assets": "String",
-      "housing_type": "String",
-      "has_car": "String",
-      "consumption_propensity": "String",
-      "financial_literacy": "String",
-      "financial_assets_held": "String",
-      "securities_mix": "String",
-      "health_consciousness": "String",
-      "has_smartphone": "String",
-      "use_internet": "String",
-      "prefecture": "String",
-      "city": "String",
       "region": "String",
       "area": "String",
+      "prefecture": "String",
       "country": "String"
     },
-    "first_row": {
-      "uuid": "3b38da9499de5ace8a229ad5dcee8a45",
-      "finance_persona": "山辺 楓人は、給与の手取り額から生活費を差し引いた金額の多くを、確実に貯蓄に回している。彼は不況期の記憶から、リスクのある運用を避け、定期預金や貯蓄型生命保険など、元本が保証された形で資産を積み上げる。",
-      "financial_behavior_persona": "山辺 楓人は、知人から投資などで効率的に資産を増やす話を聞いても、耳を貸さず静かに聞き流す。彼は誰かに相談して決めるのではなく、過去の経済状況や自身の知識に基づき、独りで慎重に判断を下す。",
-      "financial_concerns_persona": "山辺 楓人は、住宅ローンの完済を急ぐ一方で、急な病気や怪我による出費への備えに強い不安を抱いている。彼は常に十分な現金を確保しておくことで、精神的な安定を保とうと努めている。",
-      "professional_persona": "山辺 楓人は、高級家具店の店長として、朝一番に店内の照明と什器の配置を確認し、顧客の視線に合わせた空間作りを行う。彼は最新の海外トレンドを分析して品揃えを更新するが、急激な流行の変遷に追いつけなくなることに不安を感じている。",
-      "sports_persona": "山辺 楓人は、現在ほとんど体を動かす習慣を持っていない。彼は休日に自宅で日曜大工に没頭したり、読書に時間を費やしたりすることを優先しており、意識的に運動する時間を確保してこなかった。",
-      "arts_persona": "山辺 楓人は、休日に自宅で木材を切り出し、棚や小物入れを自作する日曜大工を趣味にしている。彼は店で扱う高級家具の意匠を参考にしながら、細部までこだわった精巧な造形を追求することに喜びを感じる。",
-      "travel_persona": "山辺 楓人は、家具の聖地である北欧の意匠に触れるため、いつか北海道の旭川などの家具産地を巡りたいと考えている。彼は旅に出る際、訪れる場所やルートを分刻みで詳細に書き出し、不測の事態が起きないよう入念に準備する。",
-      "culinary_persona": "山辺 楓人は、素材の味がはっきりとした旬の野菜や、質の良い和牛などの食材を好む。彼は一人暮らしのため簡素な食事が多いが、たまに贅沢な食材を買い込み、時間をかけて丁寧に調理して味わう時間を大切にしている。",
-      "persona": "山辺 楓人は、大阪府で高級家具店の店長を務め、休日は自作家具や読書に没頭しながら、慎重に将来に備えて静かな一人暮らしを送っている。",
-      "cultural_background": "バブル崩壊後の長期不況を20代で経験し、慎重に物事を進める習慣がついた。店長として、常に新しいトレンドの商品を店に並べることで、顧客の好奇心を刺激する工夫を続けている。",
-      "skills_and_expertise": "店長として培った数字の管理や書類作成の技能があり、損益計算には精通している。また、日曜大工を通じて、木材の加工や家具の修理といった実践的な工作技術を身につけた。",
-      "hobbies_and_interests": "平日の夜は一人でゲームに没頭し、休日は図書館で未知の分野の本を読み漁っている。珍しい意匠の家具や美しい工芸品を見つけると、時間を忘れて観察する。",
-      "skills_and_expertise_list": "['損益管理', '店舗運営', '木工工作', '家具修理', '財務知識']",
-      "hobbies_and_interests_list": "['日曜大工', '読書', 'ゲーム', '工芸品鑑賞']",
-      "career_goals_and_ambitions": "定年まで店長として組織を支え、退職後はこれまで学んできた知識を活かし、地域で小さな家具の相談所を開くことを目標としている。",
-      "financial_background": "勤勉に働き、店長としての役職を得たことで年収1330万円に達した。住宅ローンを抱えながらも、生活水準を上げずに手取りの多くを蓄えてきた。",
-      "money_attribute": "将来への不安が強く、常に十分な現金を確保しておきたいと考えている。不況期の記憶から、手元に確実にある預貯金にのみ安心感を覚える。",
-      "financial_plan": "住宅ローンの完済を最優先としつつ、年間に数十万円をかけて趣味の道具を揃えている。金融資産880万円は、急な出費や老後の備えとして、定期預金や生命保険の形で維持する。",
-      "household_background": "離婚後、富田林市の自宅で一人で暮らしている。子供をもうけなかったため、家の中は常に静まり返っている。",
-      "parent_background": "現場監督として忙しく働いていた父の、仕事に対する厳しい姿勢に影響を受けた。他界した母とは、家庭的な食卓を囲んだ記憶がある。",
-      "sex": "男",
-      "age": "54",
-      "marital_status": "離別",
-      "has_child": "なし",
-      "education_level": "高校卒",
-      "occupation": "小売業 中小",
-      "employment_status": "正規の職員・従業員",
-      "work_state": "就業",
-      "personal_income": "1250～1499万円",
-      "household_kind": "一般世帯",
-      "family_type": "単独世帯",
-      "relationship": "世帯主",
-      "household_size": "単身",
-      "household_class": "勤労者世帯",
-      "household_financial_assets": "600–1199万円",
-      "housing_type": "持家世帯・住宅ローンあり",
-      "has_car": "なし",
-      "consumption_propensity": "60%未満",
-      "financial_literacy": "64–80点",
-      "financial_assets_held": "通貨性預貯金（普通預金など）、定期性預貯金、生命保険など",
-      "securities_mix": "非該当",
-      "health_consciousness": "まあよい",
-      "has_smartphone": "あり",
-      "use_internet": "あり",
-      "prefecture": "大阪府",
-      "city": "富田林市",
-      "region": "近畿地方",
-      "area": "西日本",
-      "country": "日本"
-    }
+    "occupation_top": [
+      {
+        "occupation": "介護福祉業 中堅",
+        "count": 5260
+      },
+      {
+        "occupation": "小売業 中小",
+        "count": 3618
+      },
+      {
+        "occupation": "小売業 中堅",
+        "count": 3558
+      },
+      {
+        "occupation": "介護福祉業 中小",
+        "count": 3549
+      },
+      {
+        "occupation": "小売業 大手",
+        "count": 3128
+      },
+      {
+        "occupation": "地方公務員",
+        "count": 2370
+      },
+      {
+        "occupation": "卸売業 中堅",
+        "count": 2112
+      },
+      {
+        "occupation": "介護福祉業 中堅 (現在は引退)",
+        "count": 2030
+      },
+      {
+        "occupation": "建設業 中小",
+        "count": 2003
+      },
+      {
+        "occupation": "介護福祉業 大手",
+        "count": 1971
+      },
+      {
+        "occupation": "卸売業 中小",
+        "count": 1836
+      },
+      {
+        "occupation": "農業",
+        "count": 1805
+      },
+      {
+        "occupation": "輸送用機械器具製造業 大手",
+        "count": 1429
+      },
+      {
+        "occupation": "介護福祉業 中小 (現在は引退)",
+        "count": 1416
+      },
+      {
+        "occupation": "学生",
+        "count": 1309
+      },
+      {
+        "occupation": "小売業 中小 (現在は引退)",
+        "count": 1249
+      },
+      {
+        "occupation": "小売業 中堅 (現在は引退)",
+        "count": 1146
+      },
+      {
+        "occupation": "食料品製造業 中堅",
+        "count": 1132
+      },
+      {
+        "occupation": "保険業 大手",
+        "count": 1059
+      },
+      {
+        "occupation": "小売業 大手 (現在は引退)",
+        "count": 1046
+      },
+      {
+        "occupation": "金融業 大手",
+        "count": 1045
+      },
+      {
+        "occupation": "卸売業 大手",
+        "count": 1000
+      },
+      {
+        "occupation": "郵便業 中堅",
+        "count": 983
+      },
+      {
+        "occupation": "運輸業 中堅",
+        "count": 969
+      },
+      {
+        "occupation": "国家公務員",
+        "count": 902
+      },
+      {
+        "occupation": "地方公務員 (現在は引退)",
+        "count": 849
+      },
+      {
+        "occupation": "診療所 中堅",
+        "count": 786
+      },
+      {
+        "occupation": "病院 中堅",
+        "count": 781
+      },
+      {
+        "occupation": "介護福祉業 大手 (現在は引退)",
+        "count": 769
+      },
+      {
+        "occupation": "助産 中堅",
+        "count": 767
+      },
+      {
+        "occupation": "建設業 中堅",
+        "count": 746
+      },
+      {
+        "occupation": "歯科 中堅",
+        "count": 738
+      },
+      {
+        "occupation": "看護 中堅",
+        "count": 730
+      },
+      {
+        "occupation": "情報サービス業 大手",
+        "count": 718
+      },
+      {
+        "occupation": "郵便業 大手",
+        "count": 679
+      },
+      {
+        "occupation": "運輸業 大手",
+        "count": 675
+      },
+      {
+        "occupation": "郵便業 中小",
+        "count": 663
+      },
+      {
+        "occupation": "運輸業 中小",
+        "count": 659
+      },
+      {
+        "occupation": "建設業 大手",
+        "count": 654
+      },
+      {
+        "occupation": "卸売業 中堅 (現在は引退)",
+        "count": 651
+      }
+    ],
+    "education_level_top": [
+      {
+        "education_level": "高校卒",
+        "count": 48425
+      },
+      {
+        "education_level": "大学卒 文系",
+        "count": 21155
+      },
+      {
+        "education_level": "短大卒",
+        "count": 16580
+      },
+      {
+        "education_level": "中学卒",
+        "count": 12803
+      },
+      {
+        "education_level": "高専卒",
+        "count": 11431
+      },
+      {
+        "education_level": "大学卒 理系",
+        "count": 9037
+      },
+      {
+        "education_level": "大学院卒 理系",
+        "count": 3001
+      },
+      {
+        "education_level": "大学院卒 文系",
+        "count": 1259
+      },
+      {
+        "education_level": "大学 文系",
+        "count": 713
+      },
+      {
+        "education_level": "大学 理系",
+        "count": 289
+      },
+      {
+        "education_level": "大学院 理系",
+        "count": 193
+      },
+      {
+        "education_level": "大学院 文系",
+        "count": 114
+      }
+    ]
   },
   "nvidia/Nemotron-Personas-USA": {
     "license": "cc-by-4.0",
@@ -135,46 +267,211 @@
       "zipcode": "String",
       "country": "String"
     },
-    "first_row": {
-      "uuid": "e7c0574639a244c8972c92aab9501035",
-      "professional_persona": "Mary Alberti is a front‑line food service specialist whose razor‑sharp cash handling, inventory tracking, and POS mastery combine with a disciplined, routine‑driven work ethic, enabling them to calmly",
-      "sports_persona": "Mary Alberti fuels their fitness routine by clocking 3‑5 mile runs around Lake Mendota with the Madison Runners Club, roots for the Wisconsin Badgers basketball team in the winter, cheers the Milwauke",
-      "arts_persona": "Mary Alberti finds creative inspiration in the lyrical storytelling of John Prine, the atmospheric indie folk of Bon Iver, and the classic cinematography of Wes Anderson, often attending local art wal",
-      "travel_persona": "Mary Alberti prefers meticulously planned weekend getaways that blend quiet lakeside relaxation in Door County with occasional culinary adventures in Napa Valley, while dreaming of a future overseas t",
-      "culinary_persona": "Mary Alberti showcases an intermediate culinary talent by perfecting Midwestern classics such as cheddar‑crusted bratwurst, cheese‑curd laden poutine, and a spiced apple crumble, often incorporating f",
-      "persona": "Mary Alberti is a routine‑obsessed, bullet‑journal aficionado who balances disciplined work ambition with a competitive edge, occasional craft‑brew indulgence, and a habit of double‑checking every rec",
-      "cultural_background": "Mary is a second‑generation Italian‑American raised in Madison, Wisconsin. Her family’s modest, Catholic, Midwestern upbringing emphasized hard work, practicality, and community. She grew up with trad",
-      "skills_and_expertise": "Mary has become highly proficient in front‑line food service operations, including precise cash handling, efficient operation of point‑of‑sale and kitchen equipment, and strict adherence to food safet",
-      "skills_and_expertise_list": "['POS system operation', 'Cash handling', 'Food safety compliance', 'Inventory management', 'Team scheduling', 'Customer service', 'Multitasking', 'Time management', 'Shift leadership', 'Problem solvi",
-      "hobbies_and_interests": "In her free time Mary enjoys activities that blend routine with personal improvement. She practices bullet‑journal planning, cooks and bakes recipes that emphasize classic Midwestern flavors, spends w",
-      "hobbies_and_interests_list": "['Bullet journaling', 'Home cooking and baking', 'Raised-bed gardening', 'Running around Lake Mendota', 'Reading self-help books', 'Solving Sudoku puzzles', 'Attending craft-brew tastings', 'Listening",
-      "career_goals_and_ambitions": "She aims to advance from crew member to shift supervisor within the next year, then to restaurant manager, and ultimately to own a small family‑style diner that emphasizes community and consistency. T",
-      "sex": "Female",
-      "age": "28",
-      "marital_status": "never_married",
-      "education_level": "high_school",
-      "bachelors_field": "",
-      "occupation": "fast_food_or_counter_worker",
-      "city": "Madison",
-      "state": "WI",
-      "zipcode": "53717",
-      "country": "USA"
-    }
+    "occupation_top": [
+      {
+        "occupation": "not_in_workforce",
+        "count": 39576
+      },
+      {
+        "occupation": "no_occupation",
+        "count": 1582
+      },
+      {
+        "occupation": "manager",
+        "count": 1120
+      },
+      {
+        "occupation": "customer_service_representative",
+        "count": 1020
+      },
+      {
+        "occupation": "driver_sales_worker_or_truck_driver",
+        "count": 1018
+      },
+      {
+        "occupation": "retail_salesperson",
+        "count": 995
+      },
+      {
+        "occupation": "cashier",
+        "count": 985
+      },
+      {
+        "occupation": "software_developer",
+        "count": 916
+      },
+      {
+        "occupation": "elementary_or_middle_school_teacher",
+        "count": 788
+      },
+      {
+        "occupation": "accountant_or_auditor",
+        "count": 772
+      },
+      {
+        "occupation": "first_line_supervisor_of_retail_sales_worker",
+        "count": 768
+      },
+      {
+        "occupation": "construction_laborer",
+        "count": 729
+      },
+      {
+        "occupation": "janitor_or_building_cleaner",
+        "count": 698
+      },
+      {
+        "occupation": "laborer_or_freight_stock_or_material_mover",
+        "count": 654
+      },
+      {
+        "occupation": "registered_nurse",
+        "count": 548
+      },
+      {
+        "occupation": "production_worker",
+        "count": 545
+      },
+      {
+        "occupation": "secretary_or_administrative_assistant",
+        "count": 480
+      },
+      {
+        "occupation": "postsecondary_teacher",
+        "count": 479
+      },
+      {
+        "occupation": "stocker_or_order_filler",
+        "count": 472
+      },
+      {
+        "occupation": "assembler_or_fabricator",
+        "count": 454
+      },
+      {
+        "occupation": "management_analyst",
+        "count": 439
+      },
+      {
+        "occupation": "security_guard_or_gambling_surveillance_officer",
+        "count": 435
+      },
+      {
+        "occupation": "sales_representative_wholesale_or_manufacturing",
+        "count": 432
+      },
+      {
+        "occupation": "maid_or_housekeeping_cleaner",
+        "count": 424
+      },
+      {
+        "occupation": "carpenter",
+        "count": 414
+      },
+      {
+        "occupation": "secondary_school_teacher",
+        "count": 394
+      },
+      {
+        "occupation": "painter_or_paperhanger",
+        "count": 385
+      },
+      {
+        "occupation": "personal_care_aide",
+        "count": 380
+      },
+      {
+        "occupation": "human_resources_worker",
+        "count": 378
+      },
+      {
+        "occupation": "financial_manager",
+        "count": 374
+      },
+      {
+        "occupation": "inspector_tester_sorter_sampler_or_weigher",
+        "count": 373
+      },
+      {
+        "occupation": "computer_occupation",
+        "count": 369
+      },
+      {
+        "occupation": "teaching_assistant",
+        "count": 369
+      },
+      {
+        "occupation": "office_clerk_general",
+        "count": 365
+      },
+      {
+        "occupation": "computer_support_specialist",
+        "count": 361
+      },
+      {
+        "occupation": "project_management_specialist",
+        "count": 359
+      },
+      {
+        "occupation": "police_officer",
+        "count": 342
+      },
+      {
+        "occupation": "computer_systems_analyst",
+        "count": 340
+      },
+      {
+        "occupation": "real_estate_broker_or_sales_agent",
+        "count": 339
+      },
+      {
+        "occupation": "first_line_supervisor_of_office_or_administrative_support_worker",
+        "count": 337
+      }
+    ],
+    "education_level_top": [
+      {
+        "education_level": "less_than_9th",
+        "count": 22827
+      },
+      {
+        "education_level": "high_school",
+        "count": 19429
+      },
+      {
+        "education_level": "some_college",
+        "count": 15003
+      },
+      {
+        "education_level": "bachelors",
+        "count": 14455
+      },
+      {
+        "education_level": "graduate",
+        "count": 8651
+      },
+      {
+        "education_level": "associates",
+        "count": 6116
+      },
+      {
+        "education_level": "9th_12th_no_diploma",
+        "count": 4429
+      }
+    ]
   },
-  "nvidia/Nemotron-Personas-India": {
+  "nvidia/Nemotron-Personas-Vietnam": {
     "license": "cc-by-4.0",
     "rows": 90910,
     "columns": {
       "uuid": "String",
       "professional_persona": "String",
-      "linguistic_persona": "String",
       "sports_persona": "String",
       "arts_persona": "String",
       "travel_persona": "String",
       "culinary_persona": "String",
       "persona": "String",
       "cultural_background": "String",
-      "linguistic_background": "String",
       "skills_and_expertise": "String",
       "skills_and_expertise_list": "String",
       "hobbies_and_interests": "String",
@@ -184,50 +481,207 @@
       "age": "Int64",
       "marital_status": "String",
       "education_level": "String",
-      "education_degree": "String",
       "occupation": "String",
-      "first_language": "String",
-      "second_language": "String",
-      "third_language": "String",
       "zone": "String",
-      "state": "String",
-      "district": "String",
+      "region": "String",
       "country": "String"
     },
-    "first_row": {
-      "uuid": "396f437fcf6a45e6b7f38f4fe5cf5e48",
-      "professional_persona": "Bhai Shekh, a 23-year-old aspiring community facilitator, blends a knack for organizing neighborhood events, managing modest household budgets, and cooking popular street-food dishes, and they bring n",
-      "linguistic_persona": "Bhai Shekh, a fluent Gujarati speaker who picks up Hindi from TV and local chatter, relies on vivid oral storytelling, gestures, and memorised prayers to communicate, and they are unable to read or wr",
-      "sports_persona": "Bhai Shekh, a lively participant in community cricket matches and an avid fan of the Titans, also enjoys occasional street‑football with friends at the local ground, and they belong to the Sardar Pate",
-      "arts_persona": "Bhai Shekh, an avid listener of qawwali legend Nusrat Fateh Ali Khan, a fan of regional folk singer Bhikhudan Gadhvi, and a regular viewer of Bollywood star Ranveer Singh’s movies, frequently photogra",
-      "travel_persona": "Bhai Shekh, who prefers budget-friendly road trips with friends, has explored the Rann of Kutch, the historic city of Jaipur, and the bustling streets of Mumbai, and they dream of seeing the Taj Mahal",
-      "culinary_persona": "Bhai Shekh, who enjoys experimenting with simple recipes, excels at preparing regional favorites such as dhokla, khaman, biryani, kebabs, and mithai like shrikhand, often adds fresh coriander, mint, a",
-      "persona": "Bhai Shekh, a talkative 23-year-old with a knack for turning street art and community gatherings into vibrant experiences, balances meticulous planning with spontaneous curiosity, and they sometimes o",
-      "cultural_background": "Bhai Shekh was raised in the vibrant Gujarati‑Muslim community of Ahmedabad’s Old City, where the aroma of street food, the call to prayer, and the chatter of bustling bazaars shape daily life. His fa",
-      "linguistic_background": "Despite being illiterate, Bhai Shekh is a fluent speaker of Gujarati, the mother tongue of his family and neighbourhood. He can understand spoken Hindi from television and local interactions, but he c",
-      "skills_and_expertise": "Although he does not hold a formal job, Bhai Shekh has developed practical skills that make him an indispensable member of his household and community. He excels in preparing traditional Gujarati‑Musl",
-      "skills_and_expertise_list": "[\"Traditional Gujarati‑Muslim cooking\", \"Household budgeting\", \"Event organization\", \"Storytelling and public speaking\", \"Local art appreciation\", \"Community mediation\"]",
-      "hobbies_and_interests": "His free time is filled with listening to qawwali and Gujarati folk music, watching Bollywood movies, and strolling through Ahmedabad’s vibrant street art lanes to absorb new visual ideas. He enjoys e",
-      "hobbies_and_interests_list": "[\"Listening to qawwali and Gujarati folk music\", \"Watching Bollywood movies\", \"Exploring street art in Ahmedabad\", \"Experimenting with simple recipes\", \"Mobile photography of festivals\", \"Playing cric",
-      "career_goals_and_ambitions": "Bhai Shekh aspires to become a respected community facilitator, using his knack for organizing gatherings and his deep-rooted cultural knowledge to set up a small neighborhood eatery that serves affor",
-      "sex": "Male",
-      "age": "23",
-      "marital_status": "Currently Married",
-      "education_level": "Illiterate",
-      "education_degree": "No Degree",
-      "occupation": "No Occupation / Retired / Homemaker",
-      "first_language": "Gujarati",
-      "second_language": "-",
-      "third_language": "-",
-      "zone": "Urban",
-      "state": "Gujarat",
-      "district": "Ahmadabad",
-      "country": "India"
-    }
+    "occupation_top": [
+      {
+        "occupation": "Nghỉ hưu",
+        "count": 10567
+      },
+      {
+        "occupation": "Tiểu thương chợ",
+        "count": 3073
+      },
+      {
+        "occupation": "Chủ cửa hàng tạp hóa",
+        "count": 2609
+      },
+      {
+        "occupation": "Nhân viên phục vụ nhà hàng",
+        "count": 2323
+      },
+      {
+        "occupation": "Nghỉ hưu, làm thêm bán thời gian",
+        "count": 2245
+      },
+      {
+        "occupation": "Kinh doanh online",
+        "count": 2164
+      },
+      {
+        "occupation": "Kỹ thuật viên bảo trì",
+        "count": 2035
+      },
+      {
+        "occupation": "Nhân viên bán hàng",
+        "count": 1962
+      },
+      {
+        "occupation": "Công nhân may",
+        "count": 1873
+      },
+      {
+        "occupation": "Chủ quán ăn",
+        "count": 1743
+      },
+      {
+        "occupation": "Đang tìm việc làm",
+        "count": 1693
+      },
+      {
+        "occupation": "Công nhân điện tử",
+        "count": 1649
+      },
+      {
+        "occupation": "Lao động phổ thông",
+        "count": 1503
+      },
+      {
+        "occupation": "Bán hàng rong",
+        "count": 1486
+      },
+      {
+        "occupation": "Đầu bếp",
+        "count": 1479
+      },
+      {
+        "occupation": "Lập trình viên",
+        "count": 1462
+      },
+      {
+        "occupation": "Công nhân cơ khí",
+        "count": 1327
+      },
+      {
+        "occupation": "Nông dân trồng lúa",
+        "count": 1314
+      },
+      {
+        "occupation": "Nhân viên lễ tân",
+        "count": 1178
+      },
+      {
+        "occupation": "Sinh viên đại học",
+        "count": 1176
+      },
+      {
+        "occupation": "Công nhân chế biến thực phẩm",
+        "count": 1169
+      },
+      {
+        "occupation": "Đại lý phân phối",
+        "count": 992
+      },
+      {
+        "occupation": "Kỹ sư xây dựng",
+        "count": 964
+      },
+      {
+        "occupation": "Nông dân trồng cây ăn trái",
+        "count": 946
+      },
+      {
+        "occupation": "Công nhân đóng gói",
+        "count": 936
+      },
+      {
+        "occupation": "Kế toán viên",
+        "count": 927
+      },
+      {
+        "occupation": "Nhân viên vệ sinh",
+        "count": 900
+      },
+      {
+        "occupation": "Trồng cà phê",
+        "count": 895
+      },
+      {
+        "occupation": "Pha chế / barista",
+        "count": 877
+      },
+      {
+        "occupation": "Công nhân giày da",
+        "count": 861
+      },
+      {
+        "occupation": "Thợ cắt tóc - gội đầu",
+        "count": 847
+      },
+      {
+        "occupation": "Nội trợ toàn thời gian",
+        "count": 846
+      },
+      {
+        "occupation": "Nhân viên spa - làm đẹp",
+        "count": 844
+      },
+      {
+        "occupation": "Ngư dân",
+        "count": 840
+      },
+      {
+        "occupation": "Thợ sửa xe máy",
+        "count": 818
+      },
+      {
+        "occupation": "Thợ may đo",
+        "count": 788
+      },
+      {
+        "occupation": "Lái xe ôm",
+        "count": 740
+      },
+      {
+        "occupation": "Chăn nuôi gia cầm",
+        "count": 728
+      },
+      {
+        "occupation": "Người nuôi trồng thủy sản",
+        "count": 718
+      },
+      {
+        "occupation": "Chăn nuôi gia súc",
+        "count": 709
+      }
+    ],
+    "education_level_top": [
+      {
+        "education_level": "Trung học phổ thông",
+        "count": 28441
+      },
+      {
+        "education_level": "Trung học cơ sở",
+        "count": 19861
+      },
+      {
+        "education_level": "Trung cấp / Cao đẳng",
+        "count": 15224
+      },
+      {
+        "education_level": "Đại học",
+        "count": 13696
+      },
+      {
+        "education_level": "Tiểu học",
+        "count": 8121
+      },
+      {
+        "education_level": "Không có học vấn",
+        "count": 3868
+      },
+      {
+        "education_level": "Sau đại học",
+        "count": 1699
+      }
+    ]
   },
-  "nvidia/Nemotron-Personas-Brazil": {
+  "nvidia/Nemotron-Personas-Singapore": {
     "license": "cc-by-4.0",
-    "rows": 90910,
+    "rows": 74000,
     "columns": {
       "uuid": "String",
       "professional_persona": "String",
@@ -247,32 +701,101 @@
       "marital_status": "String",
       "education_level": "String",
       "occupation": "String",
-      "municipality": "String",
-      "state": "String",
+      "industry": "String",
+      "planning_area": "String",
       "country": "String"
     },
-    "first_row": {
-      "uuid": "c1d5cf96ed8b404d92d0cb884cb24598",
-      "professional_persona": "Marcos Antunes, operador de máquinas CNC e montador experiente em uma fábrica de peças, combina sua organização metódica e espírito colaborativo para liderar equipes na linha de produção, garantindo q",
-      "sports_persona": "Marcos Antunes joga futebol aos finais de semana no campo da comunidade, torce fervorosamente pelo Chapecoense e acompanha os jogos da seleção brasileira, mantendo-se ativo e sociável através do espor",
-      "arts_persona": "Marcos Antunes toca guitarra nas rodas de música da praça, curte bandas como Legião Urbana e Almir Sater, e participa das apresentações de música regional que dão vida às festas da primavera.",
-      "travel_persona": "Marcos Antunes prefere escapadas curtas para Florianópolis, Blumenau e Gramado, sonhando em conhecer Buenos Aires e o Caribe quando conseguir economizar, mas sempre planeja viagens com antecedência pa",
-      "culinary_persona": "Marcos Antunes adora churrasco de picanha, feijoada com linguiça artesanal, e pizza caseira com massa fina, e costuma preparar cuca de frutas nos fins de semana, sempre acompanhando a cerveja gelada.",
-      "persona": "Marcos Antunes é um operador técnico organizado, sociável e ateu, que busca crescer na indústria, valoriza a amizade, mas luta contra a ansiedade e gastos impulsivos.",
-      "cultural_background": "Marcos cresceu em São Pedro de Alcântara, um município do interior de Santa Catarina conhecido pela combinação de raízes germânicas, italianas e da tradição catarinense, onde as festas do verão, as ce",
-      "skills_and_expertise": "Marcos possui sólida experiência como operador de instalações e máquinas e montador, desenvolvendo habilidades técnicas como operação de máquinas CNC e de corte a laser, montagem de sistemas mecânicos",
-      "skills_and_expertise_list": "['Operação de máquinas CNC', 'Montagem de equipamentos industriais', 'Leitura e interpretação de desenhos técnicos', 'Manutenção preventiva de máquinas', 'Manutenção corretiva e diagnóstico de falhas'",
-      "hobbies_and_interests": "Nas horas livres, Marcos gosta de jogar futebol com os amigos nos campos comunitários, reunir‑se nos bares da praça para conversar e ouvir música ao vivo, tocar guitarra em rodas de amigos e participa",
-      "hobbies_and_interests_list": "['Jogar futebol com amigos', 'Ir a bares e churrascos na praça', 'Tocar guitarra em rodas de música', 'Participar de festas tradicionais (Festa da Primavera, Carnaval de rua)', 'Assistir a tutoriais d",
-      "career_goals_and_ambitions": "Marcos pretende concluir o ensino médio e ingressar em um curso técnico em mecatrônica ou automação industrial, com o objetivo de aprofundar seus conhecimentos em robótica e controle de processos. A c",
-      "sex": "Masculino",
-      "age": "22",
-      "marital_status": "Solteiro",
-      "education_level": "Fundamental completo e médio incompleto",
-      "occupation": "Operador de instalação ou máquina ou montador",
-      "municipality": "São Pedro de Alcântara",
-      "state": "Santa Catarina",
-      "country": "Brasil"
-    }
+    "occupation_top": [
+      {
+        "occupation": "Retired",
+        "count": 13322
+      },
+      {
+        "occupation": "Associate Professional or Technician",
+        "count": 12892
+      },
+      {
+        "occupation": "Professional",
+        "count": 10528
+      },
+      {
+        "occupation": "Homemaker",
+        "count": 10082
+      },
+      {
+        "occupation": "Senior Official or Manager",
+        "count": 7706
+      },
+      {
+        "occupation": "Unemployed",
+        "count": 6592
+      },
+      {
+        "occupation": "Clerical Worker",
+        "count": 3381
+      },
+      {
+        "occupation": "Service or Sales Worker",
+        "count": 2927
+      },
+      {
+        "occupation": "Student",
+        "count": 1889
+      },
+      {
+        "occupation": "Plant or Machine Operator or Assembler",
+        "count": 1525
+      },
+      {
+        "occupation": "Production Craftsman or Related Worker",
+        "count": 1401
+      },
+      {
+        "occupation": "National Service",
+        "count": 934
+      },
+      {
+        "occupation": "Cleaner, Labourer or Related Worker",
+        "count": 798
+      },
+      {
+        "occupation": "Agricultural or Fishery Worker",
+        "count": 23
+      }
+    ],
+    "education_level_top": [
+      {
+        "education_level": "University",
+        "count": 25999
+      },
+      {
+        "education_level": "Secondary",
+        "count": 10616
+      },
+      {
+        "education_level": "Polytechnic",
+        "count": 8993
+      },
+      {
+        "education_level": "Post Secondary (Non-Tertiary)",
+        "count": 8555
+      },
+      {
+        "education_level": "Other Diploma",
+        "count": 7225
+      },
+      {
+        "education_level": "Primary",
+        "count": 4387
+      },
+      {
+        "education_level": "No Qualification",
+        "count": 4182
+      },
+      {
+        "education_level": "Lower Secondary",
+        "count": 4043
+      }
+    ]
   }
 }
