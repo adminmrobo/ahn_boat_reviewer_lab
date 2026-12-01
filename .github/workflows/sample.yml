@@ -1,6 +1,11 @@
 name: sample-personas
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/sample_personas.py
+      - .github/workflows/sample.yml
 permissions:
   contents: write
 jobs:
