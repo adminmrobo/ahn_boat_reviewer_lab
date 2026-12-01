@@ -19,12 +19,12 @@ DROP = {"housing_type", "military_status"}
 
 KO_SLOTS = [
     # 대학생: 직업 '무직' + 4년제 + 학교생활 표현(감사: '무직'에 학생이 섞여 있음)
-    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 23), "rx": r"학과|학년|캠퍼스|강의|수업|과제|동아리", "occ": r"^무직$", "edu": r"4년제", "field": r"인문|사회|예술|경영|교육|언론"},
-    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 25), "rx": r"학과|학년|캠퍼스|강의|수업|과제|동아리|복학", "occ": r"^무직$", "edu": r"4년제", "field": r"공학|자연|정보|컴퓨터|수학|통계"},
+    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 23), "rx": r"\d학년|재학|휴학|졸업을 앞둔|졸업반|학기", "neg": r"취업 준비|취준|구직|시험을 준비|수험", "occ": r"^무직$", "edu": r"4년제", "field": r"인문|사회|예술|경영|교육|언론"},
+    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 25), "rx": r"\d학년|재학|휴학|복학|졸업을 앞둔|졸업반|학기", "neg": r"취업 준비|취준|구직|시험을 준비|수험", "occ": r"^무직$", "edu": r"4년제", "field": r"공학|자연|정보|컴퓨터|수학|통계"},
     # 취준생: 대졸 + '취업 준비'
     {"slot": "rv11", "target": "취준생", "sex": "남자", "age": (24, 31), "rx": r"취업 준비|취업준비생|구직 중", "edu": r"4년제|대학원", "occ": r"^무직$"},
     # 연구자(대학원생): 대학원 재학
-    {"slot": "rv12", "target": "연구자(대학원생)", "sex": "여자", "age": (24, 34), "rx": r"대학원에 재학|대학원생|석사 과정|박사 과정", "occ": r"^무직$"},
+    {"slot": "rv12", "target": "연구자", "sex": "여자", "age": (27, 45), "rx": r"데이터|인공지능|AI|모델|분석|알고리즘|논문", "occ": r"연구원|교수|강사", "field": r"정보|자연|공학|수학|통계"},
     # 직장인(개발자)
     {"slot": "rv13", "target": "직장인(개발자)", "sex": "남자", "age": (28, 42), "rx": r".", "occ": r"프로그래머|개발자|데이터|소프트웨어|시스템|웹"},
 ]
@@ -42,6 +42,7 @@ def korea():
     for s in KO_SLOTS:
         c = df.filter((pl.col("age") >= s["age"][0]) & (pl.col("age") <= s["age"][1]) & (pl.col("sex") == s["sex"]))
         rows = [r for r in c.iter_rows(named=True) if re.search(s["rx"], text_of(r))
+                and (not s.get("neg") or not re.search(s["neg"], text_of(r)))
                 and (not s.get("field") or re.search(s["field"], str(r.get("bachelors_field")) + text_of(r)))
                 and (not s.get("edu") or re.search(s["edu"], str(r.get("education_level"))))
                 and (not s.get("occ") or re.search(s["occ"], str(r.get("occupation"))))]
@@ -57,8 +58,8 @@ FOREIGN = [
     # 외국인은 ahnboat.xyz 번역 언어(영·중·일·우즈베크·러·베트남) 국가로 한정.
     # NVIDIA 공개분에 중국·우즈베키스탄·러시아판은 없어 영어권(미국)·일본·베트남만 뽑는다.
     # slot, target, dataset, 직업·학력 정규식, 나이
-    ("rv14", "외국인(일본·대학원생)", "nvidia/Nemotron-Personas-Japan", r"学生|大学院|研究", (21, 30)),
-    ("rv15", "외국인(미국·연구자)", "nvidia/Nemotron-Personas-USA", r"^postsecondary_teacher$|scientist|operations_research_analyst", (26, 40)),
+    ("rv14", "외국인(일본·연구직)", "nvidia/Nemotron-Personas-Japan", r"学生|大学院|研究", (21, 30)),
+    ("rv15", "외국인(미국·데이터 연구·개발)", "nvidia/Nemotron-Personas-USA", r"computer_and_information_research_scientist|data_scientist|operations_research_analyst|computer_systems_analyst|software_developer", (25, 38)),
     ("rv16", "외국인(베트남·IT 직장인)", "nvidia/Nemotron-Personas-Vietnam", r"^Kỹ sư phần mềm$|^Lập trình viên$", (23, 32)),
     ("rv17", "외국인(베트남·대학생)", "nvidia/Nemotron-Personas-Vietnam", r"^Sinh viên đại học$", (19, 24)),
 ]
