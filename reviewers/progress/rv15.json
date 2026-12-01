@@ -3,11 +3,30 @@
   "name": "마이렐리스 피멘텔",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-01",
+  "read": [
+    {
+      "date": "2026-12-01",
+      "repo": "lagrange_multiplier_lab",
+      "title": "Lagrange Multipliers on Coordinates (en)"
+    }
+  ],
+  "learned": [
+    "라그랑주 승수 λ = 울타리 값(그림자 가격)",
+    "부등식 울타리의 KKT 규칙(닿으면 λ>0, 안 닿으면 0)",
+    "라쏘는 꼭짓점에 닿아 가중치를 정확히 0으로 만듦"
+  ],
+  "open_questions": [
+    "정수 제약이 붙으면 λ 해석이 어떻게 달라지나"
+  ],
+  "followups": [
+    {
+      "date": "2026-12-01",
+      "repo": "lagrange_multiplier_lab",
+      "issue": "'11.3명·5.7대' 견적에 정수 조합(115만 원) 안내 추가 제안",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "라그랑주 승수가 공장과 릿지에서 같은 뜻이라는 걸 확인했다. 다음엔 정수 계획법을 다루는 콘텐츠가 있는지 궁금하다."
 }
