@@ -1,0 +1,22 @@
+name: sample-personas
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install polars huggingface_hub
+      - run: python scripts/sample_personas.py
+      - name: commit
+        run: |
+          git config user.name "adminmrobo"
+          git config user.email "sangsun.ahn@gmail.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: 리뷰어 페르소나 표본 추출"
+          git push
