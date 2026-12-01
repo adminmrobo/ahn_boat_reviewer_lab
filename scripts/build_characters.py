@@ -49,13 +49,19 @@ def main():
     md = ["# AI 리뷰어 설정표", "",
           f"> {R['about']}", "",
           f"리뷰 카드에는 항상 **{R['badge']}** 표시를 붙입니다.", "",
-          "| 키 | 이름 | 나이·지역 | 하는 일 | 리뷰에서 보는 것 |", "|---|---|---|---|---|"]
-    for r in R["reviewers"]:
-        md.append(f"| {r['key']} | {r['name']} | {r['age']}세 · {r['region']} | {r['job']} | {r['review_lens']} |")
-    for r in R["reviewers"]:
+          "| 무리 | 키 | 이름 | 나이·지역 | 하는 일 | 리뷰 언어 | 리뷰에서 보는 것 |", "|---|---|---|---|---|---|---|"]
+    byk = {r["key"]: r for r in R["reviewers"]}
+    order = [byk[k] for g in ("상시", "예비") for k in R["groups"][g]]
+    for r in order:
+        md.append(f"| {r['group']} | {r['key']} | {r['name']} | {r['age']}세 · {r['region']} | {r['job']} | {r['lang']} | {r['review_lens']} |")
+    md += ["", "- **상시 13명**: ahnboat.xyz 핵심 독자층(대학생·취준생·직장인·연구자·외국인). 정기적으로 찾아와 후기를 남김.",
+           "- **예비 4명**: 처음 뽑은 일반 시민 리뷰어. 비전공 독자 시험이 필요할 때만 부름(그림은 나중에).",
+           "- **외국인**은 ahnboat.xyz 번역 언어 국가로 한정. NVIDIA 공개 데이터에 중국·러시아·우즈베키스탄판이 없어 미국(영어)·일본·베트남만 있음.",
+           "- 외국인 리뷰어는 자기 언어판을 읽고 그 언어로 쓴 뒤 한국어 번역을 붙임 — 번역 품질 점검을 겸함."]
+    for r in order:
         k = r["key"]
         md += ["", f"## {r['name']} ({r['name_en']}) — `{k}`", "",
-               f"- 나이·성별: {r['age']}세 · {r['sex']}", f"- 지역: {r['region']}", f"- 하는 일: {r['job']}",
+               f"- 무리: {r['group']} · 리뷰 언어: {r['lang']} · 출처: {r['source']}", f"- 나이·성별: {r['age']}세 · {r['sex']}", f"- 지역: {r['region']}", f"- 하는 일: {r['job']}",
                f"- 학력: {r['education']}", f"- 성격·관심: {r['traits']}", f"- 리뷰에서 보는 것: {r['review_lens']}",
                f"- 말투: {r['voice']}", f"- 그림 색: {r['palette']}", "",
                f"그림 파일: `characters/{k}/{k}_sheet.png`(설정 시트), `characters/{k}/{k}_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json)."]

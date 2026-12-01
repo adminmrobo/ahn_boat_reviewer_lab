@@ -160,6 +160,186 @@
       "image": "characters/rv08/rv08_E13_neutral.png",
       "prompt_en": "Square 1:1 pixel art avatar of Kim Taeseok, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a lean tanned man in his late sixties with short white hair and a white stubble, faded khaki work vest over a checkered shirt, a bucket hat, cotton work gloves, carrying a tangerine crate on his shoulder, small reading glasses hanging on his vest. Color palette: khaki, tangerine orange, white. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
       "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv09_sheet",
+      "title": "박예영 설정 시트",
+      "characters": [
+        "rv09"
+      ],
+      "image": "characters/rv09/rv09_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Park Yeyeong who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman of twenty-two with a wavy medium-length dark brown hair and a beret, oversized lilac knit sweater, a canvas tote bag with sketch pencils sticking out, holding a small sketchbook. Color palette: lilac, cream, dark brown. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv09_face",
+      "title": "박예영 얼굴(기본)",
+      "characters": [
+        "rv09"
+      ],
+      "image": "characters/rv09/rv09_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Park Yeyeong, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman of twenty-two with a wavy medium-length dark brown hair and a beret, oversized lilac knit sweater, a canvas tote bag with sketch pencils sticking out, holding a small sketchbook. Color palette: lilac, cream, dark brown. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv10_sheet",
+      "title": "박상현 설정 시트",
+      "characters": [
+        "rv10"
+      ],
+      "image": "characters/rv10/rv10_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Park Sanghyeon who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young man of twenty-two with short two-block styled black-brown hair, navy zip-up varsity jacket over a white tee, a laptop under one arm and a small 3D cube model in the other hand. Color palette: navy, white, teal. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv10_face",
+      "title": "박상현 얼굴(기본)",
+      "characters": [
+        "rv10"
+      ],
+      "image": "characters/rv10/rv10_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Park Sanghyeon, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young man of twenty-two with short two-block styled black-brown hair, navy zip-up varsity jacket over a white tee, a laptop under one arm and a small 3D cube model in the other hand. Color palette: navy, white, teal. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv11_sheet",
+      "title": "서정주 설정 시트",
+      "characters": [
+        "rv11"
+      ],
+      "image": "characters/rv11/rv11_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Seo Jeongju who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a man in his late twenties with neatly styled short black hair, light grey blazer over a black turtleneck, a lanyard name tag for a job fair, holding a tablet showing a simple flowchart. Color palette: light grey, black, sky blue. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv11_face",
+      "title": "서정주 얼굴(기본)",
+      "characters": [
+        "rv11"
+      ],
+      "image": "characters/rv11/rv11_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Seo Jeongju, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a man in his late twenties with neatly styled short black hair, light grey blazer over a black turtleneck, a lanyard name tag for a job fair, holding a tablet showing a simple flowchart. Color palette: light grey, black, sky blue. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv12_sheet",
+      "title": "성수영 설정 시트",
+      "characters": [
+        "rv12"
+      ],
+      "image": "characters/rv12/rv12_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Seong Suyeong who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her early forties with a neat chin-length black bob and simple silver earrings, mustard work jacket over a white shirt, a multimeter clipped to her belt, holding a rolled circuit diagram. Color palette: mustard, white, copper. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv12_face",
+      "title": "성수영 얼굴(기본)",
+      "characters": [
+        "rv12"
+      ],
+      "image": "characters/rv12/rv12_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Seong Suyeong, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her early forties with a neat chin-length black bob and simple silver earrings, mustard work jacket over a white shirt, a multimeter clipped to her belt, holding a rolled circuit diagram. Color palette: mustard, white, copper. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv13_sheet",
+      "title": "조준서 설정 시트",
+      "characters": [
+        "rv13"
+      ],
+      "image": "characters/rv13/rv13_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Jo Junseo who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a friendly man in his late thirties with short slightly messy black hair and a light beard shadow, teal polo shirt with an ID badge on a lanyard, a coffee tumbler in one hand and a network cable coiled on his shoulder. Color palette: teal, khaki, black. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv13_face",
+      "title": "조준서 얼굴(기본)",
+      "characters": [
+        "rv13"
+      ],
+      "image": "characters/rv13/rv13_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Jo Junseo, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a friendly man in his late thirties with short slightly messy black hair and a light beard shadow, teal polo shirt with an ID badge on a lanyard, a coffee tumbler in one hand and a network cable coiled on his shoulder. Color palette: teal, khaki, black. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv14_sheet",
+      "title": "니시우치 미키 설정 시트",
+      "characters": [
+        "rv14"
+      ],
+      "image": "characters/rv14/rv14_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Nishiuchi Miki who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a man around thirty with soft medium-length dark hair tucked behind his ears, beige trench coat over a light blue shirt, a camera strap across his chest, holding a research report with a bar chart cover. Color palette: beige, light blue, charcoal. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv14_face",
+      "title": "니시우치 미키 얼굴(기본)",
+      "characters": [
+        "rv14"
+      ],
+      "image": "characters/rv14/rv14_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Nishiuchi Miki, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a man around thirty with soft medium-length dark hair tucked behind his ears, beige trench coat over a light blue shirt, a camera strap across his chest, holding a research report with a bar chart cover. Color palette: beige, light blue, charcoal. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv15_sheet",
+      "title": "마이렐리스 피멘텔 설정 시트",
+      "characters": [
+        "rv15"
+      ],
+      "image": "characters/rv15/rv15_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Myrelis Pimentel who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her mid thirties with long curly dark hair in a high ponytail, coral cardigan over a navy top, a small Arduino board in one hand and a laptop with a line chart in the other. Color palette: coral, navy, gold. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv15_face",
+      "title": "마이렐리스 피멘텔 얼굴(기본)",
+      "characters": [
+        "rv15"
+      ],
+      "image": "characters/rv15/rv15_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Myrelis Pimentel, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her mid thirties with long curly dark hair in a high ponytail, coral cardigan over a navy top, a small Arduino board in one hand and a laptop with a line chart in the other. Color palette: coral, navy, gold. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv16_sheet",
+      "title": "탕 설정 시트",
+      "characters": [
+        "rv16"
+      ],
+      "image": "characters/rv16/rv16_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Thắng who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a slim man around thirty with short neat black hair and thin black rectangular glasses, mint short-sleeve shirt with a small backpack, wireless earbuds, holding a laptop with code on screen. Color palette: mint, white, dark green. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv16_face",
+      "title": "탕 얼굴(기본)",
+      "characters": [
+        "rv16"
+      ],
+      "image": "characters/rv16/rv16_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Thắng, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a slim man around thirty with short neat black hair and thin black rectangular glasses, mint short-sleeve shirt with a small backpack, wireless earbuds, holding a laptop with code on screen. Color palette: mint, white, dark green. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv17_sheet",
+      "title": "번 아인 설정 시트",
+      "characters": [
+        "rv17"
+      ],
+      "image": "characters/rv17/rv17_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Vân Anh who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman of twenty-four with long straight black hair in a low braid, white short lab coat over a pale yellow blouse, a stethoscope around her neck, holding a notebook and a stylus. Color palette: white, pale yellow, sage green. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv17_face",
+      "title": "번 아인 얼굴(기본)",
+      "characters": [
+        "rv17"
+      ],
+      "image": "characters/rv17/rv17_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Vân Anh, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman of twenty-four with long straight black hair in a low braid, white short lab coat over a pale yellow blouse, a stethoscope around her neck, holding a notebook and a stylus. Color palette: white, pale yellow, sage green. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
     }
   ]
 }

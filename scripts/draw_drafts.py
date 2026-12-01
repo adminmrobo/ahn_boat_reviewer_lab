@@ -28,6 +28,15 @@ C = {
  "rv06": dict(skin="mid", hair=hx("5a5a5a"), style="short_gray", glasses=None, top=hx("283a6a"), inner=hx("283a6a"), bottom=hx("2a2f44"), shoe=hx("2a2a2a"), prop="none", extra="helmet"),
  "rv07": dict(skin="light", hair=hx("b8b4b4"), style="perm", glasses="reading", top=hx("8a2438"), inner=hx("f2e8d2"), bottom=hx("4a4a58"), shoe=hx("5a3a2a"), prop="ledger"),
  "rv08": dict(skin="tan", hair=hx("f2f2f2"), style="hat", glasses=None, top=hx("b0a070"), inner=hx("c8463c"), bottom=hx("6a6046"), shoe=hx("4a3a2a"), prop="crate"),
+ "rv09": dict(skin="light", hair=hx("4a3024"), style="beret", glasses=None, top=hx("c8a8e0"), inner=hx("f4ecd8"), bottom=hx("3a3a4a"), shoe=hx("6a4a3a"), prop="sketchbook"),
+ "rv10": dict(skin="light", hair=hx("2e2420"), style="twoblock", glasses=None, top=hx("2a3a6a"), inner=hx("f4f4f4"), bottom=hx("4a5a6a"), shoe=hx("f4f4f4"), prop="cube"),
+ "rv11": dict(skin="light", hair=hx("1e1e22"), style="neat", glasses=None, top=hx("c8ccd2"), inner=hx("1e1e22"), bottom=hx("2e2e36"), shoe=hx("1e1e22"), prop="tablet", extra="lanyard"),
+ "rv12": dict(skin="light", hair=hx("1e1e22"), style="bob", glasses=None, top=hx("d8a838"), inner=hx("f4f4f4"), bottom=hx("3a3a44"), shoe=hx("4a3a2a"), prop="roll"),
+ "rv13": dict(skin="mid", hair=hx("26221e"), style="buzz", glasses=None, top=hx("2a9a94"), inner=hx("2a9a94"), bottom=hx("8a8060"), shoe=hx("2a2a2a"), prop="tumbler", extra="lanyard"),
+ "rv14": dict(skin="light", hair=hx("2a2420"), style="bob", glasses=None, top=hx("d8c49a"), inner=hx("a8d0f0"), bottom=hx("3a3a44"), shoe=hx("4a3a2a"), prop="report"),
+ "rv15": dict(skin="tan", hair=hx("2a1e18"), style="ponytail", glasses=None, top=hx("f08870"), inner=hx("26305a"), bottom=hx("26305a"), shoe=hx("e0b040"), prop="laptop"),
+ "rv16": dict(skin="mid", hair=hx("16161a"), style="neat", glasses="round", top=hx("98e0c8"), inner=hx("98e0c8"), bottom=hx("3a4a3a"), shoe=hx("f4f4f4"), prop="laptop"),
+ "rv17": dict(skin="mid", hair=hx("16161a"), style="braid", glasses=None, top=hx("fafafa"), inner=hx("f8e8a0"), bottom=hx("8aa88a"), shoe=hx("f4f4f4"), prop="notebook", extra="stetho"),
 }
 
 def sprite(k):
@@ -51,7 +60,7 @@ def sprite(k):
     rect(7, 4, 18, 15, sk); rect(11, 15, 14, 16, sk, False)
     # hair styles
     h = c["hair"]; st = c["style"]
-    if st in ("shoulder_clip", "bob", "wavy", "ponytail", "perm", "short_gray", "buzz"):
+    if st in ("shoulder_clip", "bob", "wavy", "ponytail", "perm", "short_gray", "buzz", "beret", "twoblock", "neat", "braid"):
         top = 3 if st != "buzz" else 4
         rect(7, top, 18, 6, h, False)
         if st != "buzz": rect(6, 4, 7, 10, h, False); rect(18, 4, 19, 10, h, False)
@@ -66,6 +75,13 @@ def sprite(k):
     if st == "perm":
         for x in range(6, 20): px(x, 2 if x % 2 else 3, h)
         rect(5, 4, 6, 11, h, False); rect(19, 4, 20, 11, h, False)
+    if st == "beret":
+        rect(5, 5, 7, 14, h, False); rect(18, 5, 20, 14, h, False); rect(6, 1, 17, 3, hx("8a3a5a"), False); px(12, 0, hx("8a3a5a"))
+    if st == "twoblock":
+        rect(7, 2, 18, 5, h, False); px(17, 6, h); px(16, 6, h)
+    if st == "braid":
+        rect(5, 5, 6, 14, h, False); rect(19, 5, 20, 22, h, False)
+        for y in range(15, 23, 2): px(21, y, h)
     if st == "hat":
         rect(5, 3, 20, 5, hx("8c8a5a"), False); rect(8, 1, 17, 3, hx("a09c6a"), False); rect(7, 6, 18, 6, h, False)
     # face
@@ -123,6 +139,28 @@ def sprite(k):
         rect(19, 8, 25, 16, hx("b8864a"), False)
         for x in (20, 22, 24): px(x, 9, hx("ff9a2a")); px(x, 10, hx("ff9a2a"))
         rect(19, 13, 25, 13, hx("8a5a2a"), False)
+    if c.get("extra") == "lanyard":
+        for y in range(16, 21): px(11, y, hx("e04a3a")); px(14, y, hx("e04a3a"))
+        rect(11, 21, 14, 23, hx("ffffff"), False)
+    if c.get("extra") == "stetho":
+        for y in range(16, 22): px(10, y, hx("5a5a6a")); px(15, y, hx("5a5a6a"))
+        rect(12, 22, 13, 23, hx("a0a0b0"), False)
+    if pr == "sketchbook":
+        rect(0, 20, 5, 27, hx("f4ecd8"), False); rect(0, 20, 5, 20, hx("8a3a5a"), False); rect(19, 20, 24, 28, hx("d8c8a0"), False); px(21, 18, hx("ffb030")); px(21, 19, hx("ffb030"))
+    if pr == "cube":
+        rect(0, 21, 4, 25, hx("40c0c0"), False); rect(1, 20, 5, 20, hx("80e0e0"), False); rect(19, 20, 25, 24, hx("6a6a74"), False)
+    if pr == "tablet":
+        rect(0, 20, 5, 27, hx("1e1e22"), False); rect(1, 21, 4, 26, hx("9ad0f0"), False); px(2, 23, hx("ffffff")); px(3, 24, hx("ffffff"))
+    if pr == "roll":
+        rect(0, 19, 3, 29, hx("c8e0f8"), False); px(1, 22, hx("2a5aa0")); px(2, 25, hx("2a5aa0"))
+    if pr == "tumbler":
+        rect(1, 21, 4, 27, hx("e8e8ec"), False); rect(1, 21, 4, 22, hx("2a9a94"), False)
+    if pr == "report":
+        rect(0, 20, 5, 28, hx("ffffff"), False); rect(1, 24, 1, 27, hx("e05a3a"), False); rect(3, 22, 3, 27, hx("3a7ad0"), False)
+    if pr == "laptop":
+        rect(0, 21, 6, 26, hx("8a8a94"), False); rect(1, 22, 5, 25, hx("1e2a3a"), False); px(2, 24, hx("60e090")); px(3, 23, hx("60e090")); px(4, 23, hx("60e090"))
+    if pr == "notebook":
+        rect(0, 21, 5, 28, hx("8aa88a"), False); rect(1, 22, 4, 27, hx("fafafa"), False)
     # outline
     out = img.copy(); q = out.load()
     for y in range(H):
@@ -156,10 +194,12 @@ def main():
             d.rectangle([x0, y, x0 + 40, y + 28], fill=cs[name][:3], outline=(34, 30, 40)); d.text((x0 + 52, y), name, fill=(80, 80, 90), font=small); y += 36
         d.text((x0, H * S + 30), "시안(색·옷·소품 확인용) — 최종 그림은 Genspark", fill=(150, 150, 160), font=font(16))
         canvas.save(OUT / f"{k}_draft.png")
-    L = Image.new("RGB", (len(R) * (W * 6 + 30) + 30, H * 6 + 90), "white"); d = ImageDraw.Draw(L)
-    for i, r in enumerate(R):
+    GR = json.loads((ROOT / "reviewers" / "reviewers.json").read_text())["groups"]
+    core = [next(r for r in R if r["key"] == k) for k in GR["상시"]]
+    L = Image.new("RGB", (len(core) * (W * 6 + 30) + 30, H * 6 + 120), "white"); d = ImageDraw.Draw(L)
+    for i, r in enumerate(core):
         sp = sprites[r["key"]].resize((W * 6, H * 6), Image.NEAREST); x = 30 + i * (W * 6 + 30)
-        L.paste(sp, (x, 20), sp); d.text((x + 20, H * 6 + 36), r["name"], fill=(30, 30, 40), font=small)
+        L.paste(sp, (x, 20), sp); d.text((x + 6, H * 6 + 30), r["name"], fill=(30, 30, 40), font=small); d.text((x + 6, H * 6 + 60), r["group"], fill=(120, 120, 130), font=font(16))
     L.save(OUT / "lineup_draft.png")
     print("drafts ->", OUT)
 
