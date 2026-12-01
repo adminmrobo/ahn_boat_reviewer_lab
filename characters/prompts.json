@@ -1,0 +1,165 @@
+{
+  "note": "AHNBOAT AI 리뷰어 그림 프롬프트(갤러리 수집용)",
+  "items": [
+    {
+      "id": "rv01_sheet",
+      "title": "박가은 설정 시트",
+      "characters": [
+        "rv01"
+      ],
+      "image": "characters/rv01/rv01_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Park Gaeun who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman in her early twenties, shoulder-length chestnut brown hair with a small side clip, mint green windbreaker over a grey hoodie, cargo pants, white sneakers, holding a smartphone with a tiny camera strap; a small parcel box tucked under one arm. Color palette: mint green, grey, chestnut. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv01_face",
+      "title": "박가은 얼굴(기본)",
+      "characters": [
+        "rv01"
+      ],
+      "image": "characters/rv01/rv01_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Park Gaeun, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman in her early twenties, shoulder-length chestnut brown hair with a small side clip, mint green windbreaker over a grey hoodie, cargo pants, white sneakers, holding a smartphone with a tiny camera strap; a small parcel box tucked under one arm. Color palette: mint green, grey, chestnut. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv02_sheet",
+      "title": "정명주 설정 시트",
+      "characters": [
+        "rv02"
+      ],
+      "image": "characters/rv02/rv02_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Jeong Myeongju who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a man around thirty with messy wavy dark brown hair and round black-framed glasses, mustard yellow cardigan over a striped shirt, rolled sleeves, a pen behind his ear, holding a stack of colorful sticky notes. Color palette: mustard, navy stripe, brown. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv02_face",
+      "title": "정명주 얼굴(기본)",
+      "characters": [
+        "rv02"
+      ],
+      "image": "characters/rv02/rv02_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Jeong Myeongju, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a man around thirty with messy wavy dark brown hair and round black-framed glasses, mustard yellow cardigan over a striped shirt, rolled sleeves, a pen behind his ear, holding a stack of colorful sticky notes. Color palette: mustard, navy stripe, brown. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv03_sheet",
+      "title": "최은혜 설정 시트",
+      "characters": [
+        "rv03"
+      ],
+      "image": "characters/rv03/rv03_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Choi Eunhye who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman with a neat low ponytail of dark brown hair, light blue factory work jacket with a name patch, safety glasses pushed up on her head, holding a small robot-arm teach pendant controller. Color palette: light blue, safety orange, white. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv03_face",
+      "title": "최은혜 얼굴(기본)",
+      "characters": [
+        "rv03"
+      ],
+      "image": "characters/rv03/rv03_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Choi Eunhye, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman with a neat low ponytail of dark brown hair, light blue factory work jacket with a name patch, safety glasses pushed up on her head, holding a small robot-arm teach pendant controller. Color palette: light blue, safety orange, white. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv04_sheet",
+      "title": "류성호 설정 시트",
+      "characters": [
+        "rv04"
+      ],
+      "image": "characters/rv04/rv04_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Ryu Seongho who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a sturdy man in his late thirties with a short buzz cut, dark grey work coverall with an oil smudge, ear protection muffs around his neck, thick work gloves tucked into a chest pocket, holding a small grinding wheel. Color palette: charcoal, steel blue, rust. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv04_face",
+      "title": "류성호 얼굴(기본)",
+      "characters": [
+        "rv04"
+      ],
+      "image": "characters/rv04/rv04_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Ryu Seongho, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a sturdy man in his late thirties with a short buzz cut, dark grey work coverall with an oil smudge, ear protection muffs around his neck, thick work gloves tucked into a chest pocket, holding a small grinding wheel. Color palette: charcoal, steel blue, rust. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv05_sheet",
+      "title": "이하영 설정 시트",
+      "characters": [
+        "rv05"
+      ],
+      "image": "characters/rv05/rv05_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Lee Hayeong who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her late thirties with a short layered bob of dark hair and thin gold-rimmed oval glasses, olive green blouse under a white lab coat with a small leather pen case clipped to the pocket, holding a magnifying loupe and a clipboard. Color palette: olive, cream, tan leather. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv05_face",
+      "title": "이하영 얼굴(기본)",
+      "characters": [
+        "rv05"
+      ],
+      "image": "characters/rv05/rv05_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Lee Hayeong, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her late thirties with a short layered bob of dark hair and thin gold-rimmed oval glasses, olive green blouse under a white lab coat with a small leather pen case clipped to the pocket, holding a magnifying loupe and a clipboard. Color palette: olive, cream, tan leather. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv06_sheet",
+      "title": "유효식 설정 시트",
+      "characters": [
+        "rv06"
+      ],
+      "image": "characters/rv06/rv06_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Yu Hyosik who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a broad-shouldered man in his mid forties with short graying black hair and a neat mustache, navy work jacket with reflective stripes, a welding helmet flipped up on top of his head, holding the helmet strap with one hand. Color palette: navy, reflective silver, ember orange. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv06_face",
+      "title": "유효식 얼굴(기본)",
+      "characters": [
+        "rv06"
+      ],
+      "image": "characters/rv06/rv06_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Yu Hyosik, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a broad-shouldered man in his mid forties with short graying black hair and a neat mustache, navy work jacket with reflective stripes, a welding helmet flipped up on top of his head, holding the helmet strap with one hand. Color palette: navy, reflective silver, ember orange. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv07_sheet",
+      "title": "이오숙 설정 시트",
+      "characters": [
+        "rv07"
+      ],
+      "image": "characters/rv07/rv07_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Lee Osuk who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her early sixties with short permed gray-streaked hair, burgundy cardigan over a cream blouse, reading glasses on a beaded chain, holding a small ledger notebook and a calculator. Color palette: burgundy, cream, pearl. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv07_face",
+      "title": "이오숙 얼굴(기본)",
+      "characters": [
+        "rv07"
+      ],
+      "image": "characters/rv07/rv07_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Lee Osuk, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her early sixties with short permed gray-streaked hair, burgundy cardigan over a cream blouse, reading glasses on a beaded chain, holding a small ledger notebook and a calculator. Color palette: burgundy, cream, pearl. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv08_sheet",
+      "title": "김태석 설정 시트",
+      "characters": [
+        "rv08"
+      ],
+      "image": "characters/rv08/rv08_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Kim Taeseok who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a lean tanned man in his late sixties with short white hair and a white stubble, faded khaki work vest over a checkered shirt, a bucket hat, cotton work gloves, carrying a tangerine crate on his shoulder, small reading glasses hanging on his vest. Color palette: khaki, tangerine orange, white. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv08_face",
+      "title": "김태석 얼굴(기본)",
+      "characters": [
+        "rv08"
+      ],
+      "image": "characters/rv08/rv08_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Kim Taeseok, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a lean tanned man in his late sixties with short white hair and a white stubble, faded khaki work vest over a checkered shirt, a bucket hat, cotton work gloves, carrying a tangerine crate on his shoulder, small reading glasses hanging on his vest. Color palette: khaki, tangerine orange, white. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    }
+  ]
+}
