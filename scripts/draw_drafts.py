@@ -36,6 +36,9 @@ C = {
  "rv14": dict(skin="light", hair=hx("2a2420"), style="bob", glasses=None, top=hx("d8c49a"), inner=hx("a8d0f0"), bottom=hx("3a3a44"), shoe=hx("4a3a2a"), prop="report"),
  "rv15": dict(skin="tan", hair=hx("2a1e18"), style="ponytail", glasses=None, top=hx("f08870"), inner=hx("26305a"), bottom=hx("26305a"), shoe=hx("e0b040"), prop="laptop"),
  "rv16": dict(skin="mid", hair=hx("16161a"), style="neat", glasses="round", top=hx("98e0c8"), inner=hx("98e0c8"), bottom=hx("3a4a3a"), shoe=hx("f4f4f4"), prop="laptop"),
+ "rv18": dict(skin="light", hair=hx("16161a"), style="bob", glasses="round", top=hx("f2e8d2"), inner=hx("a8cce8"), bottom=hx("4a4a58"), shoe=hx("8a3a2a"), prop="report"),
+ "rv19": dict(skin="mid", hair=hx("3a2a20"), style="wavy", glasses=None, top=hx("26305a"), inner=hx("9a9aa4"), bottom=hx("4a5a7a"), shoe=hx("f4f4f4"), prop="phone_box"),
+ "rv20": dict(skin="light", hair=hx("a07a54"), style="neat", glasses=None, top=hx("2e5a3a"), inner=hx("f4f4f4"), bottom=hx("b8a880"), shoe=hx("3a3a3a"), prop="laptop", extra="lanyard"),
  "rv17": dict(skin="mid", hair=hx("16161a"), style="braid", glasses=None, top=hx("fafafa"), inner=hx("f8e8a0"), bottom=hx("8aa88a"), shoe=hx("f4f4f4"), prop="notebook", extra="stetho"),
 }
 

@@ -54,14 +54,14 @@ def main():
     order = [byk[k] for g in ("상시", "예비") for k in R["groups"][g]]
     for r in order:
         md.append(f"| {r['group']} | {r['key']} | {r['name']} | {r['age']}세 · {r['region']} | {r['job']} | {r['lang']} | {r['review_lens']} |")
-    md += ["", "- **상시 13명**: ahnboat.xyz 핵심 독자층(대학생·취준생·직장인·연구자·외국인). 정기적으로 찾아와 후기를 남김.",
+    md += ["", "- **상시 16명**: ahnboat.xyz 핵심 독자층(대학생·취준생·직장인·연구자·외국인). 정기적으로 찾아와 후기를 남김.",
            "- **예비 4명**: 처음 뽑은 일반 시민 리뷰어. 비전공 독자 시험이 필요할 때만 부름(그림은 나중에).",
-           "- **외국인**은 ahnboat.xyz 번역 언어 국가로 한정. NVIDIA 공개 데이터에 중국·러시아·우즈베키스탄판이 없어 미국(영어)·일본·베트남만 있음.",
+           "- **외국인 7명**은 모두 ahnboat.xyz 번역 언어권 출신으로 **한국에 사는 사람**(유학생·연구원·직장인·동포). 영어·일본어·베트남어 4명은 NVIDIA 각국 데이터 속성에 한국 체류를 설정으로 더했고, 중국어·우즈베크어·러시아어 3명은 법무부·교육부 통계를 근거로 자체 설정.",
            "- 외국인 리뷰어는 자기 언어판을 읽고 그 언어로 쓴 뒤 한국어 번역을 붙임 — 번역 품질 점검을 겸함."]
     for r in order:
         k = r["key"]
         md += ["", f"## {r['name']} ({r['name_en']}) — `{k}`", "",
-               f"- 무리: {r['group']} · 리뷰 언어: {r['lang']} · 출처: {r['source']}", f"- 나이·성별: {r['age']}세 · {r['sex']}", f"- 지역: {r['region']}", f"- 하는 일: {r['job']}",
+               f"- 무리: {r['group']} · 리뷰 언어: {r['lang']} · 출처: {r['source']}" + (f" · 출신: {r['origin']} · 체류: {r['stay']}" if r.get('origin') else ""), f"- 나이·성별: {r['age']}세 · {r['sex']}", f"- 지역: {r['region']}", f"- 하는 일: {r['job']}",
                f"- 학력: {r['education']}", f"- 성격·관심: {r['traits']}", f"- 리뷰에서 보는 것: {r['review_lens']}",
                f"- 말투: {r['voice']}", f"- 그림 색: {r['palette']}", "",
                f"그림 파일: `characters/{k}/{k}_sheet.png`(설정 시트), `characters/{k}/{k}_E13_neutral.png`(얼굴). 프롬프트는 [characters/prompts.json](../characters/prompts.json)."]

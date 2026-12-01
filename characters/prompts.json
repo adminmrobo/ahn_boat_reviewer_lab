@@ -340,6 +340,66 @@
       "image": "characters/rv17/rv17_E13_neutral.png",
       "prompt_en": "Square 1:1 pixel art avatar of Vân Anh, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman of twenty-four with long straight black hair in a low braid, white short lab coat over a pale yellow blouse, a stethoscope around her neck, holding a notebook and a stylus. Color palette: white, pale yellow, sage green. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
       "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv18_sheet",
+      "title": "왕위통 설정 시트",
+      "characters": [
+        "rv18"
+      ],
+      "image": "characters/rv18/rv18_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Wang Yutong who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman of twenty-five with straight shoulder-length black hair tied half-up, round tortoiseshell glasses, a cream knit vest over a light blue collared shirt, a backpack, holding a thick printed paper with sticky tabs and a pen. Color palette: cream, light blue, brick red. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv18_face",
+      "title": "왕위통 얼굴(기본)",
+      "characters": [
+        "rv18"
+      ],
+      "image": "characters/rv18/rv18_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Wang Yutong, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young woman of twenty-five with straight shoulder-length black hair tied half-up, round tortoiseshell glasses, a cream knit vest over a light blue collared shirt, a backpack, holding a thick printed paper with sticky tabs and a pen. Color palette: cream, light blue, brick red. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv19_sheet",
+      "title": "자수르 설정 시트",
+      "characters": [
+        "rv19"
+      ],
+      "image": "characters/rv19/rv19_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Jasur who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young man of twenty-two with short wavy dark brown hair, a navy and white sports track jacket over a grey tee, jeans, sneakers, a small football keychain on his backpack, holding a Korean vocabulary notebook and a smartphone. Color palette: navy, white, grass green. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv19_face",
+      "title": "자수르 얼굴(기본)",
+      "characters": [
+        "rv19"
+      ],
+      "image": "characters/rv19/rv19_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Jasur, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a young man of twenty-two with short wavy dark brown hair, a navy and white sports track jacket over a grey tee, jeans, sneakers, a small football keychain on his backpack, holding a Korean vocabulary notebook and a smartphone. Color palette: navy, white, grass green. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv20_sheet",
+      "title": "율리아 김 설정 시트",
+      "characters": [
+        "rv20"
+      ],
+      "image": "characters/rv20/rv20_sheet.png",
+      "prompt_en": "Character reference sheet for a visitor character named Yulia Kim who reviews an AI education website. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her mid thirties with a light brown low bun and small stud earrings, a dark green work fleece over a white tee with a warehouse ID badge, cargo trousers, holding a barcode scanner in one hand and a small laptop under her arm. Color palette: forest green, white, sand. Layout on one wide image (16:9): full body front view, side view and back view in a row on the left; on the right three head-and-shoulder expressions: neutral, thoughtful (hand on chin, reading), happy (small smile, thumbs up). Keep the outfit, hair and props identical in every view. No text anywhere.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
+    },
+    {
+      "id": "rv20_face",
+      "title": "율리아 김 얼굴(기본)",
+      "characters": [
+        "rv20"
+      ],
+      "image": "characters/rv20/rv20_E13_neutral.png",
+      "prompt_en": "Square 1:1 pixel art avatar of Yulia Kim, head and shoulders, facing the viewer with a calm neutral expression. 16-bit RPG style pixel art, bold dark outline, 2-3 tone shading, small highlights, clean pure white background, cozy and friendly mood, chibi proportions (about 3 heads tall). Character: a woman in her mid thirties with a light brown low bun and small stud earrings, a dark green work fleece over a white tee with a warehouse ID badge, cargo trousers, holding a barcode scanner in one hand and a small laptop under her arm. Color palette: forest green, white, sand. Match the attached character sheet exactly. Centered, plenty of margin, no text.",
+      "negative_en": "text, letters, numbers, logos, watermark, real brands, real company names, celebrity likeness, photorealistic, 3D render, blurry, extra fingers, weapons, cigarettes, alcohol, blood, pink hair in round buns, jet-black long hair, ash-beige hair, white lab coat with black vest and tie, fruit fly, robot with CRT monitor head, abacus, gold coins, yellow or golden eyes"
     }
   ]
 }
