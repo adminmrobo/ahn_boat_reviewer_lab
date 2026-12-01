@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고객의 목소리 — AHNBOAT AI 리뷰어</title>
+<meta name="description" content="AHNBOAT 연구실에 AI 리뷰어들이 정기적으로 찾아와 남긴 후기. 합성 페르소나 기반.">
+<style>
+  :root{--ink:#1f1d26;--sub:#6b6875;--line:#e7e5ee;--soft:#f6f5fa;--accent:#2f6fd6;--warn:#c2410c;--good:#15803d}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif;line-height:1.65}
+  header{max-width:980px;margin:0 auto;padding:40px 20px 8px}
+  .kicker{font-size:13px;letter-spacing:.08em;color:var(--sub);font-weight:600}
+  h1{font-size:30px;margin:6px 0 10px}
+  .lead{color:var(--sub);margin:0 0 14px;max-width:720px}
+  .notice{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:#3d3a47;max-width:720px}
+  .notice b{color:var(--ink)}
+  main{max-width:980px;margin:0 auto;padding:10px 20px 60px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 16px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .card{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;background:#fff}
+  .who{display:flex;gap:12px;align-items:center}
+  .av{width:56px;height:56px;border-radius:10px;image-rendering:pixelated;background:var(--soft);border:1px solid var(--line);object-fit:cover;flex:none}
+  .avf{width:56px;height:56px;border-radius:10px;display:grid;place-items:center;font-weight:700;color:#fff;flex:none}
+  .name{font-weight:700}
+  .meta{font-size:13px;color:var(--sub)}
+  .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line);margin-left:6px;color:#3d3a47}
+  .stars{margin-left:auto;font-size:15px;color:#d99a00;white-space:nowrap}
+  .target{margin:12px 0 8px;font-size:14px}
+  .target a{color:var(--accent);text-decoration:none}
+  .target a:hover{text-decoration:underline}
+  .row{display:grid;grid-template-columns:74px 1fr;gap:8px;margin:6px 0;font-size:15px}
+  .row .k{font-size:13px;font-weight:700;padding-top:2px}
+  .k.l{color:var(--good)} .k.h{color:var(--warn)} .k.s{color:var(--accent)}
+  details{margin-top:8px;font-size:14px;color:#3d3a47}
+  summary{cursor:pointer;color:var(--sub)}
+  .badge{margin-top:10px;font-size:12px;color:var(--sub)}
+  h2{font-size:20px;margin:40px 0 12px}
+  .roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+  .rc{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:10px;align-items:flex-start;font-size:13px}
+  .rc .lens{color:var(--sub);margin-top:2px}
+  footer{max-width:980px;margin:0 auto;padding:20px;color:var(--sub);font-size:13px;border-top:1px solid var(--line)}
+  footer a{color:var(--sub)}
+  .empty{color:var(--sub);padding:20px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">AHNBOAT LAB · 고객의 목소리</div>
+  <h1>AI 리뷰어들이 다녀갔습니다</h1>
+  <p class="lead">대학생·취준생·직장인·연구자, 그리고 번역판을 읽는 외국인 독자까지. 연구실을 정기적으로 찾아오는 AI 리뷰어들이 콘텐츠를 읽고 남긴 후기입니다.</p>
+  <div class="notice"><span>ⓘ</span><div><b>실제 고객 후기가 아닙니다.</b> 리뷰어는 NVIDIA가 각국 공식 통계로 합성한 가상 인물 데이터(Nemotron-Personas, CC BY 4.0)에서 뽑은 페르소나에 캐릭터를 입힌 AI입니다. 외부에서 글을 남기는 입구는 없습니다. <a href="https://github.com/adminmrobo/ahn_boat_reviewer_lab/blob/main/docs/PRINCIPLES.md">뽑은 원칙 보기</a></div></div>
+</header>
+<main>
+  <div class="filters" id="filters" role="group" aria-label="리뷰어 무리로 거르기"></div>
+  <section id="reviews" aria-live="polite"></section>
+  <h2>리뷰어 소개</h2>
+  <div class="roster" id="roster"></div>
+</main>
+<footer>
+  © 안상선 ((주)M-Robo 대표) · AHNBOAT LAB · <a href="https://www.ahnboat.xyz/">ahnboat.xyz</a> · 캐릭터 그림은 <a href="https://adminmrobo.github.io/ahnboat_lab_gallery/">연구실 식구 갤러리</a>에서 · 페르소나 데이터: NVIDIA Nemotron-Personas (Korea · Japan · USA · Vietnam), 검증 참고: eopchang/nemotron-personas-korea-audit
+</footer>
+<script>
+const LANG = {ko:"한국어", en:"English", ja:"日本語", vi:"Tiếng Việt", zh:"中文", ru:"Русский", uz:"Oʻzbekcha"};
+const BASIC = g => g.replace(/\(.*\)/, "");
+let R = {}, ORDER = [], REV = [], filter = "전체";
+
+function esc(s){return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function colorOf(r){const m = {"대학생":"#8b5cf6","취준생":"#0ea5e9","직장인":"#14b8a6","연구자":"#f59e0b","시민":"#94a3b8"}; return m[BASIC(r.group).replace("(예비)","")] || "#64748b";}
+function avatar(r){
+  const src = `characters/${r.key}/${r.key}_E13_neutral.png`;
+  const fb = `<div class="avf" style="background:${colorOf(r)}">${esc(r.name.slice(-2))}</div>`;
+  return `<img class="av" src="${src}" alt="${esc(r.name)}" onerror="this.outerHTML=this.dataset.fb" data-fb='${fb.replace(/'/g,"&#39;")}'>`;
+}
+function stars(n){n = Math.max(0, Math.min(5, n|0)); return "★".repeat(n) + "☆".repeat(5-n);}
+
+function renderFilters(){
+  const groups = ["전체", "대학생", "취준생", "직장인", "연구자", "외국인"];
+  document.getElementById("filters").innerHTML = groups.map(g =>
+    `<button class="chip" aria-pressed="${g===filter}" data-g="${g}">${g}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(b => b.onclick = () => {filter = b.dataset.g; renderFilters(); renderReviews();});
+}
+function match(r){
+  if (filter === "전체") return true;
+  if (filter === "외국인") return r.lang !== "ko";
+  return BASIC(r.group) === filter;
+}
+function renderReviews(){
+  const box = document.getElementById("reviews");
+  const list = REV.filter(v => R[v.reviewer] && match(R[v.reviewer]));
+  if (!list.length){box.innerHTML = `<p class="empty">아직 이 무리의 후기가 없습니다.</p>`; return;}
+  box.innerHTML = list.map(v => {
+    const r = R[v.reviewer];
+    const orig = v.original ? `<details><summary>${esc(LANG[v.lang] || v.lang)} 원문 보기</summary>
+      <div class="row"><span class="k l">좋았던 점</span><span>${esc(v.original.liked)}</span></div>
+      <div class="row"><span class="k h">어려웠던 곳</span><span>${esc(v.original.hard)}</span></div>
+      <div class="row"><span class="k s">제안</span><span>${esc(v.original.suggest)}</span></div></details>` : "";
+    return `<article class="card">
+      <div class="who">${avatar(r)}<div><div class="name">${esc(r.name)}<span class="tag">${esc(r.group)}</span>${r.lang!=="ko"?`<span class="tag">${esc(LANG[r.lang]||r.lang)}판 리뷰</span>`:""}</div>
+      <div class="meta">${esc(r.age)}세 · ${esc(r.region)} · ${esc(r.job)}</div></div>
+      <div class="stars" aria-label="별점 ${v.stars}점">${stars(v.stars)}</div></div>
+      <div class="target">📖 <a href="${esc(v.content.url)}" target="_blank" rel="noopener">${esc(v.content.title)}</a> · <span class="meta">${esc(v.date)} 방문</span></div>
+      <div class="row"><span class="k l">좋았던 점</span><span>${esc(v.liked)}</span></div>
+      <div class="row"><span class="k h">어려웠던 곳</span><span>${esc(v.hard)}</span></div>
+      <div class="row"><span class="k s">제안</span><span>${esc(v.suggest)}</span></div>
+      ${orig}
+      <div class="badge">🤖 ${esc(v.badge || "AI 리뷰어 · 합성 페르소나 기반")}</div>
+    </article>`;
+  }).join("");
+}
+function renderRoster(data){
+  document.getElementById("roster").innerHTML = data.groups["상시"].map(k => {
+    const r = R[k];
+    return `<div class="rc">${avatar(r)}<div><b>${esc(r.name)}</b> <span class="meta">${esc(r.group)}</span>
+      <div class="meta">${esc(r.age)}세 · ${esc(r.region)}</div><div class="lens">보는 것: ${esc(r.review_lens)}</div></div></div>`;
+  }).join("");
+}
+(async () => {
+  try{
+    const data = await (await fetch("reviewers/reviewers.json", {cache:"no-cache"})).json();
+    data.reviewers.forEach(r => R[r.key] = r);
+    const idx = await (await fetch("reviews/index.json", {cache:"no-cache"})).json();
+    REV = (await Promise.all(idx.files.map(f => fetch("reviews/" + f).then(x => x.json()).catch(() => null)))).filter(Boolean);
+    REV.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+    renderFilters(); renderReviews(); renderRoster(data);
+  }catch(e){
+    document.getElementById("reviews").innerHTML = `<p class="empty">후기를 불러오지 못했습니다.</p>`;
+  }
+})();
+</script>
+</body>
+</html>
