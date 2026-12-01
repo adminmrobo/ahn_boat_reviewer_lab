@@ -18,9 +18,9 @@ api = HfApi()
 DROP = {"housing_type", "military_status"}
 
 KO_SLOTS = [
-    # 대학생: 직업 '무직' + 자유서술에 '재학'
-    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 24), "rx": r"재학", "occ": r"^무직$", "field": r"인문|사회|예술|경영|교육|언론"},
-    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 26), "rx": r"재학", "occ": r"^무직$", "field": r"공학|자연|정보|컴퓨터|수학|통계"},
+    # 대학생: 직업 '무직' + 4년제 + 학교생활 표현(감사: '무직'에 학생이 섞여 있음)
+    {"slot": "rv09", "target": "대학생", "sex": "여자", "age": (19, 23), "rx": r"학과|학년|캠퍼스|강의|수업|과제|동아리", "occ": r"^무직$", "edu": r"4년제", "field": r"인문|사회|예술|경영|교육|언론"},
+    {"slot": "rv10", "target": "대학생", "sex": "남자", "age": (19, 25), "rx": r"학과|학년|캠퍼스|강의|수업|과제|동아리|복학", "occ": r"^무직$", "edu": r"4년제", "field": r"공학|자연|정보|컴퓨터|수학|통계"},
     # 취준생: 대졸 + '취업 준비'
     {"slot": "rv11", "target": "취준생", "sex": "남자", "age": (24, 31), "rx": r"취업 준비|취업준비생|구직 중", "edu": r"4년제|대학원", "occ": r"^무직$"},
     # 연구자(대학원생): 대학원 재학
@@ -56,9 +56,9 @@ def korea():
 FOREIGN = [
     # slot, target, dataset, 직업·학력 칸 정규식, 나이
     ("rv14", "외국인(일본·대학원생)", "nvidia/Nemotron-Personas-Japan", r"学生|大学院|研究", (21, 30)),
-    ("rv15", "외국인(미국·연구자)", "nvidia/Nemotron-Personas-USA", r"scientist|research|graduate|student", (23, 35)),
-    ("rv16", "외국인(베트남·IT 직장인)", "nvidia/Nemotron-Personas-Vietnam", r"phần mềm|công nghệ thông tin|lập trình|kỹ sư|sinh viên|software|IT", (22, 32)),
-    ("rv17", "외국인(싱가포르·데이터 직장인)", "nvidia/Nemotron-Personas-Singapore", r"software|data|analyst|engineer|ICT|information", (24, 36)),
+    ("rv15", "외국인(미국·연구자)", "nvidia/Nemotron-Personas-USA", r"^postsecondary_teacher$|scientist|operations_research_analyst", (26, 40)),
+    ("rv16", "외국인(베트남·IT 직장인)", "nvidia/Nemotron-Personas-Vietnam", r"^Kỹ sư phần mềm$|^Lập trình viên$", (23, 32)),
+    ("rv17", "외국인(싱가포르·직장인)", "nvidia/Nemotron-Personas-Singapore", r"Information|Communication|Infocomm|Professional, Scientific", (24, 36)),
 ]
 
 
@@ -82,7 +82,10 @@ def foreign():
         schema[ds] = info
         if "age" in df.columns and df["age"].dtype.is_numeric():
             df = df.filter((pl.col("age") >= a0) & (pl.col("age") <= a1))
-        cols = [c for c in ("occupation", "education_level") if c in df.columns]
+        cols = [c for c in (("industry",) if "Singapore" in ds else ("occupation", "education_level")) if c in df.columns]
+        if "Singapore" in ds:
+            df = df.filter(pl.col("occupation") == "Professional")
+            print("sg industries", df["industry"].value_counts(sort=True).head(15).to_dicts())
         m = df.filter(pl.any_horizontal([pl.col(c).cast(pl.String).str.contains("(?i)" + rx) for c in cols]))
         print(ds, "candidates", m.height, m["occupation"].value_counts(sort=True).head(8).to_dicts() if "occupation" in m.columns else "")
         if m.height:
