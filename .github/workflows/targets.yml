@@ -1,0 +1,28 @@
+name: sample-targets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/sample_targets.py
+      - .github/workflows/targets.yml
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install polars huggingface_hub
+      - run: python scripts/sample_targets.py
+      - name: commit
+        run: |
+          git config user.name "adminmrobo"
+          git config user.email "sangsun.ahn@gmail.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: 핵심 타깃 리뷰어 추출"
+          git pull -q --rebase origin main && git push
