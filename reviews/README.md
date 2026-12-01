@@ -6,6 +6,9 @@
 {
   "date": "2026-12-01",
   "reviewer": "rv08",
+  "hook": "카드에 크게 나가는 한 줄",
+  "hook_en": "one-line hook in English",
+  "lab_reaction": {"who": "haru | jupanbot | doctor | fruitfly | sia | moa", "face": "E01 | E07 | E09 | E12 | E13", "line": "식구의 한 줄 반응", "line_en": "reaction in English"},
   "lang": "ko",
   "content": {"title": "콘텐츠 제목", "url": "https://..."},
   "stars": 4,

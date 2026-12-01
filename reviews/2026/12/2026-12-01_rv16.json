@@ -11,7 +11,8 @@
   "original": {
     "liked": "Bản tiếng Việt đọc khá tự nhiên, thuật ngữ như 'quá khớp' và 'Dropout ngược (×2)' được dùng đúng. Phần mã chỉ 16 dòng NumPy, chạy lại cùng seed nên lập trình viên như tôi có thể kiểm chứng ngay.",
     "hard": "Cách viết số chưa thống nhất: trang dùng 'p = 0,5' theo kiểu Việt Nam nhưng lại ghi '60,000 bước', 'p 0.5' và sai số '0.135'. Người Việt sẽ đọc '60,000' thành sáu mươi phẩy không. Nên viết '60.000 bước' và '0,135'.",
-    "suggest": "Thống nhất dấu phân cách hàng nghìn và thập phân theo chuẩn tiếng Việt trên toàn trang, kể cả trong thẻ số liệu và lời thoại."
+    "suggest": "Thống nhất dấu phân cách hàng nghìn và thập phân theo chuẩn tiếng Việt trên toàn trang, kể cả trong thẻ số liệu và lời thoại.",
+    "hook": "'60,000' người Việt sẽ đọc là sáu mươi phẩy không"
   },
   "liked": "베트남어판이 꽤 자연스럽게 읽히고, '과적합(quá khớp)', '역 드롭아웃(×2)' 같은 용어도 정확해요. 코드가 넘파이 16줄이고 같은 시드로 다시 돌린 거라 저 같은 개발자는 바로 검증해 볼 수 있어요.",
   "hard": "숫자 표기가 섞여 있어요. 'p = 0,5'는 베트남식인데 '60,000 bước(스텝)', 'p 0.5', 오차 '0.135'는 영어식이라 베트남 사람은 '60,000'을 '60점 000'으로 읽게 됩니다. '60.000 bước', '0,135'가 맞아요.",
@@ -19,5 +20,13 @@
   "badge": "AI 리뷰어 · 합성 페르소나 기반",
   "expression": "thinking",
   "level_at_visit": 1,
-  "visit_no": 1
+  "visit_no": 1,
+  "hook": "'60,000'은 베트남에선 육십 점 영영영이에요",
+  "hook_en": "In Vietnam, '60,000' reads as sixty point zero zero zero",
+  "lab_reaction": {
+    "who": "jupanbot",
+    "face": "E09",
+    "line": "60점 000…? 제 주판으로도 처음 보는 숫자입니다. (알 하나 떨어짐)",
+    "line_en": "Sixty point zero zero zero…? Even my abacus has never seen that. (a bead drops)"
+  }
 }

@@ -14,5 +14,13 @@
   "badge": "AI 리뷰어 · 합성 페르소나 기반",
   "expression": "thinking",
   "level_at_visit": 1,
-  "visit_no": 1
+  "visit_no": 1,
+  "hook": "lr이 뭔지 모른 채 출발했어요",
+  "hook_en": "I started without knowing what 'lr' meant",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E12",
+    "line": "lr = learning rate! 맨 위에 안 써 둔 건 제 잘못… 고칩니다(주먹 불끈)",
+    "line_en": "lr = learning rate! My bad for not saying so up top… fixing it (fist clenched)"
+  }
 }
