@@ -3,11 +3,23 @@
   "name": "박지은",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-03",
+  "read": [
+    {"repo": "my_article_08_poll_reweighting_lab", "title": "목소리 큰 응답자, 조용한 유권자 — 여론조사 보정 연구실", "date": "2026-12-03"}
+  ],
+  "learned": ["무응답 편향", "사후층화", "지난 투표 가중(레이킹)"],
+  "open_questions": [
+    "칼만 필터는 여러 여론조사를 어떻게 하나의 흐름으로 이어 그리나?",
+    "MCMC는 정확히 무엇을 계산하길래 라플라스 근사보다 느리다고 하나?"
+  ],
+  "followups": [
+    {
+      "repo": "my_article_08_poll_reweighting_lab",
+      "issue": "본문에 나오는 칼만 필터·MCMC·logit이 노란 밑줄 사전에 없음",
+      "date": "2026-12-03",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "답한 사람이 스스로 골라지면 표본을 키워도 치우침이 남고, 지난 선거 결과 같은 정답지로만 되돌릴 수 있다는 걸 알았어요. 다음엔 여러 조사를 이어 붙이는 계산(칼만 필터)이 궁금해요."
 }

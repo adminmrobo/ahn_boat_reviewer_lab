@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "rv03",
+  "hook": "칼만 필터, 커피 필터랑 다른 거죠?",
+  "hook_en": "Kalman filter... not the coffee kind, right?",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E09",
+    "line": "저도 처음엔 원두부터 찾았어요… 칼만 필터·MCMC·logit, 밑줄 사전에 꼭 넣을게요!",
+    "line_en": "I went looking for coffee beans too… Kalman filter, MCMC and logit are going into the glossary, promise!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "목소리 큰 응답자, 조용한 유권자 — 여론조사 보정 연구실",
+    "url": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/X1_poll_reweighting.html",
+    "repo": "my_article_08_poll_reweighting_lab"
+  },
+  "stars": 4,
+  "liked": "240만 장을 돌려받고도 당선자를 거꾸로 짚은 1936년 조사에서 출발해, 박사님 아웃트로의 '표본을 키워도 치우침은 줄지 않는다'로 끝나니 행정학 발표에 그대로 인용할 한 문장이 생겼어요. 사후층화 퀴즈(남 40명·여 60명, 원시 38% → 보정 40%)를 손으로 풀어 보니 딱 맞아서, 맨 끝 '공표 점검표'는 뉴스 여론조사 볼 때 체크리스트로 쓰려고요.",
+  "hard": "⑤ '모델에서는'의 '칼만 필터로 경로를 추정해요', ④ 풀이의 '완전한 베이지안(MCMC)', 가상 세계 읽는 법의 '모든 … 같은 만큼(logit 척도로) 옮겼어요'가 본문에 그냥 나오는데, 노란 밑줄 사전 16개 단어에는 셋 다 없어요. 문과생인 저는 피펫 비유로 신나게 따라가다가 이 세 단어 앞에서 커피 필터부터 떠올렸어요.",
+  "suggest": "밑줄 사전에 칼만 필터·MCMC·logit을 한 줄씩만 더해 주세요. 예를 들어 '칼만 필터: 새 조사가 들어올 때마다 어제 추정과 오늘 조사를 섞어 참값 길을 고쳐 그리는 계산'처럼요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 1,
+  "level_at_visit": 1,
+  "builds_on": [],
+  "revisit": false,
+  "level_up": false
+}
