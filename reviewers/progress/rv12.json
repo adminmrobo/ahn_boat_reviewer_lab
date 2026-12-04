@@ -3,11 +3,31 @@
   "name": "고도혁",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-04",
+  "read": [
+    {
+      "repo": "Tokenization-BPE-tutorial",
+      "title": "하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)",
+      "date": "2026-12-04"
+    }
+  ],
+  "learned": [
+    "BPE 합치기(가장 많은 짝 붙이기)",
+    "낱말 조각(처음 보는 낱말·오타도 자르기)",
+    "사전과 토큰 번호"
+  ],
+  "open_questions": [
+    "한글을 UTF-8 바이트로 시작하면 같은 문장의 토큰 수가 얼마나 달라지나?",
+    "토큰 번호를 벡터로 바꿀 때, 페이지의 PPMI·SVD 좌표와 실제 모델의 벡터는 어떻게 다른가?"
+  ],
+  "followups": [
+    {
+      "repo": "Tokenization-BPE-tutorial",
+      "issue": "코드 패널 19줄에 print(len(vocab), ids[0])가 없어 51 43이 찍히지 않음(tools/bpe_reel.py에만 있음), 출처 줄의 '16줄'과 줄 수가 다름",
+      "date": "2026-12-04",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "가장 자주 붙는 짝을 30번 합치면 177글자가 66토큰이 되고, 그 합치기 목록으로 처음 보는 낱말도 자를 수 있다는 걸 코드로 돌려 확인했어요. 다음엔 한글을 바이트로 자르면 토큰이 얼마나 늘어나는지 궁금해요."
 }
