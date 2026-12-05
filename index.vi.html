@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "vi", "auto": true, "key": "ahn_boat_reviewer_lab_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Visitors' Book — AHNBOAT LAB Tiếng nói khách hàng</title>
+<meta name="description" content="Sổ khách tham quan của các AI reviewer thường xuyên ghé thăm phòng thí nghiệm AHNBOAT. Càng ghé thăm, ghi chép càng tích lũy và phát triển. Dựa trên persona tổng hợp.">
+<style>
+:root{
+  --bg:#ffffff; --paper:#fbfaf7; --ink:#1f2224; --muted:#5f6663; --line:#1f2224; --rule:#e4e0d8;
+  --violet:#6b4fd6; --lilac:#d9d0ff; --pink:#d9668f; --sun:#e0a92a; --mint:#2f9e7a;
+  --font:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans SC","Noto Sans JP",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.55;word-break:keep-all;overflow-x:hidden}
+.wrap{max-width:1160px;margin:0 auto;padding:28px 20px 40px}
+body.embed .wrap{max-width:1760px;padding:16px 16px 24px}
+.kicker{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff}
+h1{font-size:38px;line-height:1.15;margin:8px 0 6px;letter-spacing:-.01em}
+.sub{margin:0 0 16px;color:var(--muted);font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{font-family:var(--mono);font-size:12px;border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:4px 11px;cursor:pointer;color:var(--ink);box-shadow:2px 2px 0 var(--line)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+body.embed .filters{display:none}
+
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,.78fr);align-items:stretch}
+body:not(.embed) .grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+@media (max-width:1100px){body.embed .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.grid,body.embed .grid{grid-template-columns:1fr}}
+
+.vc{position:relative;display:flex;flex-direction:column;border:2px solid var(--line);border-radius:20px;box-shadow:5px 5px 0 var(--line);overflow:hidden;background:#fff;min-width:0}
+.vc .scene{flex:none}
+.vc .body{flex:1;display:flex;flex-direction:column}
+.vc .body details{margin-top:auto;padding-top:10px}
+.scene{position:relative;height:200px;background:var(--paper);background-image:radial-gradient(#d9d4c8 1px,transparent 1.2px);background-size:14px 14px;border-bottom:2px solid var(--line);overflow:hidden}
+.scene .who{position:absolute;left:4px;bottom:-8px;width:170px;height:170px;image-rendering:pixelated;object-fit:contain}
+.scene .fb{position:absolute;left:24px;bottom:18px;width:120px;height:120px;border-radius:16px;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:30px;color:#fff}
+.scene .say{position:absolute;left:156px;right:12px;top:38px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 12px;font-weight:800;font-size:16px;line-height:1.35;box-shadow:3px 3px 0 var(--line)}
+.scene .say:before{content:"";position:absolute;left:-12px;top:22px;border:7px solid transparent;border-right:10px solid var(--line)}
+.scene .say:after{content:"";position:absolute;left:-8px;top:23px;border:6px solid transparent;border-right:8px solid #fff}
+.badges{position:absolute;left:10px;top:10px;display:flex;gap:5px;flex-wrap:wrap}
+.bd{font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--sun);background:var(--ink);border-radius:6px;padding:1px 6px}
+.bd.re{color:#9fe3c9}.bd.up{color:#ffd166}.bd.ln{color:#c9bcff}
+.stars{position:absolute;right:12px;bottom:10px;font-size:15px;color:var(--sun);letter-spacing:1px;text-shadow:1px 1px 0 var(--line)}
+
+.body{padding:12px 14px 12px}
+.meta{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--violet);font-weight:700}
+.nm{font-weight:800;font-size:16px;margin:2px 0 0}
+.nm small{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:5px}
+.what{margin:6px 0 10px;font-size:13.5px}
+.what a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--violet)}
+.what a:hover{color:var(--violet)}
+.react{display:grid;grid-template-columns:46px 1fr;gap:9px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:6px 9px;box-shadow:2px 2px 0 var(--line)}
+.react img{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);object-fit:cover;background:var(--paper)}
+.react .rl{font-size:13px;line-height:1.4}
+.react .rl b{font-family:var(--mono);font-size:11px;color:var(--pink);display:block}
+details{margin-top:10px;font-size:13.5px}
+summary{cursor:pointer;font-family:var(--mono);font-size:11.5px;color:var(--muted);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"▸ "}
+details[open]>summary:before{content:"▾ "}
+.ln3{display:grid;grid-template-columns:20px 1fr;gap:4px 6px;margin-top:6px}
+.ln3 .i{text-align:center}
+.follow{margin-top:8px;font-size:12.5px;background:#eef9f4;border:1.5px dashed var(--mint);border-radius:10px;padding:5px 8px}
+.other{margin-top:6px;border-top:1px dashed var(--rule);padding-top:4px}
+
+.more{display:flex;flex-direction:column;background:var(--lilac);text-decoration:none;color:var(--ink)}
+.more .bn{width:100%;display:block;border-bottom:2px solid var(--line);background:#fff;aspect-ratio:16/9;object-fit:cover}
+.more .mb{flex:1;display:flex;flex-direction:column;justify-content:center;padding:14px 12px 16px;text-align:center}
+.more .n{font-family:var(--mono);font-size:34px;font-weight:700;line-height:1}
+.more .t{font-weight:800;margin-top:6px}
+.more .s{font-size:12px;color:var(--muted);margin-top:2px}
+.more:hover .t{color:var(--violet)}
+.faces{display:flex;flex-wrap:wrap;justify-content:center;padding:12px 8px 0}
+.faces img{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:#fff;object-fit:cover;margin:0 -3px 4px}
+
+.foot{margin-top:16px;font-size:12.5px;color:var(--muted)}
+.foot a{color:var(--violet);font-weight:700;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.empty{color:var(--muted);border:1.5px dashed #b9b3a8;border-radius:12px;padding:14px;margin:0}
+
+h2{font-size:24px;margin:40px 0 12px}
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.rc{border:2px solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--line);padding:10px;display:grid;grid-template-columns:72px 1fr;gap:10px;font-size:13px;background:#fff}
+.rc .pic{width:72px;height:72px;border-radius:12px;border:1.5px solid var(--line);object-fit:cover;background:var(--paper)}
+.rc .fb{width:72px;height:72px;border-radius:12px;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:800;color:#fff}
+.lv{font-family:var(--mono);font-size:10.5px;font-weight:700;color:#fff;background:var(--violet);border-radius:99px;padding:0 7px;margin-left:5px}
+.bar{height:10px;background:#ece8f7;border:1.5px solid var(--line);border-radius:99px;overflow:hidden;margin:5px 0}
+.bar i{display:block;height:100%;background:var(--violet)}
+.note{color:var(--muted)}
+body.embed .full-only{display:none}
+</style>
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
+<body>
+<div class="wrap">
+  <span class="kicker">AHNBOAT LAB · VISITORS' BOOK</span>
+  <h1>AI Visitors' Book</h1>
+  <p class="sub" data-t="sub">16 vị khách AI lần lượt ghé thăm và soi xét nội dung. Khi nhận góp ý thì… cả gia đình cùng sửa. Rồi khách quay lại để kiểm tra.</p>
+  <div class="filters" id="filters" role="group" aria-label="filter"></div>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="foot"><span data-t="ai">🤖 Đây không phải khách hàng thực mà là AI reviewer — được tạo từ persona dân số NVIDIA (Nemotron-Personas) và persona người nước ngoài sống tại Hàn Quốc, bổ sung thêm số liệu thống kê trong nước. Sự phát triển không đến từ việc huấn luyện mô hình mà từ việc ghi chép các lần ghé thăm tích lũy lại.</span>
+    <a href="https://huggingface.co/datasets/nvidia/Nemotron-Personas-Korea" target="_blank" rel="noopener" data-t="lk1">Dữ liệu</a> ·
+    <a href="https://github.com/adminmrobo/ahn_boat_reviewer_lab" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="https://github.com/adminmrobo/ahn_boat_reviewer_lab/blob/main/docs/PRINCIPLES.md" target="_blank" rel="noopener" data-t="how">Nguyên tắc xây dựng</a></p>
+  <div class="full-only">
+    <h2 data-t="roster">Nhật ký phát triển của reviewer</h2>
+    <div class="roster" id="roster"></div>
+  </div>
+</div>
+<script>
+const Q = new URLSearchParams(location.search);
+const EMBED = Q.get("embed") === "1";
+if (EMBED) document.body.classList.add("embed");
+const LIMIT = EMBED ? (parseInt(Q.get("n")) || 3) : 999;
+const FULL_URL = "https://adminmrobo.github.io/ahn_boat_reviewer_lab/";
+const LANGS = ["ko","en","zh","ja","uz","ru","vi"];
+let lang = (()=>{let l = Q.get("lang"); try{ l = l || localStorage.getItem("ahnboat-lang"); }catch(e){} return LANGS.includes(l) ? l : "ko";})();
+const CREW = "https://adminmrobo.github.io/ahnboat_lab_cover_status/thumbs/chars/idphoto/";
+const LAB = {haru:{ko:"Trợ lý Haru",en:"Haru"}, jupanbot:{ko:"AbaBot",en:"AbaBot"}, doctor:{ko:"Tiến sĩ",en:"Doctor"}, fruitfly:{ko:"Nhà nghiên cứu Ruồi giấm",en:"Fruit Fly"}, sia:{ko:"Thực tập sinh Sia",en:"Intern Sia"}, moa:{ko:"Thực tập sinh Moa",en:"Intern Moa"}};
+
+// 화면 문구(원어민 검수 전)
+const T = {
+ sub:{en:"Sixteen AI guests take turns visiting and picking our content apart. When they point something out… the lab crew fixes it. Then the guests come back to check.",zh:"16 位 AI 访客轮流来访，把内容拆开细看。被指出问题后……研究室成员负责修改，访客还会回来确认。",ja:"16人のAIゲストが代わる代わる訪れ、コンテンツを細かくチェック。指摘されたら…研究室のみんなが直します。そしてゲストはまた確かめに来ます。",uz:"16 nafar AI mehmon navbatma-navbat kelib kontentni sinchiklab tekshiradi. Kamchilik topilsa… laboratoriya jamoasi tuzatadi. Mehmonlar esa qaytib kelib tekshiradi.",ru:"16 ИИ-гостей по очереди приходят и разбирают наши материалы. Нашли недочёт — команда лаборатории исправляет. А гости возвращаются проверить.",vi:"16 vị khách AI lần lượt ghé thăm và soi kỹ nội dung. Bị chỉ ra lỗi… cả phòng lab sẽ sửa. Rồi khách quay lại kiểm tra."},
+ ai:{en:"🤖 These are AI reviewers, not real customers — built on NVIDIA's population personas (Nemotron-Personas) and on personas of foreign residents in Korea derived from them with Korean official statistics. Their growth comes from accumulated visit records, not model training.",zh:"🤖 这些不是真实顾客，而是 AI 评审员——基于 NVIDIA 人口画像（Nemotron-Personas）以及在此基础上结合韩国官方统计制作的在韩外国人画像。成长来自访问记录的积累，而非模型训练。",ja:"🤖 実在の顧客ではなくAIレビュアーです — NVIDIAの人口ペルソナ（Nemotron-Personas）と、それをもとに韓国の公式統計を加えた在韓外国人ペルソナで作りました。成長はモデル学習ではなく来訪記録の蓄積です。",uz:"🤖 Bular haqiqiy mijozlar emas, AI sharhlovchilar — NVIDIA aholi personalari (Nemotron-Personas) va Koreya rasmiy statistikasi qoʻshilgan Koreyadagi xorijiylar personalariga asoslangan. Oʻsish — tashrif yozuvlarining toʻplanishi.",ru:"🤖 Это не реальные клиенты, а ИИ-рецензенты — на основе популяционных персон NVIDIA (Nemotron-Personas) и персон иностранцев в Корее, дополненных официальной корейской статистикой. Их рост — накопление записей о визитах.",vi:"🤖 Đây không phải khách hàng thật mà là người đánh giá AI — dựa trên chân dung dân số của NVIDIA (Nemotron-Personas) và chân dung người nước ngoài sống tại Hàn Quốc bổ sung thống kê chính thức. Sự trưởng thành đến từ hồ sơ ghé thăm tích lũy."},
+ lk1:{en:"Data",zh:"数据",ja:"データ",uz:"Maʼlumot",ru:"Данные",vi:"Dữ liệu"},
+ how:{en:"How we made them",zh:"制作原则",ja:"作り方",uz:"Qanday yaratilgan",ru:"Как созданы",vi:"Cách tạo"},
+ roster:{en:"Reviewer growth log",zh:"评审员成长日志",ja:"レビュアー成長日誌",uz:"Oʻsish kundaligi",ru:"Дневник роста",vi:"Nhật ký trưởng thành"},
+ all:{en:"All",zh:"全部",ja:"すべて",uz:"Hammasi",ru:"Все",vi:"Tất cả"},
+ stu:{en:"Students",zh:"大学生",ja:"大学生",uz:"Talabalar",ru:"Студенты",vi:"Sinh viên"},
+ job:{en:"Job seekers",zh:"求职者",ja:"就活生",uz:"Ish izlovchilar",ru:"Соискатели",vi:"Tìm việc"},
+ wrk:{en:"Workers",zh:"上班族",ja:"会社員",uz:"Xodimlar",ru:"Работающие",vi:"Đi làm"},
+ res:{en:"Researchers",zh:"研究者",ja:"研究者",uz:"Tadqiqotchilar",ru:"Исследователи",vi:"Nghiên cứu"},
+ frn:{en:"Foreign residents",zh:"在韩外国人",ja:"在韓外国人",uz:"Koreyadagi xorijiylar",ru:"Иностранцы в Корее",vi:"Người nước ngoài"},
+ liked:{en:"Liked",zh:"喜欢",ja:"良かった点",uz:"Yoqdi",ru:"Понравилось",vi:"Điểm hay"},
+ hard:{en:"Hard part",zh:"难点",ja:"難しかった所",uz:"Qiyin joy",ru:"Сложно",vi:"Chỗ khó"},
+ sugg:{en:"Suggestion",zh:"建议",ja:"提案",uz:"Taklif",ru:"Предложение",vi:"Đề xuất"},
+ full:{en:"Read the full review",zh:"查看完整评论",ja:"レビュー全文",uz:"Toʻliq sharh",ru:"Полный отзыв",vi:"Xem toàn bộ nhận xét"},
+ orig:{en:"Original",zh:"原文",ja:"原文",uz:"Asl matn",ru:"Оригинал",vi:"Bản gốc"},
+ kot:{en:"Korean translation",zh:"韩文翻译",ja:"韓国語訳",uz:"Koreyscha tarjima",ru:"Перевод на корейский",vi:"Bản dịch tiếng Hàn"},
+ more_t:{en:"See all {n} guests",zh:"查看全部 {n} 位访客",ja:"ゲスト{n}人を全部見る",uz:"Barcha {n} mehmon",ru:"Все {n} гостей",vi:"Xem cả {n} vị khách"},
+ more_s:{en:"Guestbook · growth log",zh:"访问记录 · 成长日志",ja:"来訪記録・成長日誌",uz:"Daftar · oʻsish",ru:"Книга · дневник роста",vi:"Sổ lưu bút · nhật ký"},
+ visit:{en:"VISIT",zh:"来访",ja:"来訪",uz:"TASHRIF",ru:"ВИЗИТ",vi:"LẦN"},
+ revisit:{en:"REVISIT",zh:"回访",ja:"再訪",uz:"QAYTA",ru:"ПОВТОР",vi:"GHÉ LẠI"},
+ visits:{en:"visits",zh:"次来访",ja:"回来訪",uz:"tashrif",ru:"визитов",vi:"lần ghé"},
+ learned:{en:"concepts",zh:"个概念",ja:"個の概念",uz:"tushuncha",ru:"понятий",vi:"khái niệm"},
+ open:{en:"open notes",zh:"条待回访",ja:"件の再訪待ち",uz:"ochiq",ru:"открыто",vi:"đang mở"},
+ none:{en:"No reviews in this group yet.",zh:"这一组还没有评论。",ja:"このグループのレビューはまだありません。",uz:"Bu guruhda hali sharh yoʻq.",ru:"В этой группе пока нет отзывов.",vi:"Nhóm này chưa có nhận xét."}
+};
+const KO = {all:"Tất cả",stu:"Sinh viên đại học",job:"Ứng viên xin việc",wrk:"Nhân viên văn phòng",res:"Nhà nghiên cứu",frn:"Người nước ngoài sống tại Hàn Quốc",liked:"Điểm hay",hard:"Chỗ khó",sugg:"Đề xuất",full:"Xem toàn bộ nhận xét",orig:"Nguyên văn",kot:"Bản dịch tiếng Hàn",more_t:"Xem toàn bộ {n} khách",more_s:"Sổ khách · Nhật ký phát triển",visit:"lần ghé thăm",revisit:"Quay lại",visits:"lần ghé thăm",learned:"khái niệm",open:"lượt quay lại đang chờ",none:"Nhóm này chưa có nhận xét nào."};
+const t = k => lang === "ko" ? (KO[k] ?? null) : ((T[k] && T[k][lang]) || (T[k] && T[k].en) || KO[k] || null);
+function applyStatic(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(el => {
+    if (!el.dataset.ko) el.dataset.ko = el.textContent;
+    const k = el.dataset.t; el.textContent = lang === "ko" ? el.dataset.ko : ((T[k] && T[k][lang]) || el.dataset.ko);
+  });
+}
+
+const GROUPS = [["all",null],["stu","Sinh viên đại học"],["job","Ứng viên xin việc"],["wrk","Nhân viên văn phòng"],["res","Nhà nghiên cứu"],["frn","Người nước ngoài"]];
+const COLORS = {"대학생":"#8f74ef","취준생":"#3aa0d8","직장인":"#2f9e7a","연구자":"#e0a92a","시민":"#94a3b8"};
+const EXPR = {happy:"E01_happy", thinking:"E09_thinking", neutral:"E13_neutral"};
+let R = {}, P = {}, REV = [], LV = [], DATA = null, filter = "all";
+const base = g => String(g || "").replace(/\(.*\)/, "");
+function esc(s){return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function ini(r){ return r.lang === "ko" ? r.name.replace(/\s/g,"").slice(-2) : r.name_en.split(/\s+/).map(w => w[0]).join("").slice(0,2).toUpperCase(); }
+function colorOf(r){ return COLORS[base(r.group).replace("(dự bị)","")] || "#64748b"; }
+function pic(r, expr, cls){
+  const files = []; if (expr && EXPR[expr]) files.push(`characters/${r.key}/${r.key}_${EXPR[expr]}.png`);
+  files.push(`characters/${r.key}/${r.key}_E13_neutral.png`);
+  const fb = `<div class="fb" style="background:${colorOf(r)}">${esc(ini(r))}</div>`;
+  return `<img class="${cls}" alt="${esc(r.name)}" src="${files[0]}" data-alt="${files.slice(1).join("|")}" data-fb="${esc(fb)}" onerror="nextPic(this)">`;
+}
+window.nextPic = img => {
+  const rest = (img.dataset.alt || "").split("|").filter(Boolean);
+  if (rest.length){ img.dataset.alt = rest.slice(1).join("|"); img.src = rest[0]; }
+  else { const d = document.createElement("div"); d.innerHTML = img.dataset.fb; img.replaceWith(d.firstChild); }
+};
+const stars = n => {n = Math.max(0, Math.min(5, n|0)); return "★".repeat(n) + "☆".repeat(5-n);};
+const nameOf = r => lang === "ko" ? r.name : (r.name_en || r.name);
+const GKEY = {"대학생":"stu","취준생":"job","직장인":"wrk","연구자":"res"};
+function groupOf(r){ if (lang === "ko") return r.group; const k = GKEY[base(r.group)]; return k ? t(k) : r.group; }
+function match(r){
+  if (filter === "all") return true;
+  if (filter === "frn") return r.lang !== "ko";
+  return base(r.group) === GROUPS.find(g => g[0] === filter)[1];
+}
+function renderFilters(){
+  if (EMBED) return;
+  document.getElementById("filters").innerHTML = GROUPS.map(([k]) =>
+    `<button class="chip" aria-pressed="${k===filter}" data-g="${k}">${esc(t(k))}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(b => b.onclick = () => {filter = b.dataset.g; renderFilters(); renderGrid();});
+}
+function lines(o){
+  return `<div class="ln3"><span class="i">👍</span><span><b>${esc(t("liked"))}</b> · ${esc(o.liked)}</span>
+    <span class="i">🤔</span><span><b>${esc(t("hard"))}</b> · ${esc(o.hard)}</span>
+    <span class="i">💡</span><span><b>${esc(t("sugg"))}</b> · ${esc(o.suggest)}</span></div>`;
+}
+function hookOf(v){
+  if (v.original && v.lang === lang && v.original.hook) return v.original.hook;
+  if (lang === "ko") return v.hook || v.hard;
+  return v.hook_en || v.hook || v.hard;
+}
+function card(v){
+  const r = R[v.reviewer];
+  const own = v.original && v.lang === lang;
+  const main = own ? v.original : v;
+  const other = v.original ? (own ? {label:t("kot"), o:v} : {label:`${t("orig")} (${v.lang})`, o:v.original}) : null;
+  const re = v.lab_reaction, lab = re && LAB[re.who];
+  const vn = v.visit_no || 1;
+  const visitTxt = lang === "ko" ? (vn === 1 ? "Lần đầu ghé thăm" : `${vn}${t("visit")}`) : `${t("visit")} #${vn}`;
+  const labName = lab ? lab[lang === "ko" ? "ko" : "en"] : "";
+  return `<article class="vc">
+    <div class="scene">
+      <div class="badges">${v.revisit ? `<span class="bd re">↻ ${esc(t("revisit"))}</span>` : `<span class="bd">NEW</span>`}${v.level_up ? `<span class="bd up">LV UP!</span>` : ""}${r.lang !== "ko" ? `<span class="bd ln">${esc(r.lang.toUpperCase())}</span>` : ""}</div>
+      ${pic(r, v.expression, "who")}
+      <div class="say">“${esc(hookOf(v))}”</div>
+      <div class="stars" aria-label="${v.stars}/5">${stars(v.stars)}</div>
+    </div>
+    <div class="body">
+      <div class="meta">LV.${esc(v.level_at_visit || 1)} · ${esc(visitTxt)} · ${esc(v.date)}</div>
+      <div class="nm">${esc(nameOf(r))}<small>${esc(groupOf(r))} · ${esc(r.age)}</small></div>
+      <div class="what">📖 <a href="${esc(v.content.url)}" target="_blank" rel="noopener">${esc(v.content.title)}</a></div>
+      ${lab ? `<div class="react"><img src="${CREW}${esc(re.who)}_${esc(re.face || "E13")}.webp" alt="" onerror="this.style.visibility='hidden'"><div class="rl"><b>${esc(labName)}</b>${esc(lang === "ko" ? re.line : (re.line_en || re.line))}</div></div>` : ""}
+      ${v.followup ? `<div class="follow">↻ ${esc(v.followup.issue)} → <b>${esc(v.followup.result)}</b></div>` : ""}
+      <details><summary>${esc(t("full"))}</summary>${lines(main)}${other ? `<div class="other"><details><summary>${esc(other.label)}</summary>${lines(other.o)}</details></div>` : ""}</details>
+    </div></article>`;
+}
+function moreCard(){
+  const n = DATA.groups["상시"].length;
+  return `<a class="vc more" href="${FULL_URL}" target="_blank" rel="noopener">
+    <img class="bn" src="characters/hero/guestbook_banner.png" alt="" onerror="showFaces(this)">
+    <div class="mb"><div class="n">${n}</div><div class="t">${esc(t("more_t").replace("{n}", n))} →</div><div class="s">${esc(t("more_s"))}</div></div></a>`;
+}
+window.showFaces = img => {
+  const d = document.createElement("div"); d.className = "faces";
+  d.innerHTML = DATA.groups["상시"].slice(0, 12).map(k => `<img src="characters/${k}/${k}_E13_neutral.png" alt="" onerror="this.remove()">`).join("");
+  img.replaceWith(d);
+};
+function renderGrid(){
+  const box = document.getElementById("grid");
+  const list = REV.filter(v => R[v.reviewer] && match(R[v.reviewer])).slice(0, LIMIT);
+  box.innerHTML = (list.length ? list.map(card).join("") : `<p class="empty">${esc(t("none"))}</p>`) + (EMBED ? moreCard() : "");
+  report();
+}
+function num(n, k){ return lang === "ko" ? `${n}${t(k)}` : `${n} ${t(k)}`; }
+function renderRoster(){
+  if (EMBED) return;
+  document.getElementById("roster").innerHTML = DATA.groups["상시"].map(k => {
+    const r = R[k], p = P[k] || {visits:0, learned:[], followups:[], level:1, title:""};
+    const nxt = LV.find(l => l.visits > p.visits); const prev = [...LV].reverse().find(l => l.visits <= p.visits) || LV[0];
+    const pct = nxt ? Math.round(100 * (p.visits - prev.visits) / (nxt.visits - prev.visits)) : 100;
+    const openN = (p.followups || []).filter(f => f.status === "Mở").length;
+    return `<div class="rc">${pic(r, null, "pic")}<div><b>${esc(nameOf(r))}</b><span class="lv">Lv.${esc(p.level)}</span>
+      <div class="note">${esc(groupOf(r))} · ${esc(r.region)}</div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="note">${num(p.visits,"visits")} · ${num((p.learned||[]).length,"learned")} · ${num(openN,"open")}</div>
+      <div class="note">“${esc(p.growth_note || "")}”</div></div></div>`;
+  }).join("");
+}
+function report(){ try{ parent.postMessage({type:"ahnboat-catalog-height", source:"reviewers", height:document.documentElement.scrollHeight}, "*"); }catch(e){} }
+function relang(l){ if (!LANGS.includes(l)) return; lang = l; applyStatic(); renderFilters(); renderGrid(); renderRoster(); }
+window.addEventListener("message", e => { const d = e.data || {}; if (d.type === "ahnboat-lang-set" || d.type === "ahnboat-lang") relang(d.lang); });
+window.addEventListener("storage", e => { if (e.key === "ahnboat-lang") relang(e.newValue); });
+window.addEventListener("resize", report);
+document.addEventListener("toggle", report, true);
+window.addEventListener("load", () => setTimeout(report, 300));
+
+(async () => {
+  try{
+    const j = u => fetch(u, {cache:"no-cache"}).then(x => x.json());
+    DATA = await j("reviewers/reviewers.json"); DATA.reviewers.forEach(r => R[r.key] = r);
+    LV = (await j("reviewers/levels.json")).levels;
+    await Promise.all(DATA.reviewers.map(r => j(`reviewers/progress/${r.key}.json`).then(p => P[r.key] = p).catch(() => {})));
+    const idx = await j("reviews/index.json");
+    REV = (await Promise.all(idx.files.map(f => j("reviews/" + f).catch(() => null)))).filter(Boolean);
+    REV.sort((a, b) => (b.date || "").localeCompare(a.date || "") || (b.visit_no||0) - (a.visit_no||0));
+    applyStatic(); renderFilters(); renderGrid(); renderRoster(); setTimeout(report, 500);
+  }catch(e){ document.getElementById("grid").innerHTML = `<p class="empty">Không thể tải nhận xét.</p>`; report(); }
+})();
+</script>
+</body>
+</html>
