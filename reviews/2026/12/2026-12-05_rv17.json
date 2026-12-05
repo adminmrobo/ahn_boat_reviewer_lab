@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-05",
+  "reviewer": "rv17",
+  "hook": "실험 3-1은 아직 베트남어 공부 중이에요",
+  "hook_en": "Experiment 3-1 is still learning Vietnamese",
+  "lab_reaction": {
+    "who": "moa",
+    "face": "E09",
+    "line": "제가 모델인 3부에만 한국어를 두고 왔네요… 오늘 바로 챙겨 올게요!",
+    "line_en": "I left some Korean behind in Part 3, the one I modeled for… I'll fetch it today!"
+  },
+  "lang": "vi",
+  "content": {
+    "title": "Phòng thí nghiệm vẽ cấu trúc trước 01 · Tủ quần áo — Phần 3 Cảm giác chất liệu (bản tiếng Việt)",
+    "url": "https://adminmrobo.github.io/structure_first_drawing_lab_01/03_material.vi.html",
+    "repo": "structure_first_drawing_lab_01"
+  },
+  "stars": 4,
+  "original": {
+    "liked": "Ví dụ đời thường rất dễ hiểu với sinh viên năm nhất: tờ giấy và bìa carton, túi nilon và túi da. Mình tự tính lại thì 2^(3/4) ≈ 1,68, vải dày gấp đôi thì 30cm từ 10 nếp còn 6, và 1 − 0,9¹⁰ ≈ 0,65 đều đúng; prompt 'thick heavy wool coat with a few broad soft folds' mình có thể dùng ngay cho bài thiết kế trang phục.",
+    "hard": "Tiêu đề thí nghiệm 3-1 vẫn còn nguyên tiếng Hàn ('실험 3-1 천 두께를 바꿔 보세요…') — chỗ duy nhất trong 7 trang tiếng Việt, và ô kết quả ngay dưới lại ghi '1.68' dấu chấm trong khi phần chữ ghi '1,68'. Ở bước 4, Moa nói 'tay áo sơ mi 6' nhưng sơ mi có độ mềm 1, nên 4 × 1 = 4 (bài tập 2 cũng ghi là 4); 6 là số của áo cánh 1,5.",
+    "suggest": "Dịch tiêu đề thí nghiệm 3-1, thống nhất dấu thập phân kiểu Việt trong ô kết quả, sửa câu của Moa thành 4, và gọi tên phần 6·7 giống nhau giữa mục lục và thanh điều hướng ('Phòng thí nghiệm lỗi tranh' và 'Phòng thí nghiệm thất bại').",
+    "hook": "Thí nghiệm 3-1 vẫn đang học tiếng Việt"
+  },
+  "liked": "1학년 유학생도 바로 알아듣는 일상 예시가 좋아요: 종이와 골판지, 비닐봉지와 가죽 가방. 직접 계산해 보니 2^(3/4) ≈ 1,68, 두께 두 배면 폭 30cm에서 주름 10개 → 6개, 1 − 0,9¹⁰ ≈ 0,65 모두 맞았고, 'thick heavy wool coat with a few broad soft folds' 같은 프롬프트는 의상 디자인 과제에 바로 쓸 수 있겠어요.",
+  "hard": "실험 3-1 제목이 한국어 그대로예요('실험 3-1 천 두께를 바꿔 보세요…') — 베트남어판 7쪽에서 딱 여기 한 곳이고, 바로 아래 결과 표시는 본문의 '1,68'과 달리 '1.68' 점 표기예요. 4단계에서 모아가 '셔츠 소매 6'이라고 하는데 셔츠 부드러움은 1이라 4 × 1 = 4예요(연습 2도 4로 적혀 있어요). 6은 블라우스(1,5)의 값이에요.",
+  "suggest": "실험 3-1 제목을 번역하고, 결과 표시의 소수점을 베트남식으로 맞추고, 모아 대사를 4로 고치고, 6·7부 이름을 목차와 상단 메뉴에서 같게 불러 주세요('Phòng thí nghiệm lỗi tranh'와 'Phòng thí nghiệm thất bại').",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "thinking",
+  "visit_no": 1,
+  "level_at_visit": 1,
+  "builds_on": [],
+  "revisit": false,
+  "level_up": false
+}

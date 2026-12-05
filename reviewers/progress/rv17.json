@@ -3,11 +3,36 @@
   "name": "마이",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-05",
+  "read": [
+    {
+      "date": "2026-12-05",
+      "repo": "structure_first_drawing_lab_01",
+      "title": "Tủ quần áo — Phần 3 Cảm giác chất liệu (vi)"
+    }
+  ],
+  "learned": [
+    "주름 간격 ∝ 두께^(3/4)",
+    "버릇 주름: 남은 자국 = 1 − (1 − p)ⁿ",
+    "겹쳐 입기 주름 배분(접점 수 × 부드러움)"
+  ],
+  "open_questions": [
+    "아오자이 같은 얇은 실크는 주름 간격과 버릇 주름 값을 어떻게 잡을까"
+  ],
+  "followups": [
+    {
+      "date": "2026-12-05",
+      "repo": "structure_first_drawing_lab_01",
+      "issue": "3부 실험 3-1 제목이 베트남어판에 한국어로 남음 + 결과 표시 소수점 '1.68' 점 표기",
+      "status": "열림"
+    },
+    {
+      "date": "2026-12-05",
+      "repo": "structure_first_drawing_lab_01",
+      "issue": "3부 4단계 모아 대사 '셔츠 소매 6' → 셔츠(부드러움 1) × 접점 4 = 4",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "옷감 두께·뻣뻣함이 주름 수와 그림자 모양을 바꾸는 원리를 처음 익혔다. 다음엔 아오자이 같은 얇은 실크는 어떻게 그리는지 궁금하다."
 }
