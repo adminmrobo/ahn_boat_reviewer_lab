@@ -3,11 +3,36 @@
   "name": "자수르",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-06",
+  "read": [
+    {
+      "date": "2026-12-06",
+      "repo": "graph_theory_lab",
+      "title": "08 Eng qisqa yoʻl — Dijkstra · BFS (uz)"
+    }
+  ],
+  "learned": [
+    "다익스트라: 가장 가까운 점 확정 + 거리 고치기(relax)",
+    "BFS: 무게가 같으면 층층이 퍼진 순서가 최단 걸음 수",
+    "음수 무게에는 다익스트라 대신 벨만–포드"
+  ],
+  "open_questions": [
+    "길이 막혀 무게가 계속 바뀌는 지도 앱은 다익스트라를 매번 처음부터 다시 돌릴까"
+  ],
+  "followups": [
+    {
+      "date": "2026-12-06",
+      "repo": "graph_theory_lab",
+      "issue": "08장 우즈베크어판 'Xyeon' 두 곳 → 원문은 X3(수업 계획)과 하루(박사 판정)",
+      "status": "열림"
+    },
+    {
+      "date": "2026-12-06",
+      "repo": "graph_theory_lab",
+      "issue": "08장 우즈베크어판 2단계 용어 adim/adım·kvadrat → qadam·katak 통일",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "가중 그래프에서 구간 수가 아니라 무게 합으로 가장 빠른 길을 찾는 다익스트라와 BFS를 처음 익혔다. 다음엔 무게가 실시간으로 바뀌는 길 찾기가 궁금하다."
 }

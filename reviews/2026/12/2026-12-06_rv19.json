@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-06",
+  "reviewer": "rv19",
+  "hook": "Xyeon이 누구죠? 출연자 명단엔 없어요",
+  "hook_en": "Who is Xyeon? He's not on the cast list",
+  "lab_reaction": {
+    "who": "sia",
+    "face": "E09",
+    "line": "하루 이름을 번역기에 맡겼더니 새 식구가 생겼네요… 오늘 명단 바로 정리할게요!",
+    "line_en": "I let the translator handle Haru's name and we gained a new family member… fixing the roster today!"
+  },
+  "lang": "uz",
+  "content": {
+    "title": "08 Eng qisqa yoʻl — eng kam xarajatli yoʻlni topish · Graf nazariyasi laboratoriyasi (oʻzbekcha)",
+    "url": "https://adminmrobo.github.io/graph_theory_lab/08_shortest_paths.uz.html",
+    "repo": "graph_theory_lab"
+  },
+  "stars": 4,
+  "original": {
+    "liked": "Dijkstra navbat jadvali qatorma-qator ochilgani algoritmlar darsimga juda foydali boʻldi. Oʻzim qayta hisobladim: s → a → b → d → t = 2 + 2 + 3 + 1 = 8, s → b → d → t = 9, d → t ni 4 qilsam 7 + 4 = 11 > 10 boʻlib yoʻl c orqali oʻtadi, boʻsh hovlida 11 + 6 = 17 qadam — hammasi toʻgʻri; heapq va nx.dijkstra_path qatorlari ham darhol sinab koʻrsa boʻladi.",
+    "hard": "«Xyeon» degan ism ikki joyda chiqadi (dars rejasi: «Oxirida Xyeon labirintdan chiqish BFS ni qoʻshadi», va «Doktor hukmi»), lekin ishtirokchilar roʻyxatida bunday odam yoʻq — koreyscha asl matnda birinchisi Sir X3, ikkinchisi Haru. 2-bosqichda esa «qadam/katak» birdan «adim/kvadrat» ga oʻtib ketadi, «k adım» da hatto turkcha ı harfi bor; oʻzbekchada bu soʻz «qadam».",
+    "suggest": "Ikki «Xyeon» ni Sir X3 va Yordamchi Haru ga almashtiring, 2-bosqichdagi «adim/adım» ni «qadam» ga, «kvadrat» ni 1-qismdagidek «katak» ga birlashtiring.",
+    "hook": "Xyeon kim? Ishtirokchilar roʻyxatida yoʻq"
+  },
+  "liked": "다익스트라 대기 줄 표를 한 줄씩 펼쳐 준 게 알고리즘 수업에 정말 도움이 됐어요. 직접 다시 계산해 보니 s → a → b → d → t = 2 + 2 + 3 + 1 = 8, s → b → d → t = 9, d → t를 4로 바꾸면 7 + 4 = 11 > 10이라 길이 c 쪽으로 바뀌고, 빈 마당은 11 + 6 = 17걸음 — 모두 맞았어요. heapq, nx.dijkstra_path 줄도 바로 따라 해 볼 수 있어요.",
+  "hard": "'Xyeon'이라는 이름이 두 곳(수업 계획의 'Oxirida Xyeon labirintdan chiqish BFS ni qoʻshadi'와 '박사 판정')에 나오는데 출연자 명단에 그런 식구가 없어요 — 한국어 원문을 보니 앞은 X3, 뒤는 하루예요. 2단계에서는 '걸음/네모'를 뜻하는 qadam/katak이 갑자기 adim/kvadrat로 바뀌고, 'k adım'에는 튀르키예어 ı 글자까지 섞여 있어요. 우즈베크어로는 qadam이 맞아요.",
+  "suggest": "두 'Xyeon'을 Sir X3과 조수 하루로 바꾸고, 2단계의 adim/adım은 qadam으로, kvadrat는 1단계처럼 katak으로 통일해 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 1,
+  "level_at_visit": 1,
+  "builds_on": [],
+  "revisit": false,
+  "level_up": false
+}
