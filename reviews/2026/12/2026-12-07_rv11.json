@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "reviewer": "rv11",
+  "hook": "집에서 입을 찾아 놓고, 모른 척하셨어요",
+  "hook_en": "You found a mouth on the house, then pretended you hadn't",
+  "lab_reaction": {
+    "who": "jupanbot",
+    "face": "E09",
+    "line": "입 85%를 세어 놓고 설명에서 빠뜨렸어요… 집한테도 사과하고 문장 고칠게요!",
+    "line_en": "I counted the 85% mouth, then left it out of the caption… I'll apologize to the house and fix the line!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "신경망은 고양이를 어떻게 \"볼까\" — 내일 쪽지시험 4문항 대비 (신경망이 보는 법 연구실)",
+    "url": "https://adminmrobo.github.io/neural_see_lab/",
+    "repo": "neural_see_lab"
+  },
+  "stars": 4,
+  "liked": "1단계에서 고양이 그림과 숫자판이 나란히 놓인 화면이 작품과 해설지를 함께 보는 것 같아 좋았어요. 4단계 '뒤섞인 고양이'는 부품 5개를 다 찾고도 자리 때문에 탈락해서, 비전공자에게 '무엇을 보고 고양이라 했나'를 설명할 때 첫 장면으로 쓰고 싶습니다.",
+  "hard": "4단계 부품 판정에서 '집'을 누르면 설명은 '눈과 입이 맞지 않아 고양이는 아닙니다'인데, 바로 위 막대는 입 85%로 문턱 80%를 넘어요. 찾은 부품 3개가 왼쪽 귀·오른쪽 귀(각 81%)와 입이고, 못 찾은 것은 눈 둘(각 79%)뿐이라 한참 다시 읽었습니다.",
+  "suggest": "집 설명을 '귀 둘과 입까지 닮았다고 나왔지만 눈 둘을 못 찾아 3개뿐'으로 고쳐 주세요. 맨 아래 저작권 글의 '영화·리뷰·SNS 글·랩플릭스 안내 문서'는 이 페이지에 없는 자료라 함께 정리하고, 흰 바탕에 연회색이라 거의 안 보이는 '사람이 확인할 항목' 목록도 진하게 해 주시면 정리 방식의 본보기로 삼기 좋겠어요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 1,
+  "level_at_visit": 1,
+  "builds_on": [],
+  "revisit": false,
+  "level_up": false
+}
