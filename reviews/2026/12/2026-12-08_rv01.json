@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "reviewer": "rv01",
+  "hook": "예상하라면서요, 답이 바로 위에 있던데?",
+  "hook_en": "You asked me to guess, but the answer was right above",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E09",
+    "line": "풀이가 신나서 먼저 뛰쳐나갔어요… 예상 끝날 때까지 제가 꼭 붙잡아 둘게요!",
+    "line_en": "My solution got excited and ran out first… I'll hold it back until you've made your guess!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "합계에서 조건별 집계까지 (하루의 구글시트 연구실 · SECTION 09 CHAPTER 01)",
+    "url": "https://adminmrobo.github.io/google-sheets-lab/section-09-01.html",
+    "repo": "google-sheets-lab"
+  },
+  "stars": 3,
+  "liked": "배차 관리직 찾는 중이라 바로 써먹을 것부터 봤는데, IF '무료 배송'(5만 원 이상 0원, 아니면 3,000원)이랑 OR '재고 0이거나 지연일 있으면 점검'은 일하는 표에 그대로 옮기겠더라고요. 휴대폰 폭에서도 입력 표 아래에 결과 표가 세로로 붙어서 옆으로 안 밀어도 돼요, 이건 진짜 편했어.",
+  "hard": "SUM 추가 1은 '먼저 결과를 예상한 뒤 넘겨 보세요'라는데, ① 원본 단계부터 '하루의 풀이'에 '120 + 180 + 90 = 390'이 떠 있고 답 적는 곳은 그 아래예요. AVERAGEIF 추가 2는 (120+80+60)÷3이라 86.67을 적었더니 '다시 생각해 보세요'가 나오고, 86.666667까지 적어야 맞대요. 나 맞았는데?",
+  "suggest": "'하루의 풀이'는 답을 확인하거나 ③ 결과로 넘어간 다음에 열어 주고, 나누어떨어지지 않는 답은 소수 둘째 자리 반올림도 맞게 해 주세요. '로케일의 쉼표 인수 구분자'랑 '와일드카드'는 처음 보는 말인데 누르는 뜻풀이가 없어요, 이 챕터 밑줄은 '원본'·'배열' 두 개뿐이라 더해 주면 좋겠어요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "thinking",
+  "visit_no": 1,
+  "level_at_visit": 1,
+  "builds_on": [],
+  "revisit": false,
+  "level_up": false
+}

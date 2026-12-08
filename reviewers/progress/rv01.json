@@ -3,11 +3,43 @@
   "name": "박가은",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-08",
+  "read": [
+    {
+      "repo": "google-sheets-lab",
+      "title": "합계에서 조건별 집계까지 (하루의 구글시트 연구실 · SECTION 09 CHAPTER 01)",
+      "date": "2026-12-08"
+    }
+  ],
+  "learned": [
+    "IF·IFS(기준값에 따라 다른 결과 내기)",
+    "SUMIF·COUNTIF(조건에 맞는 행만 더하고 세기)",
+    "평균에서 빈 셀은 빠지고 0은 들어감"
+  ],
+  "open_questions": [
+    "주소나 거래처 이름으로 다른 표의 값을 찾아오려면 어떤 함수를 쓰나?",
+    "날짜로 도착 예정일이나 지연일을 자동으로 계산할 수 있나?"
+  ],
+  "followups": [
+    {
+      "repo": "google-sheets-lab",
+      "issue": "section-09-01: '하루의 풀이'가 ① 원본 단계부터 보여 '예상해 보기' 전에 답이 드러남(예: SUM 추가 1의 '120 + 180 + 90 = 390')",
+      "date": "2026-12-08",
+      "status": "열림"
+    },
+    {
+      "repo": "google-sheets-lab",
+      "issue": "section-09-01: AVERAGEIF 추가 2의 정답 86.666…에 86.67·86.6667을 적으면 오답 처리됨(허용 오차 0.000001)",
+      "date": "2026-12-08",
+      "status": "열림"
+    },
+    {
+      "repo": "google-sheets-lab",
+      "issue": "section-09-01: '로케일'·'인수 구분자'·'와일드카드'에 뜻풀이가 없음(누르는 밑줄 용어는 '원본'·'배열' 두 개뿐)",
+      "date": "2026-12-08",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "조건에 맞는 행만 골라 더하고 세는 법을 알게 됐어요. 다음엔 다른 표에서 값을 찾아오고 날짜로 지연일을 계산하는 법이 궁금해요."
 }
