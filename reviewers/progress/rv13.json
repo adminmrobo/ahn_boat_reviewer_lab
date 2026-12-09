@@ -3,11 +3,33 @@
   "name": "조준서",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-09",
+  "read": [
+    {
+      "repo": "catch_phishing",
+      "page": "ch6_practice.html",
+      "title": "실전 연습장 (피싱 사이트 탐지 연구실 · 제6장)",
+      "date": "2026-12-09"
+    }
+  ],
+  "learned": [
+    "혼동행렬에서 '피싱을 정상으로 놓친 수' 읽기",
+    "처음 보는 단서 조합 정확도(이미 본 조합과 따로 채점)",
+    "SMOTE는 데이터를 나눈 뒤 학습용에만"
+  ],
+  "open_questions": [
+    "'의심' 판정을 경고·사람 검토로 보내는 판정 기준선은 어떻게 정하나",
+    "실제 주소·인증서·페이지 코드에서 단서 아홉 개를 뽑는 규칙은 어떻게 만드나"
+  ],
+  "followups": [
+    {
+      "repo": "catch_phishing",
+      "page": "ch6_practice.html",
+      "issue": "피싱→정상 놓친 수(시아 9·모아 12·하루 8)를 나란히 보여 주는 점수판이 없음(5-5 또는 6-4에 추가 제안)",
+      "date": "2026-12-09",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "정확도가 높아도 피싱을 정상으로 놓치는 수는 따로 봐야 한다는 걸 알았고, 다음엔 경고로 돌릴 판정 기준선을 어떻게 잡는지 궁금하다."
 }

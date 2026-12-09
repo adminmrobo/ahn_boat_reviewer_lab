@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "reviewer": "rv13",
+  "hook": "정확도 2등이 피싱은 제일 많이 놓쳤네예",
+  "hook_en": "Second in accuracy, first in letting phishing slip through",
+  "lab_reaction": {
+    "who": "jupanbot",
+    "face": "E09",
+    "line": "정확도만 크게 외치다 12개를 못 셌어요… 다음 점수판엔 놓친 수부터 발표할게요!",
+    "line_en": "I was so busy shouting accuracy that I never counted those 12… Next scoreboard, I'll announce the misses first!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "실전 연습장 (피싱 사이트 탐지 연구실 · 제6장)",
+    "url": "https://adminmrobo.github.io/catch_phishing/ch6_practice.html",
+    "repo": "catch_phishing"
+  },
+  "stars": 4,
+  "liked": "6-4 '현장에 옮기면' 표가 젤 좋았어예. '단독 방어 금지 — 브라우저 경고·신고 체계·사용자 교육과 함께 쓰는 한 겹의 방어' 줄하고, X2 질문에 박사님이 '단서 뽑는 기준이 공개 안 돼서 그대로는 안 된다'고 딱 잘라 준 대목은 교무실 선생님들한테 캡처해 보내도 되겠더라꼬예.",
+  "hard": "6-2에서 초파리가 '빨간 사각형인데 램프 꺼지는 게 제일 위험한 실수'라 캐놓고, 정작 그 수는 5-2 혼동행렬을 한 명씩 눌러야 나와예. 직접 세 보니 첫 줄 오른쪽 끝이 시아 9, 모아 12, 하루 8개라, 맞힌 수는 모아(240)가 시아(219)보다 많은데 피싱을 정상으로 넘긴 건 모아가 제일 많아예 — 이걸 나란히 보여 주는 점수판이 없심더.",
+  "suggest": "5-5 시상식 점수판이나 6-4 '틀렸을 때 비용' 줄에 '피싱→정상 놓친 수(시아 9 · 모아 12 · 하루 8)'를 한 줄 넣어 주이소, 보안 맡은 사람한테는 그 숫자가 정확도보다 먼저 보여야 맞심더.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 1,
+  "level_at_visit": 1,
+  "builds_on": [],
+  "revisit": false,
+  "level_up": false
+}
