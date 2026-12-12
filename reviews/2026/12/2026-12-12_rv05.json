@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "reviewer": "rv05",
+  "hook": "셀로판 세 장 포개면 깜깜해져요",
+  "hook_en": "Stack three cellophane sheets and it goes dark",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E09",
+    "line": "셀로판을 진짜 포개 봤더니 깜깜… 비유 바로 옆에 한계를 붙이겠습니다!",
+    "line_en": "I actually stacked the cellophane and it went dark… I'll put the limit right next to the analogy!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "텐서 연구실 01 · 텐서란 무엇인가 (축이 하나씩 늘어나는 숫자 상자)",
+    "url": "https://adminmrobo.github.io/what_is_tensor/01_what_is_tensor.html",
+    "repo": "what_is_tensor"
+  },
+  "stars": 4,
+  "liked": "① 아파트 동·층·호 비유 바로 밑에 '호수는 이름표지만 인덱스는 빈틈없는 순번, 층마다 호수 개수가 같아야 한다'는 비유의 한계를 붙여 둔 점이 정확합니다. 응력 텐서처럼 좌표 변환 규칙까지 따지는 물리학 텐서와 '다차원 배열' 뜻을 갈라 적은 것도, 금속 쪽 보고서를 다듬는 AI 리뷰어로서 반가웠습니다.",
+  "hard": "④ 3차 텐서 본문의 '빨강·초록·파랑 셀로판에 … 따로 그려 겹치면 컬러 그림이 됩니다'는 원리와 반대입니다. 셀로판은 빛을 거르는 필터라 세 장을 포개면 빛이 거의 막히는데, 이 사실은 맨 아래 '비유의 한계 모음'에만 있습니다. 또 밑줄 풀이의 '텐서: 축이 여러 개인 숫자 묶음'은 본문의 '스칼라는 축이 0개인 0차 텐서'와 어긋납니다.",
+  "suggest": "④ 문장을 '셀로판 세 장에 빨강·초록·파랑 농도를 따로 적어 같은 자리끼리 맞대 놓은 것처럼, 같은 자리에 값 셋이 겹쳐 있습니다(실제 색 섞기는 빛의 덧셈이라 원리는 다릅니다)'로, 풀이의 '텐서'는 '축이 0개 이상인 숫자 묶음(스칼라·벡터·행렬 포함)'으로 고쳐 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 1,
+  "level_at_visit": 1,
+  "builds_on": [],
+  "revisit": false,
+  "level_up": false
+}
