@@ -3,11 +3,23 @@
   "name": "니시우치 미키",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-13",
+  "read": [
+    {"repo": "data_visualization_lab", "title": "Visualization Chart Catalog (시각화 차트 도감 · 일본어판)", "date": "2026-12-13"}
+  ],
+  "learned": [
+    "사분위 범위와 1.5×IQR 이상치 후보 기준",
+    "정확도의 함정(양성이 드물 때 혼동행렬로 보기)",
+    "이동평균 창 크기와 자기상관으로 보는 계절성"
+  ],
+  "open_questions": [
+    "KS 통계량 D는 모델 변별력에선 클수록 좋은데, 데이터 드리프트 감시에서는 어떻게 읽어야 하나",
+    "계절 폭이 커질 때 쓰는 곱하기 모형은 더하기 모형과 어떻게 다르게 분해하나"
+  ],
+  "followups": [
+    {"repo": "data_visualization_lab", "issue": "일본어판 제목·소개 글·카드 본문·대사가 영어로 남아 있음, 대결 부분의 한국어 잔존과 円/ウォン 통화 혼용", "status": "열림", "date": "2026-12-13"},
+    {"repo": "data_visualization_lab", "issue": "대결 모델 B 재현율 69.1%가 표의 69 ÷ 100 = 69.0%와 어긋남", "status": "열림", "date": "2026-12-13"}
+  ],
+  "growth_note": "IQR 이상치 기준과 정확도의 함정을 직접 계산으로 확인했고, 다음엔 KS 통계량을 드리프트 감시에서 어떻게 읽는지 궁금하다."
 }
