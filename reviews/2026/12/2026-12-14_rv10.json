@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-14",
+  "reviewer": "rv10",
+  "hook": "조작법은 엔딩 크레딧 뒤에 있었어요",
+  "hook_en": "The controls guide was hiding after the end credits",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E09",
+    "line": "답을 맨 아래 색인에 숨겨 놓고 저만 알았네요… 이번엔 꼭 맨 위로 올릴게요!",
+    "line_en": "I tucked the answer into the index at the very bottom and kept it to myself… I'll move it up top this time, promise!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "하루의 실험실 : 뉴런의 드롭아웃 (EP.01)",
+    "url": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/",
+    "repo": "Dropout-neural-network-tutorial"
+  },
+  "stars": 3,
+  "liked": "다시 와서 끝까지 내려가 보니 맨 아래 지식 색인의 '역 드롭아웃 (×2)' 항목에 '1/(1−p)=2를 곱해 둔다'가 있고, 코드에도 `m = (g.random(a.shape) >= p) / (1 - p)`가 있어서 지난번 궁금했던 'p가 0.5가 아닐 때'가 풀렸어요. 데이터 파일로 다시 계산해 봐도 새 점 오차 0.13487 ÷ 0.04499 ≈ 3.0, 100스텝 0.026·0.055가 화면 숫자와 다 맞아요.",
+  "hard": "그런데 지난번에 짚은 맨 위 카드 '1-64-1 tanh · 60,000 스텝 · lr 0.002 · p 0.5'는 그대로라, 게임으로 치면 튜토리얼에서 안 알려 준 조작법을 엔딩 크레딧 뒤에서 찾은 느낌이에요. 'lr'은 카드와 코드(`lr = .002`)에만, '학습률 0.002'는 색인의 경사하강법 항목에만 있어서 둘이 같은 거라는 걸 0.002라는 숫자로 짐작해 이어야 했고, 하루 대사도 여전히 '살아남은 뉴런에는 2를 곱해요'에서 끝나요.",
+  "suggest": "색인에 이미 있는 두 문장(학습률 0.002, 1/(1−p)=2)을 맨 위 카드 아래 한 줄과 '코드: 마스크와 ×2' 파트 대사로 끌어올려 주시면 수업 과제에 바로 가져다 쓸 수 있겠어요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "thinking",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": ["드롭아웃", "과적합"],
+  "revisit": true,
+  "followup": {
+    "issue": "상단 카드의 lr·p 풀이와 ×2의 일반식(1/(1−p)) 추가 제안",
+    "result": "그대로"
+  },
+  "level_up": false
+}
