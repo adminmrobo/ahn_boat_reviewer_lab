@@ -3,11 +3,30 @@
   "name": "왕위통",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 0,
-  "last_visit": null,
-  "read": [],
-  "learned": [],
-  "open_questions": [],
-  "followups": [],
-  "growth_note": "아직 방문 전"
+  "visits": 1,
+  "last_visit": "2026-12-15",
+  "read": [
+    {
+      "date": "2026-12-15",
+      "repo": "Regression_ridge_lasso",
+      "title": "岭回归与 Lasso——用鲈鱼体重学习如何防止过拟合 (릿지와 라쏘 · 중국어판)"
+    }
+  ],
+  "learned": [
+    "릿지 회귀(L2 규제)",
+    "라쏘(L1 규제, 계수를 0으로 만들어 특성 선택)",
+    "교차 검증으로 alpha 고르기"
+  ],
+  "open_questions": [
+    "릿지와 라쏘를 섞은 엘라스틱넷은 비슷한 특성끼리 하나만 남는 라쏘의 문제를 줄여 줄까?"
+  ],
+  "followups": [
+    {
+      "date": "2026-12-15",
+      "repo": "Regression_ridge_lasso",
+      "issue": "3절 '80g→85g, 차이 약 4g'(실제 4.50g) 표기와 목차 페이지 '普通回归' vs 본문 '基础回归' 용어 불일치",
+      "status": "열림"
+    }
+  ],
+  "growth_note": "릿지는 모든 계수를 줄이고 라쏘는 필요 없는 계수를 0으로 만든다는 것과 alpha를 교차 검증으로 고르는 법을 알게 됐고, 다음엔 엘라스틱넷이 비슷한 특성 문제를 어떻게 다루는지 궁금하다."
 }
