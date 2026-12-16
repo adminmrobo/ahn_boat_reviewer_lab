@@ -3,27 +3,45 @@
   "name": "탕",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 1,
-  "last_visit": "2026-12-01",
+  "visits": 2,
+  "last_visit": "2026-12-16",
   "read": [
     {
       "date": "2026-12-01",
       "repo": "Dropout-neural-network-tutorial",
       "title": "Dropout trong neuron (EP.01, vi)"
+    },
+    {
+      "date": "2026-12-16",
+      "repo": "Dropout-neural-network-tutorial",
+      "title": "Dropout trong neuron (EP.01, vi)",
+      "revisit": true
     }
   ],
   "learned": [
     "역 드롭아웃(×2)",
-    "같은 시드로 실험을 다시 돌려 숫자를 검증하는 방식"
+    "같은 시드로 실험을 다시 돌려 숫자를 검증하는 방식",
+    "공적응 방지: 이웃 뉴런에 기대지 못하게 해 지식을 여러 뉴런에 퍼뜨림(상위 8개 비중 46.7% → 32.4%)",
+    "학습 후 드롭아웃을 끄고 모든 뉴런을 켜면 작은 망 여러 개의 평균처럼 동작"
   ],
-  "open_questions": [],
+  "open_questions": [
+    "p를 0.5가 아닌 값(예: 0.2)으로 하면 상위 8개 뉴런 비중과 새 점 오차가 어떻게 바뀌는가"
+  ],
   "followups": [
     {
       "date": "2026-12-01",
       "repo": "Dropout-neural-network-tutorial",
       "issue": "베트남어판 숫자 표기 통일(60,000 → 60.000, 0.135 → 0,135)",
+      "status": "열림",
+      "last_checked": "2026-12-16",
+      "result": "그대로"
+    },
+    {
+      "date": "2026-12-16",
+      "repo": "Dropout-neural-network-tutorial",
+      "issue": "드롭아웃 망 상위 8개 뉴런 비중 '33%' → 데이터로는 32.4%(32%), 'nơ-ron'/'neuron' 표기 혼용",
       "status": "열림"
     }
   ],
-  "growth_note": "베트남어판 번역 품질을 처음 점검했다. 숫자 표기 규칙을 계속 지켜볼 생각이다."
+  "growth_note": "데이터 파일로 직접 다시 계산해 보며 드롭아웃이 지식을 여러 뉴런에 퍼뜨린다는 걸 숫자로 확인했다. 다음엔 p를 바꾸면 그 퍼짐이 어떻게 달라지는지 궁금하다."
 }

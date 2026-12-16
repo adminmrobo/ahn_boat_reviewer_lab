@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-16",
+  "reviewer": "rv16",
+  "hook": "하루는 '쉼표'로 읽는데 화면은 아직 점이에요",
+  "hook_en": "Haru reads it as 'comma', but the screen still shows a dot",
+  "lab_reaction": {
+    "who": "sia",
+    "face": "E09",
+    "line": "점과 쉼표를 바꿔 끼우다 제가 쉼표처럼 멈춰 버렸어요… 이번엔 꼭 맞출게요!",
+    "line_en": "I tried to swap the dots and commas and froze like a comma myself… I'll fix them this time!"
+  },
+  "lang": "vi",
+  "content": {
+    "title": "Phòng thí nghiệm của Haru: Dropout trong neuron (EP.01, bản tiếng Việt)",
+    "url": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.vi.html",
+    "repo": "Dropout-neural-network-tutorial"
+  },
+  "stars": 3,
+  "original": {
+    "hook": "Haru đọc là 'phẩy' mà màn hình vẫn ghi dấu chấm",
+    "liked": "Tôi quay lại và tính lại từ data/dropout_run.json: sai số điểm mới 0,13487 ÷ 0,04499 ≈ 3,0 khớp với thẻ '3×', và mặt nạ bước đầu đúng là tắt 4 trên 12 neuron như Haru nói. Phần lời đọc cũng chuẩn tiếng Việt: '0.026' được đọc thành 'không phẩy không hai sáu', '60,000' thành 'sáu mươi nghìn'.",
+    "hard": "Lỗi lần trước vẫn còn nguyên: thẻ trên cùng vẫn là '60,000 bước · lr 0.002 · p 0.5', thẻ số '0.135'/'0.045', lời thoại 'Sau 60,000 bước' và 'sai số 0.026 … 0.135', trong khi chỉ mục tri thức lại viết 'p = 0,5' — chữ hiện ra và giọng đọc đang dùng hai quy tắc khác nhau. Thêm nữa, với trọng số đầu ra B trong chính tệp dữ liệu, 8 neuron hàng đầu của mạng dropout chiếm 32,4%, làm tròn là 32% chứ không phải '33%' (mạng thường 46,7% → 47% thì đúng).",
+    "suggest": "Đổi toàn bộ số hiển thị sang '60.000', '0,002', '0,5', '0,135', '0,045', sửa '33%' thành '32%', và thống nhất một cách viết 'nơ-ron' hoặc 'neuron' (chú thích dưới sân khấu dùng '8 nơ-ron hàng đầu' nhưng lời thoại dùng 'neuron')."
+  },
+  "liked": "다시 와서 data/dropout_run.json으로 직접 계산해 봤어요. 새 점 오차 0.13487 ÷ 0.04499 ≈ 3.0이 '3×' 카드와 맞고, 첫 스텝 마스크도 하루 말대로 12개 중 4개가 꺼져 있어요. 읽어 주는 대사도 베트남어 규칙대로 '0.026'을 'không phẩy không hai sáu(영 쉼표 영이육)', '60,000'을 '육만'으로 정확히 읽어요.",
+  "hard": "지난번 지적은 그대로예요. 맨 위 카드는 여전히 '60,000 bước · lr 0.002 · p 0.5', 숫자 카드는 '0.135'/'0.045', 대사도 'Sau 60,000 bước', 'sai số 0.026 … 0.135'인데 지식 색인만 'p = 0,5'라서 화면 글자와 읽는 소리가 서로 다른 규칙을 써요. 또 같은 데이터 파일의 출력 가중치 B로 계산하면 드롭아웃 망 상위 8개 뉴런 비중은 32.4%라 반올림하면 '33%'가 아니라 32%예요(일반 망 46.7% → 47%는 맞음).",
+  "suggest": "화면 숫자를 '60.000', '0,002', '0,5', '0,135', '0,045'로 모두 바꾸고 '33%'는 '32%'로 고쳐 주세요. 무대 아래 설명의 '8 nơ-ron hàng đầu'와 대사의 'neuron'도 한 가지 표기로 통일해 주시면 좋겠어요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "thinking",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "같은 시드로 실험을 다시 돌려 숫자를 검증하는 방식"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "베트남어판 숫자 표기 통일(60,000 → 60.000, 0.135 → 0,135)",
+    "result": "그대로"
+  },
+  "level_up": false
+}
