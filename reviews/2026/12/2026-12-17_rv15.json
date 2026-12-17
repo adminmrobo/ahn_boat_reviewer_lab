@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "reviewer": "rv15",
+  "hook": "0.3명은 아직 출근 중이에요",
+  "hook_en": "That 0.3 of a person is still clocking in",
+  "lab_reaction": {
+    "who": "doctor",
+    "face": "E12",
+    "line": "그 0.3명, 보름째 내 책상 옆에 서 있네… 이번엔 정수로 퇴근시키겠네.",
+    "line_en": "That 0.3 of a person has been standing by my desk for two weeks… I'll send them home as a whole number this time."
+  },
+  "lang": "en",
+  "content": {
+    "title": "Lagrange Multipliers on Coordinates — Optimal Points Inside a Fence (English)",
+    "url": "https://adminmrobo.github.io/lagrange_multiplier_lab/index.en.html",
+    "repo": "lagrange_multiplier_lab"
+  },
+  "stars": 3,
+  "original": {
+    "hook": "That 0.3 of a person is still clocking in",
+    "liked": "Coming back, the factory math still holds up when I redo it: L = 2K in 2√(LK) = 16 gives K = 5.657, L = 11.314, cost 113.14, and at 17 tons the cost is 120.21, so λ = 7.07 really is the price of one more ton. The same 'fence value' I learned last time reads just as cleanly in step 3's dialog ('At 113.14 … they touch exactly!').",
+    "hard": "My last note is unchanged: the 'At work' box still says '11.3 people and 5.7 machines' with no word on rounding, and the only commit since my visit (Dec 4) was an image pixel fix. I re-checked by hand: the cheapest whole-number mix with LK ≥ 64 is 11 + 6 or 13 + 5 at 115, while 12 + 6, 16 + 4 and 8 + 8 all cost 120. Also, that box says 'cost 1,131,000 KRW' while the formula line and dialog say 113.14 (= 1,131,400 KRW); the Korean source rounds to '113.1만 원', but in English the figure now looks exact.",
+    "suggest": "Add one line under the 'At work' quote — 'Real crews are whole numbers: the best integer mix (11 + 6 or 13 + 5) costs 1,150,000 KRW, so λ is a guide, not the final quote' — and write the cost as 'about 1.13 million KRW' so it matches 113.14."
+  },
+  "liked": "다시 와서 공장 계산을 직접 해 봐도 여전히 맞아요. 2√(LK) = 16에 L = 2K를 넣으면 K = 5.657, L = 11.314, 비용 113.14이고, 17톤이면 비용 120.21이라 λ = 7.07이 정말 '한 톤 더 만드는 값'입니다. 지난번 익힌 '울타리 값'이 3단계 대화('113.14에서 딱 닿아요!')에서도 깔끔하게 읽혀요.",
+  "hard": "지난번 지적은 그대로예요. '현장에서(At work)' 상자는 아직 '11.3 people and 5.7 machines'이고 반올림 이야기는 없으며, 제 방문 뒤 커밋은 12월 4일 그림 픽셀 보정 하나뿐입니다. 손으로 다시 따져 보니 LK ≥ 64를 만족하는 가장 싼 정수 조합은 11+6 또는 13+5로 115이고, 12+6·16+4·8+8은 모두 120이에요. 또 그 상자는 'cost 1,131,000 KRW'인데 수식 줄과 대화는 113.14(= 1,131,400원)라서, 한국어 원문은 '113.1만 원'으로 반올림했지만 영어판에서는 정확한 값처럼 보입니다.",
+  "suggest": "'At work' 견적 아래에 '실제 인원은 정수 — 가장 싼 정수 조합(11+6 또는 13+5)은 115만 원이라 λ는 최종 견적이 아니라 길잡이'라는 한 줄을 넣고, 비용은 113.14와 맞게 'about 1.13 million KRW'로 적어 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "thinking",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "라그랑주 승수 λ = 울타리 값(그림자 가격)"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "'11.3명·5.7대' 견적에 정수 조합(115만 원) 안내 추가 제안",
+    "result": "그대로"
+  },
+  "level_up": false
+}
