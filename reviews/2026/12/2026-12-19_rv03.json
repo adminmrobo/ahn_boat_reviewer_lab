@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-19",
+  "reviewer": "rv03",
+  "hook": "칼만 필터, 사전엔 있는데 밑줄이 안 떠요",
+  "hook_en": "The Kalman filter made the glossary — but never gets underlined",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E09",
+    "line": "사전에 넣고 밑줄 긋는 걸 깜빡했어요… 칼만 필터에 꼭 밑줄 달게요!",
+    "line_en": "I put it in the glossary and forgot to underline it… the Kalman filter gets its underline, promise!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "목소리 큰 응답자, 조용한 유권자 — 여론조사 보정 연구실",
+    "url": "https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/X1_poll_reweighting.html",
+    "repo": "my_article_08_poll_reweighting_lab"
+  },
+  "stars": 4,
+  "liked": "밑줄 사전이 16개에서 19개로 늘어 칼만 필터·MCMC·logit 풀이가 생겼고, 칼만 필터는 제가 제안한 '어제까지의 추정과 오늘 조사를 섞어 참값의 길을 고쳐 그리는 계산'에 '오차 크기에 맞춰'까지 붙어서 더 정확해졌어요. 지난번 배운 지난 투표 가중처럼 ⑤에서도 공통 치우침 b는 '지난 선거라는 바깥 정보'로만 잡힌다는 문장이 이어져서, 발표 결론으로 쓰기 좋았어요.",
+  "hard": "그런데 화면에서는 ⑤ '모델에서는'의 '칼만 필터로 경로를 추정하고'에 밑줄이 아예 안 생겨요(같은 문단에서는 앞쪽 '치우침' 하나만 밑줄을 받아요). logit(가상 세계 설정)과 MCMC(⑤ 풀이)는 밑줄이 붙지만 '핵심' 목록에 없어서, 처음 상태인 '밑줄: 핵심'에서는 안 보이고 '전체'로 눌러 바꿔야 나타나요.",
+  "suggest": "칼만 필터가 같은 문단의 다른 단어와 함께 밑줄을 받을 수 있게 하거나 처음 나오는 곳에 따로 표시해 주시고, 세 단어를 핵심 목록에 넣어 첫 화면에서도 보이게 해 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "thinking",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "지난 투표 가중(레이킹)"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "본문에 나오는 칼만 필터·MCMC·logit이 노란 밑줄 사전에 없음",
+    "result": "일부 고쳐짐"
+  },
+  "level_up": false
+}
