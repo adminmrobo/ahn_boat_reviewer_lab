@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-20",
+  "reviewer": "rv12",
+  "hook": "51 43은 떴는데 줄 수가 세 가지예요",
+  "hook_en": "51 43 finally printed — but the line count comes in three flavors",
+  "lab_reaction": {
+    "who": "jupanbot",
+    "face": "E09",
+    "line": "19줄, 20줄, 21줄… 제가 셀 때마다 달랐네요. 20줄로 맞출게요!",
+    "line_en": "19, 20, 21 lines… I got a new count every time. I'll settle on 20, promise!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)",
+    "url": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/",
+    "repo": "Tokenization-BPE-tutorial"
+  },
+  "stars": 4,
+  "liked": "코드 패널 끝에 print(len(vocab), ids[0])가 붙어서, 패널을 그대로 쳐서 돌리니 이번엔 177 66 다음 줄에 51 43까지 찍혀요. 지난번 익힌 사전과 토큰 번호가 '사전과 번호' 파트(글자 21개 + 합친 조각 30개 = 51개, haru 43번)와 숫자까지 딱 맞아떨어져요.",
+  "hard": "패널은 이제 20줄인데 아래 출처 줄은 '이 페이지 패널 21줄', tools/bpe_reel.py 첫 줄 주석은 '19줄'이라 줄 수가 세 군데서 다 달라요. '코드: 핵심 줄' 파트의 '마지막 두 줄이 사전을 만들고 토큰을 번호로 바꿔요'도 이제는 19·20번 줄(번호 바꾸기·출력)을 가리키게 됐고, '결과' 파트는 17·19번만 밝혀서 51 43을 찍는 20번 줄은 한 번도 불이 안 들어와요.",
+  "suggest": "출처 줄과 bpe_reel.py 주석을 '20줄'로 맞추고, '마지막 두 줄'을 '18·19번 줄'로 바꾸고, '결과' 파트 강조에 20번 줄을 넣어 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "사전과 토큰 번호"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "코드 패널 19줄에 print(len(vocab), ids[0])가 없어 51 43이 찍히지 않음, 출처 줄의 '16줄'과 줄 수가 다름",
+    "result": "일부 고쳐짐"
+  },
+  "level_up": false
+}
