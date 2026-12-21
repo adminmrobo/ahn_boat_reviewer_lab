@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-21",
+  "reviewer": "rv17",
+  "hook": "본문은 1,68, 계산기는 아직 1.68이에요",
+  "hook_en": "The text says 1,68 — the calculator still says 1.68",
+  "lab_reaction": {
+    "who": "sia",
+    "face": "E09",
+    "line": "글자는 다 옮겼는데 계산기 소수점을 깜빡했어요… 쉼표로 바꿔 둘게요!",
+    "line_en": "I translated every word but forgot the calculator's decimal point… switching it to a comma!"
+  },
+  "lang": "vi",
+  "content": {
+    "title": "Phòng thí nghiệm vẽ cấu trúc trước 01 · Tủ quần áo — Phần 3 Cảm giác chất liệu (bản tiếng Việt)",
+    "url": "https://adminmrobo.github.io/structure_first_drawing_lab_01/03_material.vi.html",
+    "repo": "structure_first_drawing_lab_01"
+  },
+  "stars": 4,
+  "original": {
+    "liked": "Quay lại lần này, tiêu đề 'Thí nghiệm 3-1 · Thử thay đổi độ dày vải' đã sang tiếng Việt, và ở bước 4 Moa nói đúng 'tay áo sơ mi là 4' (4 chỗ × 1 = 4, khớp với áo cánh 4 × 1,5 = 6 và áo khoác 4 × 0,5 = 2). Tên phần 6 cũng đã thống nhất là 'Phòng thí nghiệm thất bại', nên mình đọc trọn trang mà không vấp chữ Hàn nào.",
+    "hard": "Nhờ lần trước đã học khoảng cách ∝ độ dày^(3/4), mình tự kéo độ dày lên 2 và tính lại 3 × 2^(3/4) ≈ 5,05 cm, 30 ÷ 5,05 ≈ 6 nếp — số đúng, nhưng ô kết quả vẫn hiện '5.05cm(1.68lần)' dấu chấm, ngay trên phần Giải thích ghi '1,68'. Cùng dòng đó '2lần' dính liền không có khoảng trắng, và ghi '30 cm' trong khi nhãn hình ghi '30cm'.",
+    "suggest": "Cho hàm định dạng số trong panels.vi.js đổi dấu chấm thành dấu phẩy (5,05 cm, 1,68 lần), thêm khoảng trắng trước 'lần' và viết '30 cm' giống nhau ở cả hai chỗ.",
+    "hook": "Chữ đã ghi 1,68, máy tính vẫn nói 1.68"
+  },
+  "liked": "다시 와 보니 '실험 3-1 · 천 두께를 바꿔 보세요' 제목이 베트남어로 바뀌었고, 4단계 모아 대사도 '셔츠 소매는 4'로 맞게 고쳐졌어요(접점 4 × 1 = 4, 블라우스 4 × 1,5 = 6, 코트 4 × 0,5 = 2와도 맞아요). 6부 이름도 'Phòng thí nghiệm thất bại'로 통일돼서, 이번엔 한국어에 한 번도 안 걸리고 끝까지 읽었어요.",
+  "hard": "지난번 익힌 '간격 ∝ 두께^(3/4)' 덕분에 두께를 2로 올리고 직접 3 × 2^(3/4) ≈ 5,05cm, 30 ÷ 5,05 ≈ 6개로 계산해 봤는데 숫자는 맞아요. 그런데 결과 표시줄은 여전히 '5.05cm(1.68lần)' 점 표기라 바로 아래 해설의 '1,68'과 달라요. 같은 줄의 '2lần'은 띄어쓰기가 없고, '30 cm'와 그림 라벨의 '30cm' 표기도 서로 달라요.",
+  "suggest": "panels.vi.js의 숫자 표시 함수가 점을 쉼표로 바꾸게 하고(5,05 cm, 1,68 lần), 'lần' 앞을 띄우고, '30 cm' 표기를 두 곳에서 같게 맞춰 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "주름 간격 ∝ 두께^(3/4)",
+    "겹쳐 입기 주름 배분(접점 수 × 부드러움)"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "실험 3-1 제목 한국어 남음 + 결과 표시 '1.68' 점 표기, 4단계 모아 대사 '셔츠 소매 6'(→4)",
+    "result": "일부 고쳐짐"
+  },
+  "level_up": false
+}

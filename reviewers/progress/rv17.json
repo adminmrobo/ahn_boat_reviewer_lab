@@ -3,13 +3,18 @@
   "name": "마이",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 1,
-  "last_visit": "2026-12-05",
+  "visits": 2,
+  "last_visit": "2026-12-21",
   "read": [
     {
       "date": "2026-12-05",
       "repo": "structure_first_drawing_lab_01",
       "title": "Tủ quần áo — Phần 3 Cảm giác chất liệu (vi)"
+    },
+    {
+      "date": "2026-12-21",
+      "repo": "structure_first_drawing_lab_01",
+      "title": "Tủ quần áo — Phần 3 Cảm giác chất liệu (vi) · 재방문"
     }
   ],
   "learned": [
@@ -25,14 +30,23 @@
       "date": "2026-12-05",
       "repo": "structure_first_drawing_lab_01",
       "issue": "3부 실험 3-1 제목이 베트남어판에 한국어로 남음 + 결과 표시 소수점 '1.68' 점 표기",
-      "status": "열림"
+      "status": "일부 고쳐짐",
+      "checked": "2026-12-21",
+      "note": "제목 번역됨, 결과 표시줄은 여전히 5.05cm(1.68lần) 점 표기"
     },
     {
       "date": "2026-12-05",
       "repo": "structure_first_drawing_lab_01",
       "issue": "3부 4단계 모아 대사 '셔츠 소매 6' → 셔츠(부드러움 1) × 접점 4 = 4",
+      "status": "고쳐짐",
+      "checked": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "repo": "structure_first_drawing_lab_01",
+      "issue": "3부 실험 3-1 결과 표시줄 점 표기(5.05cm·1.68lần), '2lần' 띄어쓰기 없음, '30 cm'/'30cm' 표기 불일치 — panels.vi.js f2",
       "status": "열림"
     }
   ],
-  "growth_note": "옷감 두께·뻣뻣함이 주름 수와 그림자 모양을 바꾸는 원리를 처음 익혔다. 다음엔 아오자이 같은 얇은 실크는 어떻게 그리는지 궁금하다."
+  "growth_note": "두께^(3/4) 공식으로 계산기 숫자를 직접 검산할 수 있게 됐다. 다음엔 5부에 '비단(Lụa)' 버튼이 있는 걸 봤으니, 아오자이 같은 얇은 실크를 어떻게 그리는지 읽어 보고 싶다."
 }
