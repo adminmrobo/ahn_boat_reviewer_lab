@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-22",
+  "reviewer": "rv19",
+  "hook": "용어 풀이가 한국어로 떠요, 토픽 공부는 덤",
+  "hook_en": "The glossary pops up in Korean — free TOPIK practice",
+  "lab_reaction": {
+    "who": "moa",
+    "face": "E09",
+    "line": "말풍선 속 풀이만 한국어로 남겨 뒀네요… 오늘 우즈베크어로 다 옮길게요!",
+    "line_en": "I left the glossary bubbles in Korean… translating every one into Uzbek today!"
+  },
+  "lang": "uz",
+  "content": {
+    "title": "08 Eng qisqa yoʻl — eng kam xarajatli yoʻlni topish · Graf nazariyasi laboratoriyasi (oʻzbekcha) · qayta tashrif",
+    "url": "https://adminmrobo.github.io/graph_theory_lab/08_shortest_paths.uz.html",
+    "repo": "graph_theory_lab"
+  },
+  "stars": 4,
+  "original": {
+    "liked": "Qaytib kelsam, ikki «Xyeon» ham yoʻqolibdi: dars rejasida «Oxirida X3 labirintdan chiqish BFS ni qoʻshadi», bahoda «Haru …» deb toʻgʻri yozilgan, «k adım» ham «k qadamdagi» boʻlibdi. Oʻtgan safar oʻrgangan relax qoidasi bilan d → t ni 3 qilib oʻzim hisobladim: 7 + 3 = 10, c orqali yoʻl 2 + 3 + 5 = 10 — sahifadagi «ikki yoʻl teng» gapi toʻgʻri.",
+    "hard": "2-bosqichda Doktor hali ham «Kvadratni bosib devor qo‘ying… Adimlar soni rangi qanday tarqalyapti?» deydi, labirint natijasida ham «Yetib boradigan kvadratlar …ta» va boʻsh joysiz «17qadam» chiqadi. Eng muhimi: tagiga chizilgan «Dijkstra», «eng qisqa yoʻl», «Kenglik boʻyicha qidiruv» soʻzlarini bossam izoh koreyscha chiqadi («다익스트라 — 무게가 0 이상인 그래프에서…») — men TOPIK ga tayyorlanyapman, oʻqidim, lekin koreyschani bilmaydigan oʻquvchi tushunmaydi.",
+    "suggest": "Uchta izohni oʻzbekchaga oʻgiring, «Kvadrat/Adimlar» va vidjetdagi «kvadrat»ni «katak/qadam»ga almashtiring, Meva pashshasi aytgan «To‘liq to‘silgan»ni tugmadagi «Butunlay tiqilgan» bilan bir xil qiling.",
+    "hook": "Izoh koreyscha chiqdi — TOPIK mashqi tekinga"
+  },
+  "liked": "다시 와 보니 두 'Xyeon'이 사라졌어요. 수업 계획은 'Oxirida X3 labirintdan chiqish BFS ni qoʻshadi', 박사 판정은 'Haru …'로 바르게 고쳐졌고, 'k adım'도 'k qadamdagi'가 됐어요. 지난번 익힌 거리 고치기(relax) 규칙으로 d → t를 3으로 놓고 직접 계산해 보니 7 + 3 = 10, c 쪽 길도 2 + 3 + 5 = 10이라 페이지의 '두 길이 같아진다'는 설명이 맞아요.",
+  "hard": "2단계 박사 대사는 아직 'Kvadratni bosib devor qo‘ying… Adimlar soni rangi qanday tarqalyapti?'이고, 미로 결과 줄에도 'Yetib boradigan kvadratlar …ta'와 띄어쓰기 없는 '17qadam'이 나와요. 가장 큰 문제는 밑줄 친 'Dijkstra', 'eng qisqa yoʻl', 'Kenglik boʻyicha qidiruv'를 누르면 풀이가 한국어('다익스트라 — 무게가 0 이상인 그래프에서…')로 뜬다는 거예요 — 저는 토픽을 준비 중이라 읽었지만, 한국어를 모르는 독자는 못 읽어요.",
+  "suggest": "용어 풀이 세 개를 우즈베크어로 옮기고, 'Kvadrat/Adimlar'와 미로 위젯의 'kvadrat'를 'katak/qadam'으로 바꾸고, 초파리가 말하는 'To‘liq to‘silgan'을 버튼 이름 'Butunlay tiqilgan'과 같게 맞춰 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "다익스트라: 가장 가까운 점 확정 + 거리 고치기(relax)",
+    "BFS: 무게가 같으면 층층이 퍼진 순서가 최단 걸음 수"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "08장 우즈베크어판 'Xyeon' 두 곳(→ X3·하루) + 2단계 용어 adim/adım·kvadrat → qadam·katak 통일",
+    "result": "일부 고쳐짐"
+  },
+  "level_up": false
+}

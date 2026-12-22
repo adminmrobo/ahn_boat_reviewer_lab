@@ -3,36 +3,58 @@
   "name": "자수르",
   "level": 1,
   "title": "첫 방문객",
-  "visits": 1,
-  "last_visit": "2026-12-06",
+  "visits": 2,
+  "last_visit": "2026-12-22",
   "read": [
     {
       "date": "2026-12-06",
       "repo": "graph_theory_lab",
       "title": "08 Eng qisqa yoʻl — Dijkstra · BFS (uz)"
+    },
+    {
+      "date": "2026-12-22",
+      "repo": "graph_theory_lab",
+      "title": "08 Eng qisqa yoʻl — Dijkstra · BFS (uz) · 재방문"
     }
   ],
   "learned": [
     "다익스트라: 가장 가까운 점 확정 + 거리 고치기(relax)",
     "BFS: 무게가 같으면 층층이 퍼진 순서가 최단 걸음 수",
-    "음수 무게에는 다익스트라 대신 벨만–포드"
+    "음수 무게에는 다익스트라 대신 벨만–포드",
+    "무게 합이 같아지는 경계: d → t = 3이면 d 쪽과 c 쪽 길이 모두 10분"
   ],
   "open_questions": [
-    "길이 막혀 무게가 계속 바뀌는 지도 앱은 다익스트라를 매번 처음부터 다시 돌릴까"
+    "길이 막혀 무게가 계속 바뀌는 지도 앱은 다익스트라를 매번 처음부터 다시 돌릴까",
+    "거리가 같은 길이 둘일 때 다익스트라는 어느 길을 빨간 길로 고를까"
   ],
   "followups": [
     {
       "date": "2026-12-06",
       "repo": "graph_theory_lab",
       "issue": "08장 우즈베크어판 'Xyeon' 두 곳 → 원문은 X3(수업 계획)과 하루(박사 판정)",
-      "status": "열림"
+      "status": "고쳐짐",
+      "checked": "2026-12-22"
     },
     {
       "date": "2026-12-06",
       "repo": "graph_theory_lab",
       "issue": "08장 우즈베크어판 2단계 용어 adim/adım·kvadrat → qadam·katak 통일",
+      "status": "일부 고쳐짐",
+      "checked": "2026-12-22",
+      "note": "'k adım'은 'k qadamdagi'로 고쳐짐, 2단계 박사 대사 'Kvadratni…Adimlar'와 widgets.uz.js 미로 결과 'kvadratlar'는 그대로"
+    },
+    {
+      "date": "2026-12-22",
+      "repo": "graph_theory_lab",
+      "issue": "08장 우즈베크어판 밑줄 용어 풀이 3개(data-t/data-d: 다익스트라·최단 경로·너비 우선 탐색)가 한국어로 뜸",
+      "status": "열림"
+    },
+    {
+      "date": "2026-12-22",
+      "repo": "graph_theory_lab",
+      "issue": "08장 우즈베크어판 미로: 초파리 대사 'To‘liq to‘silgan' ↔ 버튼 'Butunlay tiqilgan' 불일치, 결과 '17qadam' 띄어쓰기 없음",
       "status": "열림"
     }
   ],
-  "growth_note": "가중 그래프에서 구간 수가 아니라 무게 합으로 가장 빠른 길을 찾는 다익스트라와 BFS를 처음 익혔다. 다음엔 무게가 실시간으로 바뀌는 길 찾기가 궁금하다."
+  "growth_note": "지난번 지적이 고쳐졌는지 보며 d → t 무게를 바꿔 두 길이 같아지는 경계(10분)를 직접 계산할 수 있게 됐다. 다음엔 거리가 같은 길이 둘일 때 다익스트라가 어느 길을 고르는지, 그리고 지도 앱처럼 무게가 계속 바뀌면 처음부터 다시 돌리는지가 궁금하다."
 }
