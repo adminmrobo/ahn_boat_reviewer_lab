@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-24",
+  "reviewer": "rv01",
+  "hook": "86.67, 드디어 맞다고 해 주네요",
+  "hook_en": "86.67 finally counts as right",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E12",
+    "line": "로케일이랑 와일드카드, 이번엔 꼭 밑줄 쳐서 뜻을 달아 둘게요!",
+    "line_en": "Locale and wildcard — this time I'll underline them and add the meanings, promise!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "합계에서 조건별 집계까지 (하루의 구글시트 연구실 · SECTION 09 CHAPTER 01) · 재방문",
+    "url": "https://adminmrobo.github.io/google-sheets-lab/section-09-01.html",
+    "repo": "google-sheets-lab"
+  },
+  "stars": 4,
+  "liked": "다시 와 보니 '하루의 풀이'가 ① 원본·② 처리 단계에선 '결과 단계에서 열려요. 먼저 답을 예상해 보세요.'로 가려져 있고 ③ 결과에서야 '120 + 180 + 90 = 390'이 나와요. AVERAGEIF 추가 2도 86.67로 적으니 이제 '맞아요'가 떠요, 소수 답은 0.0051까지 봐 주게 바뀌었더라고요.",
+  "hard": "밑줄 뜻풀이는 그대로예요. 이 챕터에서 누를 수 있는 말은 여전히 '원본'·'배열' 두 개뿐이고, '한국/미국 로케일의 쉼표 인수 구분자' 문장은 뜻풀이 없이 그대로라 처음 보는 사람은 여기서 멈춰요. 와일드카드는 COUNTIF 줄에 '*는 여러 글자, ?는 한 글자'라고 적혀 있어 그나마 감은 와요.",
+  "suggest": "'로케일'·'인수 구분자'·'와일드카드'를 누르는 밑줄 용어에 넣어 주세요. 그리고 AVERAGEIF 추가 2는 결과 표엔 86.66666667, 풀이엔 '120,80,60 세 값만 평균 내요'뿐이라, 지난번에 익힌 다른 평균 문제처럼 '(120+80+60)÷3 = 260÷3 ≈ 86.67' 한 줄을 붙여 주면 반올림해 적어도 된다는 게 바로 보여요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "평균에서 빈 셀은 빠지고 0은 들어감"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "'하루의 풀이'가 예상 전에 답을 보여 줌 + 86.67 오답 처리 + '로케일'·'인수 구분자'·'와일드카드' 뜻풀이 없음",
+    "result": "일부 고쳐짐"
+  },
+  "level_up": false
+}
