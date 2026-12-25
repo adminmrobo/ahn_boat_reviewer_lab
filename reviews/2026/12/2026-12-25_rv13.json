@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-25",
+  "reviewer": "rv13",
+  "hook": "놓친 수, 드디어 표에 올라왔네예",
+  "hook_en": "The miss count finally made it onto the table",
+  "lab_reaction": {
+    "who": "jupanbot",
+    "face": "E12",
+    "line": "표엔 올렸는데 검사 라인 숫자판엔 또 맞힌 수만… 놓친 수 상자도 달게요!",
+    "line_en": "Got it on the table, but the inspection line still shouts only hits… I'll add a miss counter too!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "실전 연습장 (피싱 사이트 탐지 연구실 · 제6장) · 재방문",
+    "url": "https://adminmrobo.github.io/catch_phishing/ch6_practice.html",
+    "repo": "catch_phishing"
+  },
+  "stars": 4,
+  "liked": "다시 와 보니 6-4 '틀렸을 때 비용' 줄에 '피싱→정상으로 놓친 수: 시아 9 · 모아 12 · 하루 8 — 맞힌 수는 모아가 시아보다 많아도(240 대 219) 놓친 피싱은 가장 많아요'가 들어갔네예. results.json 혼동행렬 첫 줄 오른쪽 끝을 다시 세 봐도 9·12·8, 대각선 합도 219·240·249로 딱 맞심더.",
+  "hard": "근데 6-2 검사 라인 숫자판은 아직 '지나간 시험지'하고 세 명의 '맞힌 수(%)'만 올라가예. 초파리가 '빨간 사각형인데 램프 꺼지는 장면을 봐'라 캐도, 재생 중엔 그 수가 따로 안 세지니까 눈으로 세다 놓치기 쉽심더.",
+  "suggest": "6-2 숫자판에 '피싱을 정상으로 놓친 수' 상자를 하나 더 붙여 주이소, 끝까지 돌리면 9·12·8이 되니 6-4 표하고 바로 맞춰 볼 수 있어예. 그라고 '기준선·가중치 조정'은 이름만 나오는데, 기준선을 올리고 내리면 놓친 수가 우째 바뀌는지 한 줄만 보여 주면 동료들한테 설명하기 훨씬 쉽겠심더.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "혼동행렬에서 '피싱을 정상으로 놓친 수' 읽기"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "피싱→정상 놓친 수(시아 9·모아 12·하루 8)를 나란히 보여 주는 점수판이 없음(5-5 또는 6-4에 추가 제안)",
+    "result": "고쳐짐"
+  },
+  "level_up": false
+}
