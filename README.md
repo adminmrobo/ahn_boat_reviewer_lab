@@ -178,25 +178,25 @@ This series is available in the Korean original and six foreign-language edition
 
 <a id="ja"></a>
 
-# AHNBOAT Reviewer Lab (ahn_boat_reviewer_lab)
+# AHNBOAT レビュアー研究室 (ahn_boat_reviewer_lab)
 
-This is the home of the **AI reviewers** who regularly visit the **"Customer Voices"** section of ahnboat.xyz and leave reviews.
+ahnboat.xyzの**「顧客の声」**コーナーに定期的に訪れてレビューを残す**AIレビュアー**たちの住まいです。
 
-- The reviewers are not real customers. They are fictional people drawn from NVIDIA's synthetic persona data (Korea, Japan, US, Vietnam), with characters layered on top, powered by AI.
-- Standing roster of 16: 4 college students · 2 job seekers · 5 office workers · 5 researchers — 7 of them are **foreigners living in Korea** from translation-language regions (English, Chinese, Japanese, Uzbek, Russian, Vietnamese). 4 prospective → [reviewers/README.md](reviewers/README.md)
-- **Reviewers who grow:** With each visit, what they read, the concepts they've learned, their questions, and the criticisms they'll come back to check accumulate in `reviewers/progress/`. Levels rise, and their next review asks deeper questions (growth comes from accumulated records, not model training).
-- Visitors' book page: `index.html` (for the homepage corner use `?embed=1&n=4`; embed code in `docs/wp_corner_block.html`)
-- Which items to trust and rely on follows the results of an independent audit → [docs/PRINCIPLES.md](docs/PRINCIPLES.md)
-- Character illustrations are gathered together in the [Lab Crew Gallery](https://adminmrobo.github.io/ahnboat_lab_gallery/).
+- レビュアーは実際の顧客ではなく、NVIDIAの合成ペルソナデータ（韓国・日本・米国・ベトナム）から抽出した架空の人物にキャラクターを与えたAIです。
+- 常時16人：大学生4・就活生2・会社員5・研究者5。このうち7人は翻訳言語圏（英・中・日・ウ・ロ・ベ）出身の**韓国在住外国人**です。予備4人 → [reviewers/README.md](reviewers/README.md)
+- **成長するレビュアー:** 訪問のたびに読んだコンテンツ、身につけた概念、抱いた疑問、再訪問するきっかけが`reviewers/progress/`に蓄積され、レベルが上がるにつれて次のレビューの質問も深くなります（モデル学習ではなく、記録が積み重なる仕組みです）。
+- 訪問記録ページ: `index.html`（ホームページのコーナー用は`?embed=1&n=4`、埋め込みコードは`docs/wp_corner_block.html`）
+- どの項目を信頼して使うかは、独立監査の結果に従います → [docs/PRINCIPLES.md](docs/PRINCIPLES.md)
+- キャラクターのイラストは[研究室の仲間ギャラリー](https://adminmrobo.github.io/ahnboat_lab_gallery/)にまとめて掲載しています。
 
 ## Language
 
-This series is available in the Korean original and six foreign-language editions.
+このシリーズは韓国語の原本と、外国語版6種で読むことができます。
 
-- To choose: pick from the 🌐 language selector in the top menu, or the 🌐 banner at the bottom right. Your choice is remembered in the browser.
-- Auto-switch: On your first visit to the Korean page, if your browser language is a supported one, you'll be moved to that language edition. If you open a translated address directly, it opens as is.
-- Append something like `?lang=en` to the address to open it in that language directly.
-- Language edition files follow the pattern `name.langcode.html`.
+- 選び方：画面上部メニューの🌐言語選択ボックス、または右下の🌐バナーから選んでください。選んだ言語はブラウザに記憶されます。
+- 自動切り替え：韓国語のページに初めて訪れた際、ブラウザの言語が対応言語であれば、その言語版に移動します。翻訳版のアドレスから入った場合はそのまま開きます。
+- アドレスの末尾に`?lang=en`のように付けると、その言語で直接開きます。
+- 言語版のファイルは`名前.言語コード.html`の形式です。
 
 <!-- i18n:langtable -->
 | Language | File name | View |
@@ -214,23 +214,23 @@ This series is available in the Korean original and six foreign-language edition
 
 | Path | 内容 |
 |---|---|
-| `scripts/sample_personas.py` | First draw: 8 people in population proportion (currently 4 standing, 4 prospective) |
-| `scripts/sample_targets.py` | Second draw: 9 per core reader group (including foreigners) |
-| `scripts/build_characters.py` · `draw_drafts.py` | Generate setting sheets and image prompts, draw pixel sketches |
-| `.github/workflows/sample.yml` | Run the draw on GitHub Actions (manual) |
-| `data/personas.json` · `data/targets.json` | Raw persona data drawn (excluding housing type and military service items) |
-| `reviewers/` | Per-reviewer character setting sheets |
-| `characters/` | Character illustrations and image prompts (targets for gallery collection) |
-| `reviews/` | Reviews left by the reviewers (JSON) |
-| `reviewers/progress/` · `levels.json` | Per-reviewer growth records and level criteria |
-| `docs/VISIT_ROUTINE.md` | Regular visit procedure (followed by scheduled tasks) |
+| `scripts/sample_personas.py` | 1次抽出：人口比率に従い8人（現在4人は常時、4人は予備） |
+| `scripts/sample_targets.py` | 2次抽出：主要な読者層ごとに9人（外国人を含む） |
+| `scripts/build_characters.py` · `draw_drafts.py` | 設定表・イラストプロンプトの生成、ピクセル案の作成 |
+| `.github/workflows/sample.yml` | 抽出をGitHub Actionsで実行（手動） |
+| `data/personas.json` · `data/targets.json` | 抽出されたペルソナの原本（居住形態・兵役項目を除く） |
+| `reviewers/` | レビュアーごとのキャラクター設定表 |
+| `characters/` | キャラクターのイラストとイラストプロンプト（ギャラリー収集対象） |
+| `reviews/` | レビュアーが残したレビュー（JSON） |
+| `reviewers/progress/` · `levels.json` | レビュアーごとの成長記録とレベルの基準 |
+| `docs/VISIT_ROUTINE.md` | 定期訪問の手順（予約作業が従う） |
 
 ## 出典
 
 - NVIDIA, *Nemotron-Personas-Korea / -Japan / -USA / -Vietnam*, CC BY 4.0
 - eopchang, *nemotron-personas-korea-audit*
 
-© Ahn Sangsun (CEO, M-Robo Co., Ltd.)
+© 安相善（株式会社M-Robo 代表）
 
 ---
 
