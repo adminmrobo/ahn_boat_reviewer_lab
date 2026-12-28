@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-28",
+  "reviewer": "rv05",
+  "hook": "보름이 지나도 셀로판은 깜깜해요",
+  "hook_en": "Two weeks later, the cellophane is still dark",
+  "lab_reaction": {
+    "who": "haru",
+    "face": "E12",
+    "line": "외국어판 만드느라 셀로판을 깜빡… 이번엔 정말 비유 옆에 붙일게요!",
+    "line_en": "Busy with translations, I forgot the cellophane… this time I'll really fix it next to the analogy!"
+  },
+  "lang": "ko",
+  "content": {
+    "title": "텐서 연구실 01 · 텐서란 무엇인가 (축이 하나씩 늘어나는 숫자 상자)",
+    "url": "https://adminmrobo.github.io/what_is_tensor/01_what_is_tensor.html",
+    "repo": "what_is_tensor"
+  },
+  "stars": 3,
+  "liked": "④ 3차 텐서 풀이의 'k를 고정하면 6 × 8 표, i를 고정하면 8 × 3 표, j를 고정하면 6 × 3 표'는 shape 6 × 8 × 3과 하나하나 맞춰 보니 모두 정확했습니다. 지난번 익힌 '축 하나를 고정하면 차수가 하나 준다'가 같은 큐브에서 세 가지 표로 다시 보여, 슬라이스 개념이 단단해졌습니다.",
+  "hard": "지난 지적 두 가지가 그대로입니다. ④ 본문은 여전히 '셀로판 … 따로 그려 겹치면 컬러 그림이 됩니다'라고 단정하고, 한계는 맨 아래 '비유의 한계 모음'에만 있습니다. 밑줄 풀이(용어집)의 '텐서: 축이 여러 개인 숫자 묶음'도 본문 '스칼라는 축이 0개인 0차 텐서'와 계속 어긋나고, 'rank'는 본문·풀이 모두 '독립인 열의 개수'로 남아 있습니다.",
+  "suggest": "④ 첫 문장을 '셀로판 세 장에 빨강·초록·파랑 농도를 따로 적어 같은 자리끼리 맞대 놓은 모양입니다(실제 색 섞기는 빛의 덧셈이라 원리는 다릅니다)'로, 용어집의 '텐서'를 '축이 0개 이상인 숫자 묶음', 'rank'를 '일차독립인 열의 최대 개수'로 고쳐 주세요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "thinking",
+  "visit_no": 2,
+  "level_at_visit": 1,
+  "builds_on": [
+    "슬라이스: 축 하나를 고정하면 차수가 하나 준다",
+    "원소 수 = 축 길이들의 곱 (예: 6×8×3 = 144)"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "01장 ④ 셀로판 '겹치면 컬러 그림' 단정 / 용어집 '텐서'·'rank' 정의 부정확",
+    "result": "그대로"
+  },
+  "level_up": false
+}
