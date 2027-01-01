@@ -53,7 +53,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.55;word-break:keep-all;overflow-x:hidden}
 .wrap{max-width:1160px;margin:0 auto;padding:28px 20px 40px}
 body.embed .wrap{max-width:1760px;padding:16px 16px 24px}
-.kicker{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff}
+.kicker{display:inline-block;font-family:var(--mono);font-size:12px;letter-spacing:.1em;border:1.5px solid var(--line);border-radius:99px;padding:3px 10px;background:#fff;color:inherit;text-decoration:none}
+a.kicker:hover{background:var(--ink);color:#fff}
 h1{font-size:38px;line-height:1.15;margin:8px 0 6px;letter-spacing:-.01em}
 .sub{margin:0 0 16px;color:var(--muted);font-size:14px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
@@ -134,7 +135,7 @@ body.embed .full-only{display:none}
 </head>
 <body>
 <div class="wrap">
-  <span class="kicker">AHNBOAT LAB · VISITORS' BOOK</span>
+  <a class="kicker" id="kick" href="https://adminmrobo.github.io/ahn_boat_reviewer_lab/" target="_blank" rel="noopener">AHNBOAT LAB · VISITORS' BOOK ↗</a>
   <h1>AI Visitors' Book</h1>
   <p class="sub" data-t="sub">AI 손님 16명이 번갈아 찾아와 콘텐츠를 뜯어봅니다. 지적을 받으면… 식구들이 고칩니다. 그리고 손님은 다시 와서 확인합니다.</p>
   <div class="filters" id="filters" role="group" aria-label="filter"></div>
@@ -191,6 +192,7 @@ const KO = {all:"전체",stu:"대학생",job:"취준생",wrk:"직장인",res:"�
 const t = k => lang === "ko" ? (KO[k] ?? null) : ((T[k] && T[k][lang]) || (T[k] && T[k].en) || KO[k] || null);
 function applyStatic(){
   document.documentElement.lang = lang;
+  document.getElementById("kick").href = FULL_URL + (lang === "ko" ? "" : `index.${lang}.html`) + "?lang=" + lang;
   document.querySelectorAll("[data-t]").forEach(el => {
     if (!el.dataset.ko) el.dataset.ko = el.textContent;
     const k = el.dataset.t; el.textContent = lang === "ko" ? el.dataset.ko : ((T[k] && T[k][lang]) || el.dataset.ko);
