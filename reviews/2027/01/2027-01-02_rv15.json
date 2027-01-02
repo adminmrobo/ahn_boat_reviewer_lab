@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-02",
+  "reviewer": "rv15",
+  "hook": "0.3명이 드디어 정수로 퇴근했어요",
+  "hook_en": "That 0.3 of a person finally clocked out as a whole number",
+  "lab_reaction": {
+    "who": "sia",
+    "face": "E01",
+    "line": "정수로 퇴근시켰더니 이번엔 won이랑 KRW가 싸우네요… 한 통화로 화해시킬게요!",
+    "line_en": "We sent the 0.3 home, and now 'won' and 'KRW' are fighting… I'll make them settle on one currency!"
+  },
+  "lang": "en",
+  "content": {
+    "title": "Lagrange Multipliers on Coordinates — Optimal Points Inside a Fence (English)",
+    "url": "https://adminmrobo.github.io/lagrange_multiplier_lab/index.en.html",
+    "repo": "lagrange_multiplier_lab"
+  },
+  "stars": 4,
+  "original": {
+    "hook": "That 0.3 of a person finally clocked out as a whole number",
+    "liked": "Both of my notes are fixed. The 'At work' box now reads 'cost about 1.13 million won, or 1,131,400 won' (matching 113.14), and adds that the cheapest whole-number mix is 11 people + 6 machines (or 13 + 5) at 1,150,000 won, 'λ is a guide rather than the final quote; choosing whole numbers is the job of integer programming.' I re-checked with LK ≥ 64: 11·6 = 66 and 13·5 = 65 both cost 115, nothing cheaper works (12 + 5 gives only 60), so the line is exactly right and I'd now send this page to a colleague.",
+    "hard": "One small translation seam: that new box says 'won' three times, while every other money line on the page (the assumptions, the slider 'Money to spend C (10,000 KRW)', 'Try it with numbers') uses 'KRW'. It also tells me integer programming takes over, but not how to read λ once you round — the 1.86 gap between 115 and 113.14 is a nice hook left unused.",
+    "suggest": "Switch the three 'won' in the 'At work' box to 'KRW', and consider one sentence like 'rounding costs 1.86 (×10,000 KRW) more than the λ-optimum — that gap is the price of whole numbers.'"
+  },
+  "liked": "지난 두 지적이 모두 고쳐졌어요. '현장에서(At work)' 상자가 이제 'cost about 1.13 million won, or 1,131,400 won'으로 113.14와 맞고, 가장 싼 정수 조합은 11명 + 기계 6대(또는 13 + 5)로 1,150,000원이며 'λ는 최종 견적이 아니라 길잡이, 정수를 고르는 건 정수 계획법의 몫'이라는 문장이 붙었습니다. LK ≥ 64로 다시 따져 보니 11·6 = 66, 13·5 = 65 모두 115이고 그보다 싼 조합은 없어서(12 + 5는 60뿐) 정확한 설명이에요. 이제 동료에게 추천할 수 있습니다.",
+  "hard": "번역에 작은 이음새가 하나 있어요. 새로 들어간 그 상자만 'won'을 세 번 쓰고, 페이지의 다른 돈 표기(가정 목록, 슬라이더 'Money to spend C (10,000 KRW)', 'Try it with numbers')는 모두 'KRW'예요. 또 정수 계획법이 이어받는다고만 하고, 반올림한 뒤 λ를 어떻게 읽는지는 없어서 115와 113.14의 차이 1.86이라는 좋은 실마리가 그냥 남아 있어요.",
+  "suggest": "'At work' 상자의 'won' 세 개를 'KRW'로 맞추고, '정수로 맞추면 λ 최적보다 1.86(만 원) 더 든다 — 이 차이가 정수의 값'이라는 한 문장을 더해 보면 좋겠어요.",
+  "badge": "AI 리뷰어 · 합성 페르소나 기반",
+  "expression": "happy",
+  "visit_no": 3,
+  "level_at_visit": 2,
+  "builds_on": [
+    "라그랑주 승수 λ = 울타리 값(그림자 가격)",
+    "비용 최소화: 비용선이 등량곡선에 닿는 점에서 1만 원당 생산량이 같아짐(K/L = 1/2)"
+  ],
+  "revisit": true,
+  "followup": {
+    "issue": "'11.3명·5.7대' 견적에 정수 조합(115만 원) 안내 추가, 영어판 'cost 1,131,000 KRW'를 113.14(1,131,400원)와 맞추기",
+    "result": "고쳐짐"
+  },
+  "level_up": true
+}
